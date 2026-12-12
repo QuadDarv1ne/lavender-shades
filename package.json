@@ -110,6 +110,7 @@
   "license": "MIT",
   "scripts": {
     "validate": "node scripts/validate-themes.js",
+    "icon": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icon.ps1",
     "previews": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-previews.ps1",
     "package": "npx --yes @vscode/vsce package --no-dependencies"
   },

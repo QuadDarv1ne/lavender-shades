@@ -113,6 +113,7 @@ lavender-shades/
 │   ├── quiet-dawn.png
 │   └── support-sbp-qr.png                  # SBP QR code for supporting the author
 ├── scripts/
+│   ├── generate-icon.ps1                   # generate the icon (Windows)
 │   ├── generate-previews.ps1               # generate mockups (Windows)
 │   └── validate-themes.js                  # validate themes and contrast
 └── themes/                                 # theme JSON files
@@ -140,7 +141,8 @@ Each theme is a standalone JSON file under `themes/`. To tweak a theme:
 
 `npm run validate` checks theme structure and syntax-color contrast (at least
 3:1), plus contrast for selected UI color pairs (at least 4.5:1). To regenerate
-the visual mockups, run `npm run previews` on Windows.
+the icon, run `npm run icon` on Windows; `npm run previews` regenerates the
+visual mockups.
 
 ## Palettes
 

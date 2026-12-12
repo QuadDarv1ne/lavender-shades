@@ -113,6 +113,7 @@ lavender-shades/
 │   ├── quiet-dawn.png
 │   └── support-sbp-qr.png                  # QR-код СБП для поддержки автора
 ├── scripts/
+│   ├── generate-icon.ps1                   # генерация иконки (Windows)
 │   ├── generate-previews.ps1               # генерация макетов (Windows)
 │   └── validate-themes.js                  # проверка тем и контраста
 └── themes/                                 # JSON-файлы тем
@@ -142,7 +143,8 @@ lavender-shades/
 
 `npm run validate` проверяет структуру тем и контраст синтаксических цветов
 (не ниже 3:1), а также контраст выбранных элементов интерфейса (не ниже 4.5:1).
-Чтобы пересоздать визуальные макеты, выполните `npm run previews` в Windows.
+В Windows `npm run icon` пересоздаёт иконку, а `npm run previews` — визуальные
+макеты.
 
 ## Палитры
 
