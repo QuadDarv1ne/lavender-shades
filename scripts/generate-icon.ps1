@@ -112,6 +112,35 @@ $BorderPen.Dispose()
 $BorderPath.Dispose()
 $BackgroundPath.Dispose()
 
+$AuthorCodePoints = @(
+    0x1D49F, 0x1D4CA, 0x1D4C5, 0x1D4C1, 0x1D452, 0x1D4CE,
+    0x20, 0x1D440, 0x2E, 0x1D43C, 0x2E
+)
+$AuthorLabelBuilder = [System.Text.StringBuilder]::new()
+foreach ($CodePoint in $AuthorCodePoints) {
+    [void]$AuthorLabelBuilder.Append([char]::ConvertFromUtf32($CodePoint))
+}
+$AuthorFont = [System.Drawing.Font]::new(
+    "Cambria Math",
+    17,
+    [System.Drawing.FontStyle]::Regular,
+    [System.Drawing.GraphicsUnit]::Pixel
+)
+$AuthorShadow = [System.Drawing.SolidBrush]::new(
+    [System.Drawing.Color]::FromArgb(100, 10, 7, 24)
+)
+$AuthorBrush = [System.Drawing.SolidBrush]::new(
+    [System.Drawing.Color]::FromArgb(190, 211, 195, 239)
+)
+$Graphics.TranslateTransform(28, 455)
+$Graphics.RotateTransform(-12)
+$Graphics.DrawString($AuthorLabelBuilder.ToString(), $AuthorFont, $AuthorShadow, 1, 2)
+$Graphics.DrawString($AuthorLabelBuilder.ToString(), $AuthorFont, $AuthorBrush, 0, 0)
+$Graphics.ResetTransform()
+$AuthorFont.Dispose()
+$AuthorShadow.Dispose()
+$AuthorBrush.Dispose()
+
 $SignatureFont = [System.Drawing.Font]::new(
     "Segoe Script",
     23,
