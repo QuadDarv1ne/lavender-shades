@@ -71,6 +71,7 @@ lavender-shades/
 ├── .vscodeignore                           # исключения при упаковке VSIX
 ├── CHANGELOG.md                            # история изменений и таблицы палитры
 ├── LICENSE                                 # лицензия MIT
+├── icon.png                                # иконка расширения для Marketplace
 ├── package.json                            # манифест расширения: регистрация трёх тем
 ├── preview/                                # превью-скриншоты тем
 │   ├── azure-dawn.png

@@ -70,6 +70,7 @@ lavender-shades/
 ├── .vscodeignore                           # exclusions when packing the VSIX
 ├── CHANGELOG.md                            # release history and palette tables
 ├── LICENSE                                 # MIT license
+├── icon.png                                # extension icon for the Marketplace
 ├── package.json                            # extension manifest: registers all three themes
 ├── preview/                                # theme preview screenshots
 │   ├── azure-dawn.png

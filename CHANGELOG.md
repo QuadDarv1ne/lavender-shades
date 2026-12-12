@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Preview PNG for each theme.
 - Support-the-author section in both READMEs with the SBP (T-Bank) QR code.
 - Collapsible bank-transfer details block (recipient, bank, account, BIC) under the support section.
+- Extension icon (`icon.png`) following the dawn-to-midnight arc of the three themes.
+- Marketplace metadata in `package.json`: `icon`, `galleryBanner`, `repository`, `bugs`, `homepage`, updated `engines` (VS Code 1.74+), extra keywords.
 - MIT license.
 
 ### Theme palette reference

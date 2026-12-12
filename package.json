@@ -9,14 +9,20 @@
     "email": "maksimqwe42@mail.ru",
     "url": "https://github.com/QuadDarv1ne"
   },
+  "icon": "./icon.png",
+  "galleryBanner": {
+    "color": "#241F44",
+    "theme": "dark"
+  },
   "engines": {
-    "vscode": "^1.15.0"
+    "vscode": "^1.74.0"
   },
   "categories": [
     "Themes"
   ],
   "keywords": [
     "Light Theme",
+    "Dark Theme",
     "Blue Theme",
     "Purple Theme",
     "Lavender"
@@ -40,5 +46,13 @@
       }
     ]
   },
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/QuadDarv1ne/lavender-shades.git"
+  },
+  "bugs": {
+    "url": "https://github.com/QuadDarv1ne/lavender-shades/issues"
+  },
+  "homepage": "https://github.com/QuadDarv1ne/lavender-shades#readme"
 }
