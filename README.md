@@ -4,10 +4,6 @@
   <img src="preview/lavender-shades-banner.png" alt="Оригинальная космическая иллюстрация Lavender Shades с градиентной палитрой" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/icon.png" alt="Иконка Lavender Shades" width="144">
-</p>
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-7C3AED.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/LICENSE)
 [![VS Code Theme](https://img.shields.io/badge/VS%20Code-Theme-2563EB.svg)](https://code.visualstudio.com)
 [![Version](https://img.shields.io/badge/version-1.0.1-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
