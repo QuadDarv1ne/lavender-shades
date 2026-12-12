@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-7C3AED.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/LICENSE)
 [![VS Code Theme](https://img.shields.io/badge/VS%20Code-Theme-2563EB.svg)](https://code.visualstudio.com)
 [![Version](https://img.shields.io/badge/version-1.0.0-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
+[![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Documentation EN](https://img.shields.io/badge/docs-English-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
 **Трио тем оформления для VS Code: Azure Dawn (светло-голубая), Lilac Bloom

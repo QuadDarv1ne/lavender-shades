@@ -20,6 +20,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Collapsible bank-transfer details block (recipient, bank, account, BIC) under the support section.
 - Extension icon (`icon.png`) following the dawn-to-midnight arc of the three themes.
 - Marketplace metadata in `package.json`: `icon`, `galleryBanner`, `repository`, `bugs`, `homepage`, updated `engines` (VS Code 1.74+), extra keywords.
+- Semantic highlighting (`semanticTokenColors`) in all three themes, mapped from each theme's own palette: classes/interfaces/enums, functions/methods, properties, constants, template strings, documentation comments, modifiers, variables/parameters, type parameters.
+- CI workflow (`.github/workflows/ci.yml`): JSON validation, theme manifest checks and VSIX packaging on every push/PR.
 - MIT license.
 
 ### Theme palette reference

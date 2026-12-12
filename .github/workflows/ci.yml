@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Validate themes & package
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate JSON files
+        run: |
+          for f in themes/*.json package.json; do
+            node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))" \
+              && echo "OK: $f" || { echo "INVALID JSON: $f"; exit 1; }
+          done
+
+      - name: Check theme manifest entries
+        run: node -e "
+          const p = require('./package.json');
+          const fs = require('fs');
+          if (!p.contributes || p.contributes.themes.length !== 3) {
+            console.error('Expected 3 themes in package.json'); process.exit(1);
+          }
+          for (const t of p.contributes.themes) {
+            if (!fs.existsSync(t.path)) {
+              console.error('Missing theme file: ' + t.path); process.exit(1);
+            }
+            const j = JSON.parse(fs.readFileSync(t.path, 'utf8'));
+            if (!j.colors || !j.tokenColors) {
+              console.error('Theme missing colors/tokenColors: ' + t.path); process.exit(1);
+            }
+            console.log('Theme OK: ' + t.label);
+          }
+        "
+
+      - name: Package VSIX
+        run: npx --yes @vscode/vsce package --no-dependencies
+
+      - name: Upload VSIX artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lavender-shades-vsix
+          path: "*.vsix"

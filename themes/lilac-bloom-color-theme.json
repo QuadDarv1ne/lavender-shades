@@ -1598,5 +1598,22 @@
         "fontStyle": "italic"
       }
     }
-  ]
+  ],
+  "semanticTokenColors": {
+    "function": "#9F67FF",
+    "method": "#9F67FF",
+    "memberOperatorFunction": "#9F67FF",
+    "property": "#B07A00",
+    "variable.other.property": "#B07A00",
+    "variable.other.constant": "#D6336C",
+    "enumMember": "#D6336C",
+    "builtinConstant": "#D6336C",
+    "string.escape": "#D6336C",
+    "comment.documentation": "#7C3AED",
+    "modifier": "#D9480F",
+    "variable": "#3A2860",
+    "parameter": "#3A2860",
+    "type": "#00897B",
+    "typeParameter": "#00897B"
+  }
 }
