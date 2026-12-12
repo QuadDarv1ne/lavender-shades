@@ -119,47 +119,49 @@ $AuthorLabelBuilder = [System.Text.StringBuilder]::new()
 foreach ($CodePoint in $AuthorCodePoints) {
     [void]$AuthorLabelBuilder.Append([char]::ConvertFromUtf32($CodePoint))
 }
-$AuthorFont = [System.Drawing.Font]::new(
+$SignatureCodePoints = @(
+    0x1D4C2, 0x1D4B6, 0x1D452, 0x1D4C8, 0x1D4C9,
+    0x1D4C7, 0x1D45C, 0x37, 0x1D4BE, 0x1D4C9
+)
+$SignatureLabelBuilder = [System.Text.StringBuilder]::new()
+foreach ($CodePoint in $SignatureCodePoints) {
+    [void]$SignatureLabelBuilder.Append([char]::ConvertFromUtf32($CodePoint))
+}
+$LabelFont = [System.Drawing.Font]::new(
     "Cambria Math",
-    19,
+    22,
     [System.Drawing.FontStyle]::Regular,
     [System.Drawing.GraphicsUnit]::Pixel
 )
-$AuthorShadow = [System.Drawing.SolidBrush]::new(
+$LabelShadow = [System.Drawing.SolidBrush]::new(
     [System.Drawing.Color]::FromArgb(100, 10, 7, 24)
 )
-$AuthorBrush = [System.Drawing.SolidBrush]::new(
-    [System.Drawing.Color]::FromArgb(190, 211, 195, 239)
+$LabelBrush = [System.Drawing.SolidBrush]::new(
+    [System.Drawing.Color]::FromArgb(190, 218, 202, 244)
 )
-$Graphics.TranslateTransform(50, 427)
-$Graphics.RotateTransform(14)
-$Graphics.DrawString($AuthorLabelBuilder.ToString(), $AuthorFont, $AuthorShadow, 1, 2)
-$Graphics.DrawString($AuthorLabelBuilder.ToString(), $AuthorFont, $AuthorBrush, 0, 0)
-$Graphics.ResetTransform()
-$AuthorFont.Dispose()
-$AuthorShadow.Dispose()
-$AuthorBrush.Dispose()
+$AuthorText = $AuthorLabelBuilder.ToString()
+$SignatureText = $SignatureLabelBuilder.ToString()
+$LabelAngle = 14
+$LabelMidline = 440
+$AngleOffset = [Math]::Sin($LabelAngle * [Math]::PI / 180)
+$AuthorWidth = $Graphics.MeasureString($AuthorText, $LabelFont).Width
+$SignatureWidth = $Graphics.MeasureString($SignatureText, $LabelFont).Width
+$AuthorY = $LabelMidline - ($AngleOffset * $AuthorWidth / 2)
+$SignatureY = $LabelMidline + ($AngleOffset * $SignatureWidth / 2)
 
-$SignatureFont = [System.Drawing.Font]::new(
-    "Segoe Script",
-    25,
-    [System.Drawing.FontStyle]::Regular,
-    [System.Drawing.GraphicsUnit]::Pixel
-)
-$SignatureShadow = [System.Drawing.SolidBrush]::new(
-    [System.Drawing.Color]::FromArgb(115, 10, 7, 24)
-)
-$SignatureBrush = [System.Drawing.SolidBrush]::new(
-    [System.Drawing.Color]::FromArgb(205, 218, 202, 244)
-)
-$Graphics.TranslateTransform(340, 449)
-$Graphics.RotateTransform(-14)
-$Graphics.DrawString("maestro7it", $SignatureFont, $SignatureShadow, 1, 2)
-$Graphics.DrawString("maestro7it", $SignatureFont, $SignatureBrush, 0, 0)
+$Graphics.TranslateTransform(42, $AuthorY)
+$Graphics.RotateTransform($LabelAngle)
+$Graphics.DrawString($AuthorText, $LabelFont, $LabelShadow, 1, 2)
+$Graphics.DrawString($AuthorText, $LabelFont, $LabelBrush, 0, 0)
 $Graphics.ResetTransform()
-$SignatureFont.Dispose()
-$SignatureShadow.Dispose()
-$SignatureBrush.Dispose()
+$Graphics.TranslateTransform(340, $SignatureY)
+$Graphics.RotateTransform(-$LabelAngle)
+$Graphics.DrawString($SignatureText, $LabelFont, $LabelShadow, 1, 2)
+$Graphics.DrawString($SignatureText, $LabelFont, $LabelBrush, 0, 0)
+$Graphics.ResetTransform()
+$LabelFont.Dispose()
+$LabelShadow.Dispose()
+$LabelBrush.Dispose()
 
 $Graphics.ResetClip()
 $BorderPath.Dispose()
