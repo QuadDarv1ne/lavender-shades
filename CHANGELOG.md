@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Added three original city-night-inspired themes: Night Signal, Rainlit Avenue and Quiet Dawn.
 - Added generated previews and palette documentation for all eleven themes.
-- Added a generated 512 × 512 Lavender Shades extension icon.
+- Reworked the 512 × 512 extension icon as an eight-petal color mark with rounded corners.
 
 ### Changed
 

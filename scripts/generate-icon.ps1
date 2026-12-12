@@ -62,15 +62,21 @@ $GlowBrush.Dispose()
 $GlowPath.Dispose()
 
 $PetalPath = [System.Drawing.Drawing2D.GraphicsPath]::new()
-$PetalPath.AddBezier(256, 258, 198, 225, 197, 149, 256, 91)
-$PetalPath.AddBezier(256, 91, 315, 149, 314, 225, 256, 258)
+$PetalPath.AddBezier(256, 284, 211, 253, 196, 186, 213, 130)
+$PetalPath.AddBezier(213, 130, 223, 97, 243, 78, 256, 78)
+$PetalPath.AddBezier(256, 78, 269, 78, 289, 97, 299, 130)
+$PetalPath.AddBezier(299, 130, 316, 186, 301, 253, 256, 284)
 $PetalPath.CloseFigure()
 
 $Petals = @(
-    @{ Angle = 0; Start = "#E8D8FF"; End = "#9D7DE8" },
-    @{ Angle = 90; Start = "#B8D5FF"; End = "#708CCF" },
-    @{ Angle = 180; Start = "#F2C6E5"; End = "#C17BC7" },
-    @{ Angle = 270; Start = "#D3C5FF"; End = "#8E79D4" }
+    @{ Angle = 0; Start = "#DFD0FF"; End = "#A182E8" },
+    @{ Angle = 45; Start = "#CAD0FF"; End = "#888CE0" },
+    @{ Angle = 90; Start = "#B9D7F2"; End = "#789FD2" },
+    @{ Angle = 135; Start = "#B8E1E0"; End = "#72BFBF" },
+    @{ Angle = 180; Start = "#CBE4C8"; End = "#8DBD91" },
+    @{ Angle = 225; Start = "#F0CBDC"; End = "#D58BB5" },
+    @{ Angle = 270; Start = "#E9C9F0"; End = "#C18BCB" },
+    @{ Angle = 315; Start = "#D8C8FF"; End = "#9B80DA" }
 )
 
 foreach ($Petal in $Petals) {
