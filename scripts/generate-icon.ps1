@@ -112,6 +112,27 @@ $BorderPen.Dispose()
 $BorderPath.Dispose()
 $BackgroundPath.Dispose()
 
+$SignatureFont = [System.Drawing.Font]::new(
+    "Segoe Script",
+    23,
+    [System.Drawing.FontStyle]::Regular,
+    [System.Drawing.GraphicsUnit]::Pixel
+)
+$SignatureShadow = [System.Drawing.SolidBrush]::new(
+    [System.Drawing.Color]::FromArgb(115, 10, 7, 24)
+)
+$SignatureBrush = [System.Drawing.SolidBrush]::new(
+    [System.Drawing.Color]::FromArgb(205, 218, 202, 244)
+)
+$Graphics.TranslateTransform(340, 449)
+$Graphics.RotateTransform(-14)
+$Graphics.DrawString("maestro7it", $SignatureFont, $SignatureShadow, 1, 2)
+$Graphics.DrawString("maestro7it", $SignatureFont, $SignatureBrush, 0, 0)
+$Graphics.ResetTransform()
+$SignatureFont.Dispose()
+$SignatureShadow.Dispose()
+$SignatureBrush.Dispose()
+
 $Graphics.Dispose()
 $Bitmap.Save((Join-Path $Root "icon.png"), [System.Drawing.Imaging.ImageFormat]::Png)
 $Bitmap.Dispose()
