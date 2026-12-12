@@ -1,7 +1,7 @@
 {
   "name": "lavender-shades",
   "displayName": "Lavender Shades",
-  "description": "Eleven VS Code color themes: three soft light palettes and eight dark lavender, violet and city-night palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
+  "description": "Twelve VS Code color themes: three soft light palettes and nine dark lavender, violet, city-night and spectrum palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
   "version": "1.0.1",
   "publisher": "maestro7it",
   "author": {
@@ -104,12 +104,18 @@
         "label": "Rainlit Avenue",
         "uiTheme": "vs-dark",
         "path": "./themes/rainlit-avenue-color-theme.json"
+      },
+      {
+        "label": "Prism Haze",
+        "uiTheme": "vs-dark",
+        "path": "./themes/prism-haze-color-theme.json"
       }
     ]
   },
   "license": "MIT",
   "scripts": {
     "validate": "node scripts/validate-themes.js",
+    "banner": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-banner.ps1",
     "icon": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icon.ps1",
     "previews": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-previews.ps1",
     "package": "npx --yes @vscode/vsce package --no-dependencies"

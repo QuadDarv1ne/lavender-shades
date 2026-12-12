@@ -1,6 +1,10 @@
 # Lavender Shades
 
 <p align="center">
+  <img src="preview/lavender-shades-banner.png" alt="Original cosmic Lavender Shades artwork with a gradient palette" width="100%">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/icon.png" alt="Lavender Shades icon" width="144">
 </p>
 
@@ -10,22 +14,22 @@
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Документация RU](https://img.shields.io/badge/docs-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.md)
 
-**Eleven VS Code color themes: three soft light palettes and eight dark
-lavender, violet and city-night variations.**
+**Twelve VS Code color themes: three soft light palettes and nine dark
+lavender, violet, city-night and vivid-spectrum variations.**
 
 The collection includes Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic
 Haze, Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal,
-Rainlit Avenue and Quiet Dawn.
+Rainlit Avenue, Quiet Dawn and Prism Haze.
 
-Generated interface mockups showing all eleven themes:
+Generated interface mockups showing all twelve themes:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: | :---: |
 | ![Azure Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-dawn.png) | ![Lilac Bloom](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/lilac-bloom.png) | ![Midnight Lavender](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/midnight-lavender.png) | ![Cosmic Haze](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/cosmic-haze.png) |
 | Deep Nebula | Mauve Night | Nebula Core | Violet Dust |
 | ![Deep Nebula](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/deep-nebula.png) | ![Mauve Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/mauve-night.png) | ![Nebula Core](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/nebula-core.png) | ![Violet Dust](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/violet-dust.png) |
-| Night Signal | Rainlit Avenue | Quiet Dawn | |
-| ![Night Signal](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/night-signal.png) | ![Rainlit Avenue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/rainlit-avenue.png) | ![Quiet Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/quiet-dawn.png) | |
+| Night Signal | Rainlit Avenue | Quiet Dawn | Prism Haze |
+| ![Night Signal](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/night-signal.png) | ![Rainlit Avenue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/rainlit-avenue.png) | ![Quiet Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/quiet-dawn.png) | ![Prism Haze](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/prism-haze.png) |
 
 **Author:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7) / Maksim Igorevich Dupley
 
@@ -52,6 +56,7 @@ Generated interface mockups showing all eleven themes:
 | **Violet Dust** | dark | `#1E1930` | `#A894CC` | Deep violet shades with powdery accents. |
 | **Night Signal** | dark | `#1F2733` | `#99B6CB` | Deep blue-charcoal with gentle blue and lavender accents. |
 | **Rainlit Avenue** | dark | `#233238` | `#9BC3C9` | A subdued blue-green palette with evening-light accents. |
+| **Prism Haze** | dark | `#1D1D35` | `#F72585` | A dark backdrop with expressive pink-to-cyan accents inspired by the supplied palette. |
 
 ## Install
 
@@ -64,7 +69,7 @@ Generated interface mockups showing all eleven themes:
 4. Select the downloaded `.vsix` file.
 5. Restart VS Code.
 6. Command Palette → **Preferences: Color Theme** → pick
-   any of the eleven available themes.
+   any of the twelve available themes.
 
 ### Option B — Build from source (Node.js and npm)
 
@@ -84,7 +89,7 @@ Then install the generated `.vsix` as in Option A.
    - Linux/macOS: `~/.vscode/extensions/lavender-shades`
 2. Copy `package.json` and the `themes/` directory into it.
 3. Restart VS Code.
-4. Command Palette → **Preferences: Color Theme** → pick one of the eleven.
+4. Command Palette → **Preferences: Color Theme** → pick one of the twelve.
 
 ## Repository structure
 
@@ -98,7 +103,7 @@ lavender-shades/
 ├── CHANGELOG.md                            # release history and palette tables
 ├── LICENSE                                 # MIT license
 ├── icon.png                                # extension icon for the Marketplace
-├── package.json                            # extension manifest: registers all eleven themes
+├── package.json                            # extension manifest: registers all twelve themes
 ├── preview/                                # generated theme mockups and support QR
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
@@ -111,8 +116,11 @@ lavender-shades/
 │   ├── night-signal.png
 │   ├── rainlit-avenue.png
 │   ├── quiet-dawn.png
+│   ├── prism-haze.png
+│   ├── lavender-shades-banner.png
 │   └── support-sbp-qr.png                  # SBP QR code for supporting the author
 ├── scripts/
+│   ├── generate-banner.ps1                 # generate the header banner
 │   ├── generate-icon.ps1                   # generate the icon (Windows)
 │   ├── generate-previews.ps1               # generate mockups (Windows)
 │   └── validate-themes.js                  # validate themes and contrast
@@ -127,7 +135,8 @@ lavender-shades/
     ├── violet-dust-color-theme.json        # dark: violet dust
     ├── night-signal-color-theme.json       # dark: soft city-night lights
     ├── rainlit-avenue-color-theme.json     # dark: rainy evening city
-    └── quiet-dawn-color-theme.json         # light: soft blue dawn
+    ├── quiet-dawn-color-theme.json         # light: soft blue dawn
+    └── prism-haze-color-theme.json         # dark: pink-violet-blue spectrum
 ```
 
 ## Development
@@ -140,9 +149,9 @@ Each theme is a standalone JSON file under `themes/`. To tweak a theme:
    the changes if the theme is already selected.
 
 `npm run validate` checks theme structure and syntax-color contrast (at least
-3:1), plus contrast for selected UI color pairs (at least 4.5:1). To regenerate
-the icon, run `npm run icon` on Windows; `npm run previews` regenerates the
-visual mockups.
+3:1), plus contrast for selected UI color pairs (at least 4.5:1). On Windows,
+`npm run banner` regenerates the header banner, `npm run icon` regenerates the
+icon, and `npm run previews` regenerates the visual mockups.
 
 ## Palettes
 
@@ -162,6 +171,7 @@ comfortable UI. Contrast is checked with `npm run validate`.
 | Violet Dust | `#1E1930` | `#DDD7EB` | `#A894CC` |
 | Night Signal | `#1F2733` | `#D9E4EB` | `#99B6CB` |
 | Rainlit Avenue | `#233238` | `#DAE9EA` | `#9BC3C9` |
+| Prism Haze | `#1D1D35` | `#E4DDEE` | `#F72585` |
 
 Full color tables — in [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
 
