@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-13
+
+### Added
+
+- Marketplace listing polish: extended `description` (readability, WCAG, semantic highlighting), category `Other`, keywords `Semantic Highlighting` and `WCAG`, sidebar badges (license, latest release), explicit `qna: marketplace`.
+- Sponsor link (`sponsor.url`) pointing to the "Support the author" section of the README.
+
+### Changed
+
+- Extension `description` now mentions readability tuning and semantic highlighting support.
+
 ## [1.0.0] - 2026-12-13
 
 ### Added

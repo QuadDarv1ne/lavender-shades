@@ -1,8 +1,8 @@
 {
   "name": "lavender-shades",
   "displayName": "Lavender Shades",
-  "description": "A trio of VS Code color themes: Azure Dawn (light blue), Lilac Bloom (light purple) and Midnight Lavender (dark purple with pastel accents).",
-  "version": "1.0.0",
+  "description": "A trio of VS Code color themes: Azure Dawn (light blue), Lilac Bloom (light purple) and Midnight Lavender (dark purple with pastel accents). Syntax and UI colors tuned for readability (WCAG AA), with semantic highlighting support.",
+  "version": "1.0.1",
   "publisher": "maestro7it",
   "author": {
     "name": "Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)",
@@ -18,15 +18,34 @@
     "vscode": "^1.74.0"
   },
   "categories": [
-    "Themes"
+    "Themes",
+    "Other"
   ],
   "keywords": [
     "Light Theme",
     "Dark Theme",
     "Blue Theme",
     "Purple Theme",
-    "Lavender"
+    "Lavender",
+    "Semantic Highlighting",
+    "WCAG"
   ],
+  "badges": [
+    {
+      "url": "https://img.shields.io/badge/License-MIT-7C3AED.svg",
+      "href": "https://github.com/QuadDarv1ne/lavender-shades/blob/main/LICENSE",
+      "description": "MIT License"
+    },
+    {
+      "url": "https://img.shields.io/github/v/release/QuadDarv1ne/lavender-shades?color=D4A8FF",
+      "href": "https://github.com/QuadDarv1ne/lavender-shades/releases",
+      "description": "Latest release"
+    }
+  ],
+  "sponsor": {
+    "url": "https://github.com/QuadDarv1ne/lavender-shades#поддержать-автора"
+  },
+  "qna": "marketplace",
   "contributes": {
     "themes": [
       {
