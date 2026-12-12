@@ -1,8 +1,8 @@
 {
   "name": "lavender-shades",
   "displayName": "Lavender Shades",
-  "description": "Eight VS Code color themes: two soft light palettes and six dark lavender, violet and nebula palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
-  "version": "1.0.1",
+  "description": "Eleven VS Code color themes: three soft light palettes and eight dark lavender, violet and city-night palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
+  "version": "1.1.0",
   "publisher": "maestro7it",
   "author": {
     "name": "Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)",
@@ -26,6 +26,8 @@
     "Dark Theme",
     "Blue Theme",
     "Purple Theme",
+    "City Night",
+    "Teal Theme",
     "Lavender",
     "Semantic Highlighting",
     "WCAG"
@@ -59,6 +61,11 @@
         "path": "./themes/lilac-bloom-color-theme.json"
       },
       {
+        "label": "Quiet Dawn",
+        "uiTheme": "vs",
+        "path": "./themes/quiet-dawn-color-theme.json"
+      },
+      {
         "label": "Midnight Lavender",
         "uiTheme": "vs-dark",
         "path": "./themes/midnight-lavender-color-theme.json"
@@ -87,6 +94,16 @@
         "label": "Violet Dust",
         "uiTheme": "vs-dark",
         "path": "./themes/violet-dust-color-theme.json"
+      },
+      {
+        "label": "Night Signal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/night-signal-color-theme.json"
+      },
+      {
+        "label": "Rainlit Avenue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rainlit-avenue-color-theme.json"
       }
     ]
   },

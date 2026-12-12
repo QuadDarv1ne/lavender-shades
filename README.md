@@ -2,29 +2,32 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-7C3AED.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/LICENSE)
 [![VS Code Theme](https://img.shields.io/badge/VS%20Code-Theme-2563EB.svg)](https://code.visualstudio.com)
-[![Version](https://img.shields.io/badge/version-1.0.1-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.1.0-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Documentation EN](https://img.shields.io/badge/docs-English-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
-**Восемь тем оформления для VS Code: две светлые палитры и шесть тёмных
-оттенков лаванды, фиолетового и космической ночи.**
+**Одиннадцать тем оформления для VS Code: три мягкие светлые палитры и восемь
+тёмных оттенков лаванды, фиолетового и городских огней.**
 
 В коллекцию входят Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic Haze,
-Deep Nebula, Mauve Night, Nebula Core и Violet Dust.
+Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal, Rainlit Avenue
+и Quiet Dawn.
 
-Визуальные превью восьми тем:
+Визуальные превью всех одиннадцати тем:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
-| :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: |
 | ![Azure Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-dawn.png) | ![Lilac Bloom](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/lilac-bloom.png) | ![Midnight Lavender](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/midnight-lavender.png) | ![Cosmic Haze](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/cosmic-haze.png) |
 | Deep Nebula | Mauve Night | Nebula Core | Violet Dust |
 | ![Deep Nebula](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/deep-nebula.png) | ![Mauve Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/mauve-night.png) | ![Nebula Core](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/nebula-core.png) | ![Violet Dust](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/violet-dust.png) |
+| Night Signal | Rainlit Avenue | Quiet Dawn | |
+| ![Night Signal](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/night-signal.png) | ![Rainlit Avenue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/rainlit-avenue.png) | ![Quiet Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/quiet-dawn.png) | |
 
 **Автор:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)
 
 **Почта:** maksimqwe42@mail.ru
 
-**Версия:** 1.0.1
+**Версия:** 1.1.0
 
 > 🇬🇧 English documentation: [README.en.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
@@ -36,12 +39,15 @@ Deep Nebula, Mauve Night, Nebula Core и Violet Dust.
 | --- | --- | --- | --- | --- |
 | **Azure Dawn** | светлая | `#D5DBE3` | `#3662C4` | Светлые сине-серые фоны с мягкими синими акцентами. |
 | **Lilac Bloom** | светлая | `#DFDAE5` | `#7747C8` | Светлые лавандовые фоны с приглушёнными фиолетовыми акцентами. |
+| **Quiet Dawn** | светлая | `#DBDCE4` | `#5166BE` | Спокойные серо-голубые тона и приглушённые городские акценты. |
 | **Midnight Lavender** | тёмная | `#302C4B` | `#C6A9E3` | Тёмные фиолетовые фоны с мягкими пастельными акцентами. |
 | **Cosmic Haze** | тёмная | `#1D1D35` | `#949FD0` | Туманная сине-фиолетовая космическая палитра. |
 | **Deep Nebula** | тёмная | `#241E3E` | `#988BBD` | Глубокие фиолетовые оттенки туманности. |
 | **Mauve Night** | тёмная | `#201628` | `#B888B4` | Ночная палитра с мягкими оттенками mauve. |
 | **Nebula Core** | тёмная | `#161327` | `#9E88CB` | Приглушённая тёмная палитра с лавандовым свечением. |
 | **Violet Dust** | тёмная | `#1E1930` | `#A894CC` | Тёмно-фиолетовые оттенки с пудровыми акцентами. |
+| **Night Signal** | тёмная | `#1F2733` | `#99B6CB` | Глубокий сине-графитовый фон с мягкими голубыми и лавандовыми акцентами. |
+| **Rainlit Avenue** | тёмная | `#233238` | `#9BC3C9` | Приглушённая сине-зелёная палитра с оттенками вечерних огней. |
 
 ## Установка
 
@@ -54,14 +60,14 @@ Deep Nebula, Mauve Night, Nebula Core и Violet Dust.
 4. Выберите скачанный файл `.vsix`.
 5. Перезапустите VS Code.
 6. Палитра команд → **Preferences: Color Theme** → выберите
-   одну из восьми доступных тем.
+   одну из одиннадцати доступных тем.
 
 ### Вариант B — сборка из исходников
 
 ```bash
 git clone https://github.com/QuadDarv1ne/lavender-shades.git
 cd lavender-shades
-npx @vscode/vsce package     # создаст lavender-shades-1.0.1.vsix
+npx @vscode/vsce package     # создаст lavender-shades-1.1.0.vsix
 ```
 
 Затем установите полученный `.vsix`, как в варианте A.
@@ -71,7 +77,7 @@ npx @vscode/vsce package     # создаст lavender-shades-1.0.1.vsix
 1. Скопируйте `themes/*.json` в `~/.vscode/extensions/lavender-shades/themes/`.
 2. Скопируйте `package.json` в `~/.vscode/extensions/lavender-shades/`.
 3. Перезапустите VS Code.
-4. Палитра команд → **Preferences: Color Theme** → выберите одну из восьми тем.
+4. Палитра команд → **Preferences: Color Theme** → выберите одну из одиннадцати тем.
 
 ## Структура репозитория
 
@@ -82,7 +88,7 @@ lavender-shades/
 ├── CHANGELOG.md                            # история изменений и таблицы палитры
 ├── LICENSE                                 # лицензия MIT
 ├── icon.png                                # иконка расширения для Marketplace
-├── package.json                            # манифест расширения: регистрация восьми тем
+├── package.json                            # манифест расширения: регистрация одиннадцати тем
 ├── preview/                                # превью-скриншоты тем
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
@@ -92,6 +98,9 @@ lavender-shades/
 │   ├── mauve-night.png
 │   ├── nebula-core.png
 │   ├── violet-dust.png
+│   ├── night-signal.png
+│   ├── rainlit-avenue.png
+│   ├── quiet-dawn.png
 │   └── support-sbp-qr.png                  # QR-код СБП для поддержки автора
 ├── themes/                                 # JSON-файлы тем
     ├── azure-dawn-color-theme.json         # светлая: сине-серая утренняя заря
@@ -101,7 +110,10 @@ lavender-shades/
     ├── deep-nebula-color-theme.json        # тёмная: глубокая туманность
     ├── mauve-night-color-theme.json        # тёмная: ночь в оттенках mauve
     ├── nebula-core-color-theme.json        # тёмная: ядро туманности
-    └── violet-dust-color-theme.json        # тёмная: фиолетовая пыль
+    ├── violet-dust-color-theme.json        # тёмная: фиолетовая пыль
+    ├── night-signal-color-theme.json       # тёмная: мягкие огни ночного города
+    ├── rainlit-avenue-color-theme.json     # тёмная: дождливый вечерний город
+    └── quiet-dawn-color-theme.json         # светлая: спокойный голубой рассвет
 └── scripts/
     ├── generate-previews.ps1
     └── validate-themes.js
@@ -129,12 +141,15 @@ lavender-shades/
 | --- | --- | --- | --- |
 | Azure Dawn | `#D5DBE3` | `#1E293C` | `#3662C4` |
 | Lilac Bloom | `#DFDAE5` | `#2C2042` | `#7747C8` |
+| Quiet Dawn | `#DBDCE4` | `#23293F` | `#5166BE` |
 | Midnight Lavender | `#302C4B` | `#DAC9F8` | `#C6A9E3` |
 | Cosmic Haze | `#1D1D35` | `#D7DCED` | `#949FD0` |
 | Deep Nebula | `#241E3E` | `#D0C8E4` | `#988BBD` |
 | Mauve Night | `#201628` | `#E4D2E0` | `#B888B4` |
 | Nebula Core | `#161327` | `#D7D2E5` | `#9E88CB` |
 | Violet Dust | `#1E1930` | `#DDD7EB` | `#A894CC` |
+| Night Signal | `#1F2733` | `#D9E4EB` | `#99B6CB` |
+| Rainlit Avenue | `#233238` | `#DAE9EA` | `#9BC3C9` |
 
 Полные таблицы цветов — в [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
 

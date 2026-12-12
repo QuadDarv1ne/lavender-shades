@@ -7,9 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Added
+
+- Added three original city-night-inspired themes: Night Signal, Rainlit Avenue and Quiet Dawn.
+- Added generated previews and palette documentation for all eleven themes.
+
 ### Changed
 
-- Registered five new dark themes (Cosmic Haze, Deep Nebula, Mauve Night, Nebula Core and Violet Dust); all eight themes are included in the VSIX.
+- Registered five new dark themes (Cosmic Haze, Deep Nebula, Mauve Night, Nebula Core and Violet Dust); all eight themes are included in the 1.0.1 VSIX.
 - Reduced the interface background brightness across the three original themes by 8%.
 - Darkened low-contrast syntax colors in the light themes to preserve readability.
 - Muted saturated accents and softened near-white text across all eight themes.
