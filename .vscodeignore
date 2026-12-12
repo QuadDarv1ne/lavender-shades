@@ -13,8 +13,8 @@
 *.tar.gz
 *.vsix
 
-# Docs that aren't needed inside the extension
-CHANGELOG.md
+# Docs: CHANGELOG.md остаётся в пакете — Marketplace показывает его
+# на вкладке "Changelog". Не нужные внутри расширения доки:
 CONTRIBUTING.md
 CODE_OF_CONDUCT.md
 

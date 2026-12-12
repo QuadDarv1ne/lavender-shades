@@ -22,6 +22,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Marketplace metadata in `package.json`: `icon`, `galleryBanner`, `repository`, `bugs`, `homepage`, updated `engines` (VS Code 1.74+), extra keywords.
 - Semantic highlighting (`semanticTokenColors`) in all three themes, mapped from each theme's own palette: classes/interfaces/enums, functions/methods, properties, constants, template strings, documentation comments, modifiers, variables/parameters, type parameters.
 - CI workflow (`.github/workflows/ci.yml`): JSON validation, theme manifest checks and VSIX packaging on every push/PR.
+- Accessibility pass: syntax colors below WCAG 3:1 against the editor background were darkened within their hue — Azure Dawn template braces `{{ }}` (#8FB0D9 → #4E82C3) and markdown markers (#5A8DC8 → #4B82C3), Lilac Bloom template braces (#AB8FD2 → #9572C6). All token colors in all themes now meet 3:1.
+- `CHANGELOG.md` is now included in the VSIX (Marketplace "Changelog" tab).
 - MIT license.
 
 ### Theme palette reference

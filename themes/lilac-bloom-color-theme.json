@@ -704,7 +704,7 @@
       "name": "[JAVASCRIPT] — Docs Useless stuff",
       "scope": "punctuation.definition.bracket.curly",
       "settings": {
-        "foreground": "#AB8FD2"
+        "foreground": "#9572C6"
       }
     },
     {
