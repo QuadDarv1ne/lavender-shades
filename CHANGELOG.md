@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2026-12-13
+
+### Added
+
+- Initial release.
+- Three VS Code color themes by Dupley Maxim Igorevich:
+  - **Azure Dawn** — light theme, light blue-gray backgrounds with blue accents.
+  - **Lilac Bloom** — light theme, light lavender backgrounds with soft purple accents.
+  - **Midnight Lavender** — dark theme, dark purple backgrounds with pastel purple accents.
+- Extension manifest (`package.json`) registering all three themes.
+- Preview PNG for each theme.
+- MIT license.
+
+### Theme palette reference
+
+| Theme | Editor background | Foreground | Accent |
+| --- | --- | --- | --- |
+| Azure Dawn | `#E8EEF7` | `#1A2840` | `#2563EB` |
+| Lilac Bloom | `#F2EDF9` | `#2A1B47` | `#7C3AED` |
+| Midnight Lavender | `#241F44` | `#F5F0FF` | `#D4A8FF` |

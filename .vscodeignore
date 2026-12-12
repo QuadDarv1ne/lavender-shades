@@ -1,0 +1,22 @@
+# Files/folders excluded when `vsce package` builds the .vsix
+# Keep the extension minimal: only themes + manifest + README + previews.
+
+**/.gitignore
+**/.gitattributes
+.gitconfig
+.github/**
+.vscode/**
+.git/**
+
+# Source archives (release artifacts, not part of the extension)
+*.zip
+*.tar.gz
+*.vsix
+
+# Docs that aren't needed inside the extension
+CHANGELOG.md
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+
+# Misc
+*.log

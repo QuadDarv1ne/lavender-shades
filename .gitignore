@@ -1,0 +1,22 @@
+# Build artifacts
+*.vsix
+*.zip
+*.tar.gz
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor swap/backup files
+*.swp
+*.swo
+*~
+*.tmp
+
+# Logs
+*.log
+npm-debug.log*

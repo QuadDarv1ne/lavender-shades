@@ -1,0 +1,44 @@
+{
+  "name": "lavender-shades",
+  "displayName": "Lavender Shades",
+  "description": "A trio of VS Code color themes: Azure Dawn (light blue), Lilac Bloom (light purple) and Midnight Lavender (dark purple with pastel accents).",
+  "version": "1.0.0",
+  "publisher": "QuadDarv1ne",
+  "author": {
+    "name": "Dupley Maxim Igorevich",
+    "email": "maksimqwe42@mail.ru",
+    "url": "https://github.com/QuadDarv1ne"
+  },
+  "engines": {
+    "vscode": "^1.15.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "Light Theme",
+    "Blue Theme",
+    "Purple Theme",
+    "Lavender"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Azure Dawn",
+        "uiTheme": "vs",
+        "path": "./themes/azure-dawn-color-theme.json"
+      },
+      {
+        "label": "Lilac Bloom",
+        "uiTheme": "vs",
+        "path": "./themes/lilac-bloom-color-theme.json"
+      },
+      {
+        "label": "Midnight Lavender",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight-lavender-color-theme.json"
+      }
+    ]
+  },
+  "license": "MIT"
+}
