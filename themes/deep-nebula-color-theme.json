@@ -1,0 +1,1624 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Deep Nebula",
+  "type": "dark",
+  "colors": {
+    "activityBar.background": "#201c33",
+    "activityBar.border": "#1b172d",
+    "activityBar.dropBackground": "#302c4a",
+    "activityBar.foreground": "#d0c8e4",
+    "activityBar.inactiveForeground": "#d1c2f8",
+    "activityBarBadge.background": "#d7b8f6",
+    "activityBarBadge.foreground": "#2c2842",
+    "activityBar.activeBorder": "#d7b8f6",
+    "activityBar.activeBackground": "#302c4a",
+    "debugIcon.startForeground": "#f3dc9f",
+    "debugIcon.continueForeground": "#f3dc9f",
+    "debugIcon.disconnectForeground": "#f3dc9f",
+    "debugIcon.pauseForeground": "#f3dc9f",
+    "debugIcon.restartForeground": "#89cd62",
+    "debugIcon.stepBackForeground": "#f3dc9f",
+    "debugIcon.stepIntoForeground": "#f3dc9f",
+    "debugIcon.stepOutForeground": "#f3dc9f",
+    "debugIcon.stepOverForeground": "#f3dc9f",
+    "debugIcon.stopForeground": "#f39f9fF5",
+    "sideBar.background": "#201c33",
+    "sideBar.border": "#1b172d",
+    "sideBar.foreground": "#d0c8e4",
+    "sideBarSectionHeader.background": "#2c2842",
+    "sideBarSectionHeader.foreground": "#d9c9f8",
+    "sideBarTitle.foreground": "#d9c9f8",
+    "sideBarSectionHeader.border": "#2c2842",
+    "badge.background": "#988bbd",
+    "badge.foreground": "#241e3e",
+    "button.background": "#988bbd",
+    "button.foreground": "#241e3e",
+    "button.hoverBackground": "#b3aad2",
+    "button.secondaryBackground": "#d1c2f8CC",
+    "button.secondaryForeground": "#302c4a",
+    "button.secondaryHoverBackground": "#d1c2f8",
+    "checkbox.background": "#302c4a",
+    "checkbox.foreground": "#f3dc9f",
+    "contrastActiveBorder": "#f6f3fd00",
+    "contrastBorder": "#f6f3fd00",
+    "descriptionForeground": "#d1c2f8",
+    "selection.background": "#d7b8f6",
+    "dropdown.background": "#201c33",
+    "dropdown.border": "#302852",
+    "dropdown.foreground": "#d0c8e4",
+    "editor.background": "#241e3e",
+    "editor.foreground": "#d0c8e4",
+    "editorLineNumber.foreground": "#887ca8",
+    "editorCursor.foreground": "#bbafdd",
+    "editor.selectionBackground": "#3e3464",
+    "editor.inactiveSelectionBackground": "#302852",
+    "editor.selectionHighlightBackground": "#58497f",
+    "editor.linkedEditingBackground": "#ad96f2AA",
+    "editor.wordHighlightBackground": "#3e3464",
+    "editor.wordHighlightStrongBackground": "#514874",
+    "editor.findMatchBackground": "#988bbd66",
+    "editor.findMatchHighlightBackground": "#988bbd44",
+    "editor.findRangeHighlightBackground": "#e5e53036",
+    "editor.hoverHighlightBackground": "#2c284280",
+    "editor.lineHighlightBackground": "#3e3464",
+    "editor.lineHighlightBorder": "#332d4e",
+    "editor.rangeHighlightBackground": "#2d2845",
+    "editorLink.activeForeground": "#d1c2f8",
+    "editorIndentGuide.background": "#302852",
+    "editorIndentGuide.activeBackground": "#887ca8",
+    "editorRuler.foreground": "#d1c2f81C",
+    "editorOverviewRuler.border": "#1b172d",
+    "editorCodeLens.foreground": "#d1c2f8",
+    "editorBracketMatch.background": "#3e3464",
+    "editorBracketMatch.border": "#988bbd",
+    "editorOverviewRuler.commonContentForeground": "#e5bc2d55",
+    "editorOverviewRuler.currentContentForeground": "#f39f9f55",
+    "editorOverviewRuler.incomingContentForeground": "#89cd6255",
+    "editorError.foreground": "#dc8693",
+    "editorWarning.border": "#f6f3fd00",
+    "editorWarning.foreground": "#d5a7b6",
+    "editorGutter.background": "#353154",
+    "editorGutter.addedBackground": "#4e8a5e",
+    "editorGutter.deletedBackground": "#ae6471",
+    "editorGutter.modifiedBackground": "#8174be",
+    "diffEditor.insertedTextBackground": "#4e8a5e20",
+    "diffEditor.removedTextBackground": "#ae647120",
+    "editorGroup.border": "#1b172d",
+    "editorGroup.dropBackground": "#302c4aD0",
+    "editorGroupHeader.noTabsBackground": "#201c33",
+    "editorGroupHeader.tabsBackground": "#201c33",
+    "editorGroupHeader.tabsBorder": "#1b172d",
+    "tab.activeBackground": "#241e3e",
+    "tab.activeForeground": "#d0c8e4",
+    "tab.border": "#1b172d",
+    "tab.activeBorder": "#f3dc9f",
+    "tab.inactiveBackground": "#201c33",
+    "tab.inactiveForeground": "#d0c8e4",
+    "tab.unfocusedActiveForeground": "#d1c2f8",
+    "tab.unfocusedInactiveForeground": "#d1c2f8",
+    "tab.activeModifiedBorder": "#d1c2f8",
+    "tab.inactiveModifiedBorder": "#d1c2f866",
+    "tab.unfocusedActiveModifiedBorder": "#d1c2f866",
+    "tab.unfocusedInactiveModifiedBorder": "#d1c2f866",
+    "editorWidget.background": "#201c33",
+    "editorWidget.border": "#584d84",
+    "editorHoverWidget.background": "#201c33",
+    "editorHoverWidget.border": "#584d84",
+    "editorSuggestWidget.background": "#201c33",
+    "editorSuggestWidget.border": "#584d84",
+    "editorSuggestWidget.foreground": "#d0c8e4",
+    "editorSuggestWidget.highlightForeground": "#b3aad2",
+    "editorSuggestWidget.selectedBackground": "#3e3464",
+    "debugToolBar.background": "#2c2842",
+    "debugExceptionWidget.background": "#2c2842",
+    "debugExceptionWidget.border": "#d1c2f8",
+    "editorMarkerNavigation.background": "#4a607033",
+    "editorMarkerNavigationError.background": "#f39f9fF5",
+    "editorMarkerNavigationWarning.background": "#f3dc9f",
+    "editorWhitespace.foreground": "#302852",
+    "errorForeground": "#f39f9fF5",
+    "extensionButton.prominentBackground": "#a48bf1",
+    "extensionButton.prominentForeground": "#2c2842",
+    "extensionButton.prominentHoverBackground": "#f1ca92",
+    "focusBorder": "#988bbd88",
+    "foreground": "#887ca8",
+    "input.background": "#241e3e",
+    "input.border": "#302852",
+    "input.foreground": "#d0c8e4",
+    "input.placeholderForeground": "#887ca8AA",
+    "inputOption.activeBorder": "#d7b8f6",
+    "inputValidation.errorBackground": "#343052",
+    "inputValidation.errorBorder": "#f3dc9f",
+    "inputValidation.infoBackground": "#343052",
+    "inputValidation.infoBorder": "#343052",
+    "inputValidation.warningBackground": "#343052",
+    "inputValidation.warningBorder": "#f3dc9f",
+    "inputOption.activeBackground": "#493f6c",
+    "list.dropBackground": "#343052",
+    "list.activeSelectionBackground": "#3e3464",
+    "list.activeSelectionForeground": "#d0c8e4",
+    "list.focusBackground": "#343052",
+    "list.focusForeground": "#dac9f8",
+    "list.highlightForeground": "#b3aad2",
+    "list.hoverBackground": "#302852",
+    "list.hoverForeground": "#d9c9f8",
+    "list.inactiveSelectionBackground": "#3f3862",
+    "list.inactiveSelectionForeground": "#d9c9f8",
+    "merge.currentHeaderBackground": "#89cd6250",
+    "merge.currentContentBackground": "#89cd6250",
+    "merge.incomingHeaderBackground": "#d1c2f850",
+    "merge.incomingContentBackground": "#d1c2f850",
+    "notificationCenter.border": "#584d84",
+    "notificationCenterHeader.foreground": "#dac9f8",
+    "notificationCenterHeader.background": "#ac92f2",
+    "notificationToast.border": "#2c2842",
+    "notifications.foreground": "#d0c8e4",
+    "notifications.background": "#201c33",
+    "notifications.border": "#302852",
+    "notificationLink.foreground": "#b3aad2",
+    "panel.background": "#1b172d",
+    "panel.border": "#1b172d",
+    "panelTitle.activeBorder": "#f3dc9f",
+    "panelTitle.activeForeground": "#dac9f8",
+    "panelTitle.inactiveForeground": "#a8abcf",
+    "peekView.border": "#988bbd",
+    "peekViewEditor.background": "#241e3e",
+    "peekViewEditor.matchHighlightBackground": "#2a445700",
+    "peekViewEditorGutter.background": "#343052",
+    "peekViewResult.background": "#201c33",
+    "peekViewResult.fileForeground": "#AAA",
+    "peekViewResult.lineForeground": "#dac9f8",
+    "peekViewResult.matchHighlightBackground": "#343052",
+    "peekViewResult.selectionBackground": "#493f6c",
+    "peekViewResult.selectionForeground": "#dac9f8",
+    "peekViewTitle.background": "#1b172d",
+    "peekViewTitleDescription.foreground": "#AAA",
+    "peekViewTitleLabel.foreground": "#f3dc9f",
+    "pickerGroup.border": "#2c2842",
+    "pickerGroup.foreground": "#d1c2f8",
+    "progressBar.background": "#988bbd",
+    "scrollbar.shadow": "#00000033",
+    "scrollbarSlider.background": "#887ca855",
+    "scrollbarSlider.hoverBackground": "#887ca888",
+    "scrollbarSlider.activeBackground": "#988bbdAA",
+    "statusBar.border": "#1b172d",
+    "statusBar.background": "#201c33",
+    "statusBar.foreground": "#d0c8e4",
+    "statusBar.debuggingBackground": "#1b172d",
+    "statusBar.debuggingForeground": "#d0c8e4",
+    "statusBar.noFolderBackground": "#201c33",
+    "statusBar.noFolderForeground": "#d1c2f8",
+    "statusBarItem.activeBackground": "#9c7fef",
+    "statusBarItem.hoverBackground": "#9c7fef",
+    "statusBarItem.prominentBackground": "#2c2842",
+    "statusBarItem.prominentHoverBackground": "#343052",
+    "terminal.background": "#1b172d",
+    "terminal.foreground": "#d0c8e4",
+    "terminal.ansiBlack": "#302852",
+    "terminal.ansiRed": "#dc8693",
+    "terminal.ansiGreen": "#9cc4a0",
+    "terminal.ansiYellow": "#d5a7b6",
+    "terminal.ansiBlue": "#91aad3",
+    "terminal.ansiMagenta": "#bc94c8",
+    "terminal.ansiCyan": "#a6bcd2",
+    "terminal.ansiWhite": "#d0c8e4",
+    "terminal.ansiBrightBlack": "#887ca8",
+    "terminal.ansiBrightRed": "#e595a2",
+    "terminal.ansiBrightGreen": "#a6caaa",
+    "terminal.ansiBrightYellow": "#dab0be",
+    "terminal.ansiBrightBlue": "#9cb3d8",
+    "terminal.ansiBrightMagenta": "#c39fce",
+    "terminal.ansiBrightCyan": "#afc3d6",
+    "terminal.ansiBrightWhite": "#d5cee7",
+    "terminalCursor.background": "#f3dc9f",
+    "terminalCursor.foreground": "#bbafdd",
+    "gitDecoration.modifiedResourceForeground": "#b3aad2",
+    "gitDecoration.deletedResourceForeground": "#dc8693",
+    "gitDecoration.untrackedResourceForeground": "#6aa878",
+    "gitDecoration.ignoredResourceForeground": "#887ca8",
+    "gitDecoration.conflictingResourceForeground": "#d5a7b6",
+    "textBlockQuote.background": "#2c2842",
+    "textBlockQuote.border": "#ac92f2",
+    "textCodeBlock.background": "#2c2842",
+    "textLink.activeForeground": "#bfb7d9",
+    "textLink.foreground": "#b3aad2",
+    "textPreformat.foreground": "#f3dc9f",
+    "textSeparator.foreground": "#2c2842",
+    "titleBar.activeBackground": "#201c33",
+    "titleBar.activeForeground": "#d0c8e4",
+    "titleBar.inactiveBackground": "#2c2842",
+    "titleBar.inactiveForeground": "#a8abcf",
+    "walkThrough.embeddedEditorBackground": "#2c2842",
+    "welcomePage.buttonBackground": "#2c2842",
+    "welcomePage.buttonHoverBackground": "#322d4c",
+    "widget.shadow": "#00000042",
+    "breadcrumb.foreground": "#887ca8",
+    "breadcrumb.focusForeground": "#b3aad2",
+    "breadcrumb.activeSelectionForeground": "#d0c8e4",
+    "breadcrumbPicker.background": "#201c33",
+    "settings.headerForeground": "#dac9f8",
+    "settings.dropdownBackground": "#2c2842",
+    "settings.checkboxBackground": "#2c2842",
+    "settings.textInputBackground": "#2c2842",
+    "settings.numberInputBackground": "#2c2842",
+    "settings.dropdownForeground": "#d9c9f8",
+    "settings.checkboxForeground": "#d9c9f8",
+    "settings.textInputForeground": "#d9c9f8",
+    "settings.numberInputForeground": "#d9c9f8",
+    "settings.dropdownBorder": "#2c2842",
+    "settings.checkboxBorder": "#2c2842",
+    "settings.textInputBorder": "#2c2842",
+    "settings.numberInputBorder": "#2c2842",
+    "settings.dropdownListBorder": "#343052",
+    "settings.modifiedItemIndicator": "#f3dc9f",
+    "menu.separatorBackground": "#302852",
+    "editor.snippetTabstopHighlightBackground": "#ac92f262",
+    "editor.snippetTabstopHighlightBorder": "#ac92f262",
+    "editor.snippetFinalTabstopHighlightBackground": "#ac92f262",
+    "editor.snippetFinalTabstopHighlightBorder": "#ac92f262",
+    "listFilterWidget.background": "#343052",
+    "listFilterWidget.outline": "#343052",
+    "listFilterWidget.noMatchesOutline": "#f39f9fF5",
+    "sash.hoverBorder": "#f3dc9f",
+    "editorLineNumber.activeForeground": "#d9c9f8",
+    "editor.findMatchBorder": "#b3aad2",
+    "tab.activeBorderTop": "#988bbd",
+    "minimap.background": "#201c33",
+    "minimapSlider.hoverBackground": "#d7b8f655",
+    "minimapSlider.activeBackground": "#d7b8f688",
+    "titleBar.border": "#1b172d",
+    "breadcrumb.background": "#201c33",
+    "menu.background": "#201c33",
+    "menu.foreground": "#d0c8e4"
+  },
+  "tokenColors": [
+    {
+      "name": "[COMMENTS] — The main comments color",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#9A93B2"
+      }
+    },
+    {
+      "name": "[Entity] — The main Entity color",
+      "scope": "entity",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[Constant] — The main constants color",
+      "scope": "constant",
+      "settings": {
+        "foreground": "#D3BC99"
+      }
+    },
+    {
+      "name": "[Keyword] — The main color for Keyword",
+      "scope": [
+        "keyword, storage.type.class.js"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[Meta] — The main color for Meta",
+      "scope": "meta",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[invalid] — The main color for invalid",
+      "scope": "invalid",
+      "settings": {
+        "foreground": "#D28E9A"
+      }
+    },
+    {
+      "name": "[Meta Brace] — The main color for Meta Brace",
+      "scope": [
+        "meta.brace",
+        "punctuation.definition.parameters.begin.js",
+        "punctuation.definition.parameters.end.js"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[Punctuation] — The main color for Punctuation",
+      "scope": "punctuation",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[Punctuation] — Color for Punctuation Parameters",
+      "scope": "punctuation.definition.parameters",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[Punctuation] — Color for Punctuation Template Expression",
+      "scope": "punctuation.definition.template-expression",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[Storage] — The main color for Storage",
+      "scope": "storage",
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[Storage] — The color for Storage Type Arrow Function",
+      "scope": "storage.type.function.arrow",
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[String]",
+      "scope": [
+        "string",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[String] Template Color",
+      "scope": [
+        "string.template",
+        "punctuation.definition.string.template"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[Support]",
+      "scope": "support",
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[Support] Function Colors",
+      "scope": "support.function",
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[Support] Variable Property DOM Colors",
+      "scope": "support.variable.property.dom",
+      "settings": {
+        "foreground": "#B8B1CA"
+      }
+    },
+    {
+      "name": "[Variable]",
+      "scope": "variable",
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[INI] - Color for Entity",
+      "scope": [
+        "source.ini entity",
+        "meta.embedded.block.ini",
+        "source.ini"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[INI] - Color for Keyword",
+      "scope": [
+        "source.ini keyword",
+        "keyword.other.definition.ini"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[INI] - Color for Punctuation Definition",
+      "scope": [
+        "source.ini punctuation.definition"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[INI] - Color for Punctuation Separator",
+      "scope": [
+        "source.ini punctuation.separator",
+        "punctuation.separator.key-value.ini"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[CSS] - Color for Entity",
+      "scope": [
+        "source.css entity",
+        "source.stylus entity"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[CSS] - Color for Class Selector",
+      "scope": "entity.other.attribute-name.class.css",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[CSS] - Color for ID Selector",
+      "scope": [
+        "entity.other.attribute-name.id.css",
+        "entity.other.attribute-name.pseudo-class.css"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[CSS] - Color for Element Selector",
+      "scope": "entity.name.tag",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[CSS] - Color for Support",
+      "scope": [
+        "source.css support",
+        "entity.name.tag.css",
+        "source.stylus support"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[CSS] - Color for Constant",
+      "scope": [
+        "source.css constant",
+        "source.css support.constant",
+        "source.stylus constant",
+        "source.stylus support.constant"
+      ],
+      "settings": {
+        "foreground": "#D3BC99"
+      }
+    },
+    {
+      "name": "[CSS] - Color for String",
+      "scope": [
+        "source.css string",
+        "source.css punctuation.definition.string",
+        "source.stylus string",
+        "source.stylus punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[CSS] - Color for Variable",
+      "scope": [
+        "source.css variable",
+        "source.stylus variable"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[HTML] - Color for Entity Name",
+      "scope": [
+        "text.html.basic entity.name",
+        "punctuation.definition.tag.html",
+        "entity.name.tag.inline.any.html",
+        "meta.tag.other.html",
+        "meta.tag.inline.any.html",
+        "punctuation.definition.tag.begin.html",
+        "punctuation.definition.tag.end.html",
+        "entity.name.tag",
+        "meta.tag.other.html",
+        "meta.tag.other.js",
+        "meta.tag.other.tsx",
+        "entity.name.tag.tsx",
+        "entity.name.tag.js",
+        "entity.name.tag",
+        "meta.tag.js",
+        "meta.tag.tsx",
+        "meta.tag.html"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[HTML] - Color for ID value",
+      "scope": "meta.toc-list.id.html",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[HTML] - Color for Entity Other",
+      "scope": "text.html.basic entity.other",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[HTML] - Color for Script Tag",
+      "scope": "meta.tag.metadata.script.html entity.name.tag.html",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[HTML] - Quotes. Different color to handle expanded selection",
+      "scope": "punctuation.definition.string.begin, punctuation.definition.string.end",
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[HTML/PUG] Equals Sign",
+      "scope": [
+        "meta.tag.inline.any.html",
+        "meta.tag.other"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[JSON] - Color for Support",
+      "scope": "source.json support",
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[JSON] - Color for String",
+      "scope": [
+        "source.json string",
+        "source.json punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] - Color for Storage Type Function",
+      "scope": "source.js storage.type.function",
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] - Color for Variable Language",
+      "scope": "variable.language, entity.name.type.class.js",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] - Color for Inherited Component",
+      "scope": [
+        "entity.other.inherited-class"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] - Color for React Extends keyword",
+      "scope": [
+        "storage.type.extends.js",
+        "storage.type.class.jsdoc"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] — Docs Keywords",
+      "scope": "punctuation.definition.block.tag.jsdoc",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] — Doc Var Types",
+      "scope": [
+        "variable.other.jsdoc",
+        "entity.name.type.instance.jsdoc"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] — Var Types",
+      "scope": [
+        "variable.other.constant"
+      ],
+      "settings": {
+        "foreground": "#D3BC99"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT REACT] — JSX HTML",
+      "scope": [
+        "punctuation.definition.tag.begin.js",
+        "punctuation.definition.tag.end.js"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT REACT] — JSX HTML Children Text",
+      "scope": "meta.jsx.children.js",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] — Storage types",
+      "scope": [
+        "storage.type",
+        "storage.type.class",
+        "storage.modifier",
+        "keyword.control",
+        "keyword.operator"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] — Docs Useless stuff",
+      "scope": "punctuation.definition.bracket.curly",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "Typescript React Assignment Operator",
+      "scope": [
+        "keyword.operator.assignment.tsx",
+        "keyword.operator.assignment.jsx"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] Keyword Operator Assignment",
+      "scope": "keyword.operator.assignment",
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] Typescript/React Children",
+      "scope": "meta.jsx.children.tsx",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] - Object keys",
+      "scope": "meta.object-literal.key.js",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "Typescript/React Classnames and Modules",
+      "scope": [
+        "entity.name.type.class.tsx",
+        "entity.name.type.class.jsx",
+        "variable.other.readwrite.alias.tsx",
+        "variable.other.readwrite.tsx",
+        "variable.other.readwrite.alias.ts",
+        "variable.other.readwrite.alias.jsx",
+        "variable.other.readwrite.alias.js",
+        "variable.other.object.tsx",
+        "variable.other.object.jsx",
+        "variable.other.object",
+        "support.class.component.tsx",
+        "support.class.component.jsx",
+        "entity.name.type.tsx",
+        "entity.name.type.jsx",
+        "variable.other.readwrite",
+        "variable.other.object.js"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] - .something",
+      "scope": [
+        "variable.other.property",
+        "variable.other.object.property"
+      ],
+      "settings": {
+        "foreground": "#B8B1CA"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] - Color for Text inside JSX",
+      "scope": "JSXNested",
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[JAVASCRIPT] - Parameters",
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#CAB8D2"
+      }
+    },
+    {
+      "name": "[PYTHON] - Color for Self Argument",
+      "scope": "variable.parameter.function.language.special.self.python",
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[PYTHON] - Functions",
+      "scope": [
+        "meta.function-call.python",
+        "meta.function-call.generic.python",
+        "support.function.builtin.python"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[TYPESCRIPT] - Color for Entity Name Type",
+      "scope": "source.ts entity.name.type",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[TYPESCRIPT] - Color for Keyword",
+      "scope": "source.ts keyword",
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[TYPESCRIPT] - Color for Punctuation Parameters",
+      "scope": "source.ts punctuation.definition.parameters",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[TYPESCRIPT] - Color for Punctuation Arrow Parameters",
+      "scope": "meta.arrow.ts punctuation.definition.parameters",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[TYPESCRIPT] - Color for Storage",
+      "scope": "source.ts storage",
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Heading Name Section",
+      "scope": [
+        "entity.name.section.markdown",
+        "markup.heading.setext.1.markdown",
+        "markup.heading.setext.2.markdown"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Diff Code Inserted Block",
+      "scope": [
+        "markup.inserted.diff",
+        "punctuation.definition.inserted.diff"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Diff Deleted Code Block",
+      "scope": [
+        "markup.deleted.diff",
+        "punctuation.definition.deleted.diff"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Diff Meta text",
+      "scope": [
+        "meta.embedded.block.diff"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Paragraph",
+      "scope": "meta.paragraph.markdown",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Comment Punctuation",
+      "scope": [
+        "punctuation.definition.from-file.diff",
+        "meta.diff.header.from-file"
+      ],
+      "settings": {
+        "foreground": "#9A93B2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Text inside inline code block `code`",
+      "scope": "markup.inline.raw.string.markdown",
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Quote Punctuation",
+      "scope": "beginning.punctuation.definition.quote.markdown",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Quote Paragraph",
+      "scope": [
+        "markup.quote.markdown meta.paragraph.markdown",
+        "punctuation.definition.quote.begin.markdown"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Separator",
+      "scope": "meta.separator.markdown",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Emphasis Bold",
+      "scope": "markup.bold.markdown",
+      "settings": {
+        "fontStyle": "bold",
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Emphasis Italic",
+      "scope": "markup.italic.markdown",
+      "settings": {
+        "fontStyle": "italic",
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Lists",
+      "scope": [
+        "beginning.punctuation.definition.list.markdown",
+        "punctuation.definition.list.begin.markdown",
+        "markup.list.unnumbered.markdown"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Link/Image title string",
+      "scope": [
+        "string.other.link.description.title.markdown punctuation.definition.string.markdown",
+        "meta.link.inline.markdown string.other.link.description.title.markdown",
+        "string.other.link.description.title.markdown punctuation.definition.string.begin.markdown",
+        "string.other.link.description.title.markdown punctuation.definition.string.end.markdown",
+        "meta.image.inline.markdown string.other.link.description.title.markdown"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Link Title",
+      "scope": [
+        "meta.link.inline.markdown string.other.link.title.markdown",
+        "meta.link.reference.markdown string.other.link.title.markdown",
+        "meta.link.reference.def.markdown markup.underline.link.markdown"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Link/Image Title",
+      "scope": [
+        "markup.underline.link.markdown",
+        "string.other.link.description.title.markdown"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Inline Code",
+      "scope": [
+        "fenced_code.block.language",
+        "markup.inline.raw.markdown"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - Color for Punctuation — Heading, `Code` and fenced ```code blocks```, **Bold**",
+      "scope": [
+        "punctuation.definition.markdown",
+        "punctuation.definition.raw.markdown",
+        "punctuation.definition.heading.markdown",
+        "punctuation.definition.bold.markdown",
+        "punctuation.definition.italic.markdown"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - LINK Brackets",
+      "scope": [
+        "meta.link.inline.markdown punctuation.definition.string.begin.markdown",
+        "meta.link.inline.markdown punctuation.definition.string.end.markdown",
+        "meta.link.reference.markdown punctuation.definition.string.begin.markdown",
+        "meta.link.reference.markdown punctuation.definition.string.end.markdown",
+        "string.other.link.description.markdown"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - IMG LINK Brackets",
+      "scope": [
+        "meta.image.inline.markdown punctuation.definition.string.begin.markdown",
+        "meta.image.inline.markdown punctuation.definition.string.end.markdown",
+        "string.other.link.description.markdown"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[MARKDOWN] - LINK ALT URI",
+      "scope": [
+        "markup.underline.link.markdown",
+        "punctuation.definition.metadata.markdown",
+        "markup.underline.link.image.markdown",
+        "constant.other.reference.link.markdown",
+        "punctuation.definition.constant.markdown",
+        "punctuation.definition.constant.begin.markdown",
+        "punctuation.definition.constant.end.markdown"
+      ],
+      "settings": {
+        "foreground": "#D3BC99"
+      }
+    },
+    {
+      "name": "[PUG] - Color for Entity Name",
+      "scope": "text.jade entity.name",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[PUG] - Types",
+      "scope": [
+        "storage.type.function.pug"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[PUG] - Var Params",
+      "scope": [
+        "variable.parameter.function.js"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[PUG] - Imports",
+      "scope": [
+        "variable.control.import.include.pug"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[PUG] - Color for String Interpolated",
+      "scope": "text.jade string.interpolated",
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[C#] - Color for Annotations",
+      "scope": "storage.type.cs",
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[C#] - Color for Properties",
+      "scope": "entity.name.variable.property.cs",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[C#] - Color for Storage modifiers",
+      "scope": "storage.modifier.cs",
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[PHP] - Color for Entity",
+      "scope": [
+        "source.php entity",
+        "variable.other.class.php"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[PHP] - Docs Keywords",
+      "scope": [
+        "keyword.other.phpdoc.php"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[PHP] - Functions",
+      "scope": [
+        "entity.name.function.php",
+        "support.function.basic_functions.php",
+        "meta.function-call.php",
+        "variable.other.property"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[PHP] - Variables",
+      "scope": [
+        "variable.other.php",
+        "punctuation.definition.variable.php",
+        "variable.other.global.php",
+        "variable.language.this.php"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[PHP] - Color for Storage Modifiers",
+      "scope": [
+        "storage.modifier.php",
+        "keyword.other.namespace.php"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[YML] — KEYWORDS",
+      "scope": [
+        "entity.name.tag.yaml"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[YML] — Punctuation",
+      "scope": [
+        "punctuation.definition.block.sequence.item.yaml"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[PHP] - Keywords for definition",
+      "scope": [
+        "storage.type.function.php",
+        "meta.function.parameters.php"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[PHP Blade] - Keywords for definition",
+      "scope": [
+        "keyword.blade"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[PHP Blade] - Punctuation",
+      "scope": [
+        "begin.bracket.round.blade.php",
+        "end.bracket.round.blade.php"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[PHP Blade] - Construct",
+      "scope": [
+        "support.function.construct.begin.blade",
+        "support.function.construct.end.blade"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[GO] - Keywords for definition",
+      "scope": [
+        "keyword.package.go",
+        "keyword.import.go"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[GO] - Functions",
+      "scope": [
+        "keyword.function.go"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[GO] - Variables",
+      "scope": [
+        "variable.other.assignment.go"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[GO] - Punctuation",
+      "scope": [
+        "punctuation.definition.string.begin.go",
+        "punctuation.definition.string.end.go",
+        "support.function.go"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[RUBY] - Interpolation Quoted Double & Block Inline",
+      "scope": [
+        "punctuation.section.embedded.end.ruby",
+        "punctuation.section.embedded.begin.ruby",
+        "punctuation.section.scope.begin.ruby",
+        "punctuation.section.scope.end.ruby"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[RUBY] - Constant",
+      "scope": "variable.other.constant.ruby",
+      "settings": {
+        "foreground": "#D3BC99"
+      }
+    },
+    {
+      "name": "[RUBY] - Class",
+      "scope": "entity.name.type.class.ruby",
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[RUBY] - Variables",
+      "scope": [
+        "variable.other.block.ruby",
+        "variable.other.ruby"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[RUBY] - Separators",
+      "scope": "punctuation.separator.other.ruby",
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[RUBY] - Special Methods",
+      "scope": "keyword.other.special-method.ruby",
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[SHELL] - Function Keyword",
+      "scope": [
+        "storage.type.function.shell"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[SHELL] - Var Other",
+      "scope": [
+        "variable.other.special.shell",
+        "punctuation.definition.variable.shell"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[GRAPHQL] — Variable",
+      "scope": [
+        "variable.graphql"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[GRAPHQL] — Keywords",
+      "scope": [
+        "keyword.operation.graphql"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[SQL] Source",
+      "scope": [
+        "source.sql"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[SQL] — Keywords",
+      "scope": [
+        "source.sql keyword.other",
+        "support.function.mysqli.php"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[SQL] — Functions Used",
+      "scope": [
+        "support.function.mysqli.php",
+        "source.sql support.function"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[SQL] — RegExp String",
+      "scope": [
+        "string.regexp",
+        "string.regexp keyword.other"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[SQL] — Other keywords",
+      "scope": [
+        "keyword.other.DML.sql"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[TOML] — SYNTAX",
+      "scope": [
+        "punctuation.definition.table.array.toml"
+      ],
+      "settings": {
+        "foreground": "#ADA8C2"
+      }
+    },
+    {
+      "name": "[TOML] — Other keywords",
+      "scope": [
+        "entity.other.attribute-name.table.array.toml",
+        "entity.other.attribute-name.table.toml"
+      ],
+      "settings": {
+        "foreground": "#A9B6D6"
+      }
+    },
+    {
+      "name": "[TOML] — Keywords",
+      "scope": [
+        "keyword.key.toml"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[DOCKER] — Keywords",
+      "scope": [
+        "keyword.other.special-method.dockerfile"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "[RUST] — Keywords",
+      "scope": [
+        "keyword.other.rust"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[RUST] — Keyword Fn",
+      "scope": [
+        "keyword.other.fn.rust"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[ENV] — Keyword",
+      "scope": [
+        "keyword.other.env"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[ENV] — Variable",
+      "scope": [
+        "variable.other.env"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[ENV] — Source",
+      "scope": [
+        "source.env"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[ENV] — Punctuation",
+      "scope": [
+        "keyword.other.template.begin.env",
+        "keyword.other.template.end.env",
+        "keyword.operator.assignment.env"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[JS] — Double Destructure of Object",
+      "scope": [
+        "variable.object.property"
+      ],
+      "settings": {
+        "foreground": "#B8B1CA"
+      }
+    },
+    {
+      "name": "[JS] — Regex",
+      "scope": [
+        "string.regexp.js"
+      ],
+      "settings": {
+        "foreground": "#A9BEAD"
+      }
+    },
+    {
+      "name": "[CSV] — Keyword 2",
+      "scope": [
+        "keyword.rainbow2"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[NIM] — Keyword",
+      "scope": [
+        "keyword.other.nim",
+        "keyword.other"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[NIM] — boolean",
+      "scope": [
+        "keyword.boolean"
+      ],
+      "settings": {
+        "foreground": "#B8AED7"
+      }
+    },
+    {
+      "name": "[NIM] — {}",
+      "scope": [
+        "punctuation.pragma.start.nim",
+        "punctuation.pragma.end.nim",
+        "entity.name.function.nim"
+      ],
+      "settings": {
+        "foreground": "#C9AECE"
+      }
+    },
+    {
+      "name": "Deleted",
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "Inserted",
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "Underline",
+      "scope": [
+        "markup.underline"
+      ],
+      "settings": {
+        "fontStyle": "underline",
+        "foreground": "#D0C8E4"
+      }
+    },
+    {
+      "name": "[ITALICS] All the awesome italics live here.",
+      "scope": [
+        "modifier",
+        "this",
+        "comment",
+        "storage.modifier",
+        "entity.other.attribute-name",
+        "entity.other.attribute-name.html",
+        "punctuation.definition.comment",
+        "text.html.basic entity.other",
+        "entity.other.attribute-name",
+        "markup.quote.markdown meta.paragraph.markdown",
+        "markup.italic.markdown",
+        "text.jade entity.other.attribute-name.tag",
+        "keyword.control.from",
+        "entity.other.attribute-name.tag.pug"
+      ],
+      "settings": {
+        "fontStyle": "italic",
+        "foreground": "#9A93B2"
+      }
+    }
+  ],
+  "semanticTokenColors": {
+    "function": "#C9AECE",
+    "method": "#C9AECE",
+    "memberOperatorFunction": "#ADA8C2",
+    "property": "#B8B1CA",
+    "variable.other.property": "#B8B1CA",
+    "variable.other.constant": "#D3BC99",
+    "enumMember": "#D0C8E4",
+    "builtinConstant": "#D0C8E4",
+    "string.escape": "#A9BEAD",
+    "comment.documentation": "#9A93B2",
+    "modifier": "#B8AED7",
+    "variable": "#D0C8E4",
+    "parameter": "#CAB8D2",
+    "type": "#A9B6D6",
+    "typeParameter": "#D0C8E4"
+  }
+}

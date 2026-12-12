@@ -6,14 +6,19 @@
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Документация RU](https://img.shields.io/badge/docs-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.md)
 
-**A trio of VS Code color themes: Azure Dawn (light blue), Lilac Bloom
-(light purple) and Midnight Lavender (dark purple with pastel accents).**
+**Eight VS Code color themes: two soft light palettes and six dark lavender,
+violet and cosmic-night variations.**
 
-The three themes follow a day-to-night arc — dawn, bloom, midnight.
+The collection includes Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic
+Haze, Deep Nebula, Mauve Night, Nebula Core and Violet Dust.
 
-| Azure Dawn | Lilac Bloom | Midnight Lavender |
+Visual previews of all eight themes:
+
+| Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: |
-| ![Azure Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-dawn.png) | ![Lilac Bloom](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/lilac-bloom.png) | ![Midnight Lavender](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/midnight-lavender.png) |
+| ![Azure Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-dawn.png) | ![Lilac Bloom](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/lilac-bloom.png) | ![Midnight Lavender](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/midnight-lavender.png) | ![Cosmic Haze](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/cosmic-haze.png) |
+| Deep Nebula | Mauve Night | Nebula Core | Violet Dust |
+| ![Deep Nebula](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/deep-nebula.png) | ![Mauve Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/mauve-night.png) | ![Nebula Core](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/nebula-core.png) | ![Violet Dust](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/violet-dust.png) |
 
 **Author:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7) / Maksim Igorevich Dupley
 
@@ -29,9 +34,14 @@ The three themes follow a day-to-night arc — dawn, bloom, midnight.
 
 | Theme | Type | Editor BG | Accent | Description |
 | --- | --- | --- | --- | --- |
-| **Azure Dawn** | light | `#E8EEF7` | `#2563EB` | Light blue-gray backgrounds with blue accents. Like an early morning sky. |
-| **Lilac Bloom** | light | `#F2EDF9` | `#7C3AED` | Light lavender backgrounds with soft purple accents. Like lilacs in full bloom. |
-| **Midnight Lavender** | dark | `#241F44` | `#D4A8FF` | Dark purple backgrounds with pastel purple accents. Like a midnight lavender field. |
+| **Azure Dawn** | light | `#D5DBE3` | `#3662C4` | Soft blue-gray backgrounds with muted blue accents. |
+| **Lilac Bloom** | light | `#DFDAE5` | `#7747C8` | Light lavender backgrounds with subdued purple accents. |
+| **Midnight Lavender** | dark | `#302C4B` | `#C6A9E3` | Dark purple backgrounds with gentle pastel accents. |
+| **Cosmic Haze** | dark | `#1D1D35` | `#949FD0` | A misty blue-violet cosmic palette. |
+| **Deep Nebula** | dark | `#241E3E` | `#988BBD` | Deep violet nebula shades. |
+| **Mauve Night** | dark | `#201628` | `#B888B4` | A night palette with soft mauve tones. |
+| **Nebula Core** | dark | `#161327` | `#9E88CB` | A subdued dark palette with a lavender glow. |
+| **Violet Dust** | dark | `#1E1930` | `#A894CC` | Deep violet shades with powdery accents. |
 
 ## Install
 
@@ -44,7 +54,7 @@ The three themes follow a day-to-night arc — dawn, bloom, midnight.
 4. Select the downloaded `.vsix` file.
 5. Restart VS Code.
 6. Command Palette → **Preferences: Color Theme** → pick
-   `Azure Dawn`, `Lilac Bloom`, or `Midnight Lavender`.
+   any of the eight available themes.
 
 ### Option B — Build from source
 
@@ -61,7 +71,7 @@ Then install the generated `.vsix` as in Option A.
 1. Copy `themes/*.json` into `~/.vscode/extensions/lavender-shades/themes/`.
 2. Copy `package.json` into `~/.vscode/extensions/lavender-shades/`.
 3. Restart VS Code.
-4. Command Palette → **Preferences: Color Theme** → pick one of the three.
+4. Command Palette → **Preferences: Color Theme** → pick one of the eight.
 
 ## Repository structure
 
@@ -72,16 +82,29 @@ lavender-shades/
 ├── CHANGELOG.md                            # release history and palette tables
 ├── LICENSE                                 # MIT license
 ├── icon.png                                # extension icon for the Marketplace
-├── package.json                            # extension manifest: registers all three themes
+├── package.json                            # extension manifest: registers all eight themes
 ├── preview/                                # theme preview screenshots
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
 │   ├── midnight-lavender.png
+│   ├── cosmic-haze.png
+│   ├── deep-nebula.png
+│   ├── mauve-night.png
+│   ├── nebula-core.png
+│   ├── violet-dust.png
 │   └── support-sbp-qr.png                  # SBP QR code for supporting the author
-└── themes/                                 # theme JSON files
+├── themes/                                 # theme JSON files
     ├── azure-dawn-color-theme.json         # light: blue-gray early morning sky
     ├── lilac-bloom-color-theme.json        # light: blooming lavender
-    └── midnight-lavender-color-theme.json  # dark: lavender midnight
+    ├── midnight-lavender-color-theme.json  # dark: lavender midnight
+    ├── cosmic-haze-color-theme.json        # dark: cosmic haze
+    ├── deep-nebula-color-theme.json        # dark: deep nebula
+    ├── mauve-night-color-theme.json        # dark: mauve night
+    ├── nebula-core-color-theme.json        # dark: nebula core
+    └── violet-dust-color-theme.json        # dark: violet dust
+└── scripts/
+    ├── generate-previews.ps1
+    └── validate-themes.js
 ```
 
 ## Development
@@ -93,6 +116,8 @@ Each theme is a standalone JSON file under `themes/`. To tweak a theme:
 3. Reload VS Code (`Ctrl/Cmd+Shift+P` → **Developer: Reload Window**) to see
    the changes if the theme is already selected.
 
+To regenerate the preview images on Windows, run `npm run previews`.
+
 ## Palettes
 
 Each theme is built on its own palette: colors were hand-picked for readable
@@ -100,9 +125,14 @@ syntax highlighting and a comfortable UI.
 
 | Theme | Editor background | Foreground | Accent |
 | --- | --- | --- | --- |
-| Azure Dawn | `#E8EEF7` | `#1A2840` | `#2563EB` |
-| Lilac Bloom | `#F2EDF9` | `#2A1B47` | `#7C3AED` |
-| Midnight Lavender | `#241F44` | `#F5F0FF` | `#D4A8FF` |
+| Azure Dawn | `#D5DBE3` | `#1E293C` | `#3662C4` |
+| Lilac Bloom | `#DFDAE5` | `#2C2042` | `#7747C8` |
+| Midnight Lavender | `#302C4B` | `#DAC9F8` | `#C6A9E3` |
+| Cosmic Haze | `#1D1D35` | `#D7DCED` | `#949FD0` |
+| Deep Nebula | `#241E3E` | `#D0C8E4` | `#988BBD` |
+| Mauve Night | `#201628` | `#E4D2E0` | `#B888B4` |
+| Nebula Core | `#161327` | `#D7D2E5` | `#9E88CB` |
+| Violet Dust | `#1E1930` | `#DDD7EB` | `#A894CC` |
 
 Full color tables — in [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
 

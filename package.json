@@ -1,7 +1,7 @@
 {
   "name": "lavender-shades",
   "displayName": "Lavender Shades",
-  "description": "A trio of VS Code color themes: Azure Dawn (light blue), Lilac Bloom (light purple) and Midnight Lavender (dark purple with pastel accents). Syntax and UI colors tuned for readability (WCAG AA), with semantic highlighting support.",
+  "description": "Eight VS Code color themes: two soft light palettes and six dark lavender, violet and nebula palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
   "version": "1.0.1",
   "publisher": "maestro7it",
   "author": {
@@ -62,10 +62,40 @@
         "label": "Midnight Lavender",
         "uiTheme": "vs-dark",
         "path": "./themes/midnight-lavender-color-theme.json"
+      },
+      {
+        "label": "Cosmic Haze",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cosmic-haze-color-theme.json"
+      },
+      {
+        "label": "Deep Nebula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/deep-nebula-color-theme.json"
+      },
+      {
+        "label": "Mauve Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mauve-night-color-theme.json"
+      },
+      {
+        "label": "Nebula Core",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nebula-core-color-theme.json"
+      },
+      {
+        "label": "Violet Dust",
+        "uiTheme": "vs-dark",
+        "path": "./themes/violet-dust-color-theme.json"
       }
     ]
   },
   "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate-themes.js",
+    "previews": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-previews.ps1",
+    "package": "npx --yes @vscode/vsce package --no-dependencies"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/QuadDarv1ne/lavender-shades.git"

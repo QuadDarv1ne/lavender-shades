@@ -5,6 +5,7 @@
 **/.gitattributes
 .gitconfig
 .github/**
+scripts/**
 .vscode/**
 .git/**
 

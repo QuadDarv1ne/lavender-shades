@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Unreleased
+
+### Changed
+
+- Registered five new dark themes (Cosmic Haze, Deep Nebula, Mauve Night, Nebula Core and Violet Dust); all eight themes are included in the VSIX.
+- Reduced the interface background brightness across the three original themes by 8%.
+- Darkened low-contrast syntax colors in the light themes to preserve readability.
+- Muted saturated accents and softened near-white text across all eight themes.
+- Added regenerated visual previews for all eight themes.
+- Updated both READMEs to show the current theme palettes.
+- Replaced the extension icon with the Lavender Shades nebula artwork.
+- Improved text contrast in inactive tabs and extension buttons for the light themes.
+- Fixed the badge and status-bar text colors in the Azure Dawn and Lilac Bloom themes.
+- Added automated theme structure and contrast validation to CI.
+
 ## [1.0.1] - 2026-12-13
 
 ### Added
