@@ -75,7 +75,8 @@ lavender-shades/
 ├── preview/                                # превью-скриншоты тем
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
-│   └── midnight-lavender.png
+│   ├── midnight-lavender.png
+│   └── support-sbp-qr.png                  # QR-код СБП для поддержки автора
 └── themes/                                 # JSON-файлы тем
     ├── azure-dawn-color-theme.json         # светлая: сине-серая утренняя заря
     ├── lilac-bloom-color-theme.json        # светлая: цветущая лаванда
@@ -105,6 +106,20 @@ lavender-shades/
 | Midnight Lavender | `#241F44` | `#F5F0FF` | `#D4A8FF` |
 
 Полные таблицы цветов — в [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
+
+## Поддержать автора
+
+Если проект оказался полезным, вы можете поддержать автора. Темы
+распространяются бесплатно, а любая поддержка помогает развивать школу
+программирования Maestro7IT:
+
+- перевод по СБП по номеру телефона: **+7 915 048-02-49** (Дуплей Максим,
+  Т-Банк);
+- переводом на карту Т-Банка по номеру телефона через приложение банка.
+
+![QR-код СБП для перевода по номеру телефона](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/support-sbp-qr.png)
+
+Спасибо каждому, кто помогает школе программирования Maestro7IT!
 
 ## Лицензия
 

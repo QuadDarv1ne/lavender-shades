@@ -74,7 +74,8 @@ lavender-shades/
 ├── preview/                                # theme preview screenshots
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
-│   └── midnight-lavender.png
+│   ├── midnight-lavender.png
+│   └── support-sbp-qr.png                  # SBP QR code for supporting the author
 └── themes/                                 # theme JSON files
     ├── azure-dawn-color-theme.json         # light: blue-gray early morning sky
     ├── lilac-bloom-color-theme.json        # light: blooming lavender
@@ -102,6 +103,18 @@ syntax highlighting and a comfortable UI.
 | Midnight Lavender | `#241F44` | `#F5F0FF` | `#D4A8FF` |
 
 Full color tables — in [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
+
+## Support the author
+
+If you find this project useful, you can support the author. The themes are
+free, and any support helps the Maestro7IT programming school grow:
+
+- SBP transfer by phone number: **+7 915 048-02-49** (Dupley Maxim, T-Bank);
+- or a transfer to a T-Bank card by phone number via the bank's app.
+
+![SBP QR code for a phone-number transfer](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/support-sbp-qr.png)
+
+Thanks to everyone who supports the Maestro7IT programming school!
 
 ## License
 

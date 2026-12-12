@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - **Midnight Lavender** — dark theme, dark purple backgrounds with pastel purple accents.
 - Extension manifest (`package.json`) registering all three themes.
 - Preview PNG for each theme.
+- Support-the-author section in both READMEs with the SBP (T-Bank) QR code.
 - MIT license.
 
 ### Theme palette reference
