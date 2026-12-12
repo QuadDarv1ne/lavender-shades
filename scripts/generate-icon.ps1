@@ -49,14 +49,14 @@ $GlowBrush.Dispose()
 $GlowPath.Dispose()
 
 $Petals = @(
-    @{ Angle = 0; Color = "#C6A7F2" },
-    @{ Angle = 45; Color = "#A7A9E8" },
-    @{ Angle = 90; Color = "#91B9E6" },
-    @{ Angle = 135; Color = "#8BCBC3" },
-    @{ Angle = 180; Color = "#A8D49E" },
-    @{ Angle = 225; Color = "#E4A5C3" },
-    @{ Angle = 270; Color = "#DB9DD7" },
-    @{ Angle = 315; Color = "#B19BE8" }
+    @{ Angle = 0; Center = "#E6D8FF"; Edge = "#8D68D7" },
+    @{ Angle = 45; Center = "#D7D5FF"; Edge = "#797DD0" },
+    @{ Angle = 90; Center = "#C6E5FF"; Edge = "#578FC5" },
+    @{ Angle = 135; Center = "#BFEFE2"; Edge = "#4BAA9F" },
+    @{ Angle = 180; Center = "#DFF0C9"; Edge = "#77A96F" },
+    @{ Angle = 225; Center = "#FFD5E5"; Edge = "#BD7197" },
+    @{ Angle = 270; Center = "#F1D2F6"; Edge = "#AA70BE" },
+    @{ Angle = 315; Center = "#DCD0FF"; Edge = "#8768CA" }
 )
 
 foreach ($Petal in $Petals) {
@@ -64,23 +64,28 @@ foreach ($Petal in $Petals) {
     $Graphics.RotateTransform($Petal.Angle)
     $Graphics.TranslateTransform(-256, -256)
 
-    $PetalBrush = [System.Drawing.SolidBrush]::new(
-        [System.Drawing.ColorTranslator]::FromHtml($Petal.Color)
+    $PetalPath = [System.Drawing.Drawing2D.GraphicsPath]::new()
+    $PetalPath.AddEllipse(220, 62, 72, 144)
+    $PetalBrush = [System.Drawing.Drawing2D.PathGradientBrush]::new($PetalPath)
+    $PetalBrush.CenterColor = [System.Drawing.ColorTranslator]::FromHtml($Petal.Center)
+    $PetalBrush.SurroundColors = [System.Drawing.Color[]]@(
+        [System.Drawing.ColorTranslator]::FromHtml($Petal.Edge)
     )
-    $Graphics.FillEllipse($PetalBrush, 220, 62, 72, 144)
+    $Graphics.FillPath($PetalBrush, $PetalPath)
     $PetalBrush.Dispose()
 
     $PetalPen = [System.Drawing.Pen]::new(
-        [System.Drawing.Color]::FromArgb(115, 242, 232, 255),
-        2.5
+        [System.Drawing.Color]::FromArgb(95, 248, 239, 255),
+        2
     )
-    $Graphics.DrawEllipse($PetalPen, 220, 62, 72, 144)
+    $Graphics.DrawPath($PetalPen, $PetalPath)
     $PetalPen.Dispose()
+    $PetalPath.Dispose()
     $Graphics.ResetTransform()
 }
 
 $OrbPath = [System.Drawing.Drawing2D.GraphicsPath]::new()
-$OrbPath.AddEllipse(208, 208, 96, 96)
+$OrbPath.AddEllipse(204, 204, 104, 104)
 $OrbBrush = [System.Drawing.Drawing2D.PathGradientBrush]::new($OrbPath)
 $OrbBrush.CenterColor = [System.Drawing.Color]::FromArgb(255, 255, 249, 255)
 $OrbBrush.SurroundColors = [System.Drawing.Color[]]@(
