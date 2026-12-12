@@ -2,7 +2,7 @@
   "name": "lavender-shades",
   "displayName": "Lavender Shades",
   "description": "Twelve VS Code color themes: three soft light palettes and nine dark lavender, violet, city-night and spectrum palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
-  "version": "1.0.2",
+  "version": "1.0.0",
   "publisher": "maestro7it",
   "author": {
     "name": "Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)",
