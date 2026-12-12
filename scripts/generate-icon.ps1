@@ -24,19 +24,6 @@ function New-RoundedPath([float]$X, [float]$Y, [float]$Width, [float]$Height, [f
     return $Path
 }
 
-function Draw-Sparkle([System.Drawing.Graphics]$Target, [float]$X, [float]$Y, [float]$Radius, [System.Drawing.Color]$Color) {
-    $Path = [System.Drawing.Drawing2D.GraphicsPath]::new()
-    $Path.AddLine($X, $Y - $Radius, $X + 2, $Y)
-    $Path.AddLine($X + 2, $Y, $X, $Y + $Radius)
-    $Path.AddLine($X, $Y + $Radius, $X - 2, $Y)
-    $Path.AddLine($X - 2, $Y, $X, $Y - $Radius)
-    $Path.CloseFigure()
-    $Brush = [System.Drawing.SolidBrush]::new($Color)
-    $Target.FillPath($Brush, $Path)
-    $Brush.Dispose()
-    $Path.Dispose()
-}
-
 $Canvas = [System.Drawing.Rectangle]::new(0, 0, $Size, $Size)
 $BackgroundPath = New-RoundedPath 12 12 488 488 104
 $Graphics.SetClip($BackgroundPath)
@@ -61,22 +48,15 @@ $Graphics.FillPath($GlowBrush, $GlowPath)
 $GlowBrush.Dispose()
 $GlowPath.Dispose()
 
-$PetalPath = [System.Drawing.Drawing2D.GraphicsPath]::new()
-$PetalPath.AddBezier(256, 284, 211, 253, 196, 186, 213, 130)
-$PetalPath.AddBezier(213, 130, 223, 97, 243, 78, 256, 78)
-$PetalPath.AddBezier(256, 78, 269, 78, 289, 97, 299, 130)
-$PetalPath.AddBezier(299, 130, 316, 186, 301, 253, 256, 284)
-$PetalPath.CloseFigure()
-
 $Petals = @(
-    @{ Angle = 0; Start = "#DFD0FF"; End = "#A182E8" },
-    @{ Angle = 45; Start = "#CAD0FF"; End = "#888CE0" },
-    @{ Angle = 90; Start = "#B9D7F2"; End = "#789FD2" },
-    @{ Angle = 135; Start = "#B8E1E0"; End = "#72BFBF" },
-    @{ Angle = 180; Start = "#CBE4C8"; End = "#8DBD91" },
-    @{ Angle = 225; Start = "#F0CBDC"; End = "#D58BB5" },
-    @{ Angle = 270; Start = "#E9C9F0"; End = "#C18BCB" },
-    @{ Angle = 315; Start = "#D8C8FF"; End = "#9B80DA" }
+    @{ Angle = 0; Color = "#C6A7F2" },
+    @{ Angle = 45; Color = "#A7A9E8" },
+    @{ Angle = 90; Color = "#91B9E6" },
+    @{ Angle = 135; Color = "#8BCBC3" },
+    @{ Angle = 180; Color = "#A8D49E" },
+    @{ Angle = 225; Color = "#E4A5C3" },
+    @{ Angle = 270; Color = "#DB9DD7" },
+    @{ Angle = 315; Color = "#B19BE8" }
 )
 
 foreach ($Petal in $Petals) {
@@ -84,27 +64,23 @@ foreach ($Petal in $Petals) {
     $Graphics.RotateTransform($Petal.Angle)
     $Graphics.TranslateTransform(-256, -256)
 
-    $PetalBrush = [System.Drawing.Drawing2D.LinearGradientBrush]::new(
-        [System.Drawing.Rectangle]::new(170, 88, 172, 184),
-        [System.Drawing.ColorTranslator]::FromHtml($Petal.Start),
-        [System.Drawing.ColorTranslator]::FromHtml($Petal.End),
-        [System.Drawing.Drawing2D.LinearGradientMode]::Vertical
+    $PetalBrush = [System.Drawing.SolidBrush]::new(
+        [System.Drawing.ColorTranslator]::FromHtml($Petal.Color)
     )
-    $Graphics.FillPath($PetalBrush, $PetalPath)
+    $Graphics.FillEllipse($PetalBrush, 220, 62, 72, 144)
     $PetalBrush.Dispose()
 
     $PetalPen = [System.Drawing.Pen]::new(
-        [System.Drawing.Color]::FromArgb(105, 242, 232, 255),
-        2.2
+        [System.Drawing.Color]::FromArgb(115, 242, 232, 255),
+        2.5
     )
-    $Graphics.DrawPath($PetalPen, $PetalPath)
+    $Graphics.DrawEllipse($PetalPen, 220, 62, 72, 144)
     $PetalPen.Dispose()
     $Graphics.ResetTransform()
 }
-$PetalPath.Dispose()
 
 $OrbPath = [System.Drawing.Drawing2D.GraphicsPath]::new()
-$OrbPath.AddEllipse(216, 216, 80, 80)
+$OrbPath.AddEllipse(208, 208, 96, 96)
 $OrbBrush = [System.Drawing.Drawing2D.PathGradientBrush]::new($OrbPath)
 $OrbBrush.CenterColor = [System.Drawing.Color]::FromArgb(255, 255, 249, 255)
 $OrbBrush.SurroundColors = [System.Drawing.Color[]]@(
@@ -119,19 +95,6 @@ $Graphics.DrawPath($OrbPen, $OrbPath)
 $OrbPen.Dispose()
 $OrbBrush.Dispose()
 $OrbPath.Dispose()
-
-$StarColor = [System.Drawing.Color]::FromArgb(210, 242, 232, 255)
-Draw-Sparkle $Graphics 124 162 12 $StarColor
-Draw-Sparkle $Graphics 386 179 9 $StarColor
-Draw-Sparkle $Graphics 370 357 11 $StarColor
-
-$DotBrush = [System.Drawing.SolidBrush]::new(
-    [System.Drawing.Color]::FromArgb(155, 206, 194, 255)
-)
-foreach ($Point in @(@(145, 332), @(356, 116), @(112, 261), @(402, 280))) {
-    $Graphics.FillEllipse($DotBrush, $Point[0], $Point[1], 5, 5)
-}
-$DotBrush.Dispose()
 
 $Graphics.ResetClip()
 $BorderPath = New-RoundedPath 18 18 476 476 98
