@@ -13,7 +13,7 @@ The collection includes Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic
 Haze, Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal,
 Rainlit Avenue and Quiet Dawn.
 
-Visual previews of all eleven themes:
+Generated interface mockups showing all eleven themes:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: | :---: |
@@ -62,20 +62,23 @@ Visual previews of all eleven themes:
 6. Command Palette → **Preferences: Color Theme** → pick
    any of the eleven available themes.
 
-### Option B — Build from source
+### Option B — Build from source (Node.js and npm)
 
 ```bash
 git clone https://github.com/QuadDarv1ne/lavender-shades.git
 cd lavender-shades
-npx @vscode/vsce package     # produces lavender-shades-1.0.1.vsix
+npm run validate
+npm run package              # produces lavender-shades-1.0.1.vsix
 ```
 
 Then install the generated `.vsix` as in Option A.
 
 ### Option C — Manual install (no build tools)
 
-1. Copy `themes/*.json` into `~/.vscode/extensions/lavender-shades/themes/`.
-2. Copy `package.json` into `~/.vscode/extensions/lavender-shades/`.
+1. Create the extension directory:
+   - Windows: `%USERPROFILE%\.vscode\extensions\lavender-shades`
+   - Linux/macOS: `~/.vscode/extensions/lavender-shades`
+2. Copy `package.json` and the `themes/` directory into it.
 3. Restart VS Code.
 4. Command Palette → **Preferences: Color Theme** → pick one of the eleven.
 
@@ -84,12 +87,15 @@ Then install the generated `.vsix` as in Option A.
 ```
 lavender-shades/
 ├── .gitignore                              # git exclusions
+├── .github/
+│   └── workflows/
+│       └── ci.yml                          # CI checks and packaging
 ├── .vscodeignore                           # exclusions when packing the VSIX
 ├── CHANGELOG.md                            # release history and palette tables
 ├── LICENSE                                 # MIT license
 ├── icon.png                                # extension icon for the Marketplace
 ├── package.json                            # extension manifest: registers all eleven themes
-├── preview/                                # theme preview screenshots
+├── preview/                                # generated theme mockups and support QR
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
 │   ├── midnight-lavender.png
@@ -102,7 +108,10 @@ lavender-shades/
 │   ├── rainlit-avenue.png
 │   ├── quiet-dawn.png
 │   └── support-sbp-qr.png                  # SBP QR code for supporting the author
-├── themes/                                 # theme JSON files
+├── scripts/
+│   ├── generate-previews.ps1               # generate mockups (Windows)
+│   └── validate-themes.js                  # validate themes and contrast
+└── themes/                                 # theme JSON files
     ├── azure-dawn-color-theme.json         # light: blue-gray early morning sky
     ├── lilac-bloom-color-theme.json        # light: blooming lavender
     ├── midnight-lavender-color-theme.json  # dark: lavender midnight
@@ -114,9 +123,6 @@ lavender-shades/
     ├── night-signal-color-theme.json       # dark: soft city-night lights
     ├── rainlit-avenue-color-theme.json     # dark: rainy evening city
     └── quiet-dawn-color-theme.json         # light: soft blue dawn
-└── scripts/
-    ├── generate-previews.ps1
-    └── validate-themes.js
 ```
 
 ## Development
@@ -128,12 +134,14 @@ Each theme is a standalone JSON file under `themes/`. To tweak a theme:
 3. Reload VS Code (`Ctrl/Cmd+Shift+P` → **Developer: Reload Window**) to see
    the changes if the theme is already selected.
 
-To regenerate the preview images on Windows, run `npm run previews`.
+`npm run validate` checks theme structure and syntax-color contrast (at least
+3:1), plus contrast for selected UI color pairs (at least 4.5:1). To regenerate
+the visual mockups, run `npm run previews` on Windows.
 
 ## Palettes
 
-Each theme is built on its own palette: colors were hand-picked for readable
-syntax highlighting and a comfortable UI.
+Each theme has its own palette, tuned for readable syntax highlighting and a
+comfortable UI. Contrast is checked with `npm run validate`.
 
 | Theme | Editor background | Foreground | Accent |
 | --- | --- | --- | --- |

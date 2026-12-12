@@ -13,7 +13,7 @@
 Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal, Rainlit Avenue
 и Quiet Dawn.
 
-Визуальные превью всех одиннадцати тем:
+Сгенерированные макеты интерфейса со всеми одиннадцатью темами:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: | :---: |
@@ -62,20 +62,23 @@ Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal, Rainlit Avenue
 6. Палитра команд → **Preferences: Color Theme** → выберите
    одну из одиннадцати доступных тем.
 
-### Вариант B — сборка из исходников
+### Вариант B — сборка из исходников (Node.js и npm)
 
 ```bash
 git clone https://github.com/QuadDarv1ne/lavender-shades.git
 cd lavender-shades
-npx @vscode/vsce package     # создаст lavender-shades-1.0.1.vsix
+npm run validate
+npm run package              # создаст lavender-shades-1.0.1.vsix
 ```
 
 Затем установите полученный `.vsix`, как в варианте A.
 
 ### Вариант C — ручная установка (без инструментов сборки)
 
-1. Скопируйте `themes/*.json` в `~/.vscode/extensions/lavender-shades/themes/`.
-2. Скопируйте `package.json` в `~/.vscode/extensions/lavender-shades/`.
+1. Создайте каталог расширения:
+   - Windows: `%USERPROFILE%\.vscode\extensions\lavender-shades`
+   - Linux/macOS: `~/.vscode/extensions/lavender-shades`
+2. Скопируйте `package.json` и каталог `themes/` в созданный каталог.
 3. Перезапустите VS Code.
 4. Палитра команд → **Preferences: Color Theme** → выберите одну из одиннадцати тем.
 
@@ -84,12 +87,15 @@ npx @vscode/vsce package     # создаст lavender-shades-1.0.1.vsix
 ```
 lavender-shades/
 ├── .gitignore                              # исключения git
+├── .github/
+│   └── workflows/
+│       └── ci.yml                          # проверки и сборка в CI
 ├── .vscodeignore                           # исключения при упаковке VSIX
 ├── CHANGELOG.md                            # история изменений и таблицы палитры
 ├── LICENSE                                 # лицензия MIT
 ├── icon.png                                # иконка расширения для Marketplace
 ├── package.json                            # манифест расширения: регистрация одиннадцати тем
-├── preview/                                # превью-скриншоты тем
+├── preview/                                # сгенерированные макеты тем и QR-код
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
 │   ├── midnight-lavender.png
@@ -102,7 +108,10 @@ lavender-shades/
 │   ├── rainlit-avenue.png
 │   ├── quiet-dawn.png
 │   └── support-sbp-qr.png                  # QR-код СБП для поддержки автора
-├── themes/                                 # JSON-файлы тем
+├── scripts/
+│   ├── generate-previews.ps1               # генерация макетов (Windows)
+│   └── validate-themes.js                  # проверка тем и контраста
+└── themes/                                 # JSON-файлы тем
     ├── azure-dawn-color-theme.json         # светлая: сине-серая утренняя заря
     ├── lilac-bloom-color-theme.json        # светлая: цветущая лаванда
     ├── midnight-lavender-color-theme.json  # тёмная: лавандовая полночь
@@ -114,9 +123,6 @@ lavender-shades/
     ├── night-signal-color-theme.json       # тёмная: мягкие огни ночного города
     ├── rainlit-avenue-color-theme.json     # тёмная: дождливый вечерний город
     └── quiet-dawn-color-theme.json         # светлая: спокойный голубой рассвет
-└── scripts/
-    ├── generate-previews.ps1
-    └── validate-themes.js
 ```
 
 ## Разработка
@@ -130,12 +136,15 @@ lavender-shades/
 3. Если тема уже выбрана, перезагрузите окно VS Code (`Ctrl/Cmd+Shift+P` →
    **Developer: Reload Window**), чтобы увидеть изменения.
 
-Для повторной генерации превью в Windows выполните `npm run previews`.
+`npm run validate` проверяет структуру тем и контраст синтаксических цветов
+(не ниже 3:1), а также контраст выбранных элементов интерфейса (не ниже 4.5:1).
+Чтобы пересоздать визуальные макеты, выполните `npm run previews` в Windows.
 
 ## Палитры
 
-Каждая тема построена на собственной палитре: цвета подбирались вручную для
-читаемости подсветки синтаксиса и комфорта оформления интерфейса.
+Каждая тема построена на собственной палитре, рассчитанной на читаемую
+подсветку синтаксиса и комфортное оформление интерфейса. Контраст проверяется
+командой `npm run validate`.
 
 | Тема | Фон редактора | Основной текст | Акцент |
 | --- | --- | --- | --- |
