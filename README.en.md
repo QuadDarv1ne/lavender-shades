@@ -114,6 +114,21 @@ free, and any support helps the Maestro7IT programming school grow:
 
 ![SBP QR code for a phone-number transfer](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/support-sbp-qr.png)
 
+<details>
+<summary>🏦 Bank transfer details</summary>
+
+| Field | Value |
+| --- | --- |
+| **Recipient** | Dupley Maxim Igorevich |
+| **Bank** | AO "TBank" (T-Bank, Russia) |
+| **Account** | `40817810500019082167` |
+| **BIC (BIK)** | `044525974` |
+
+**Payment purpose:** Transfer under agreement No. 5225664399, Dupley Maxim
+Igorevich. Not subject to VAT.
+
+</details>
+
 Thanks to everyone who supports the Maestro7IT programming school!
 
 ## License
