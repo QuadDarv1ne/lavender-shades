@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Initial release.
-- Three VS Code color themes by Dupley Maxim Igorevich:
+- Three VS Code color themes by Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7):
   - **Azure Dawn** — light theme, light blue-gray backgrounds with blue accents.
   - **Lilac Bloom** — light theme, light lavender backgrounds with soft purple accents.
   - **Midnight Lavender** — dark theme, dark purple backgrounds with pastel purple accents.

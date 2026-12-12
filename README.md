@@ -15,7 +15,7 @@
 | :---: | :---: | :---: |
 | ![Azure Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-dawn.png) | ![Lilac Bloom](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/lilac-bloom.png) | ![Midnight Lavender](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/midnight-lavender.png) |
 
-**Автор:** Дуплей Максим Игоревич
+**Автор:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)
 
 **Почта:** maksimqwe42@mail.ru
 
@@ -141,7 +141,7 @@ lavender-shades/
 
 MIT — см. [LICENSE](https://github.com/QuadDarv1ne/lavender-shades/blob/main/LICENSE).
 
-Copyright (c) 2026 Дуплей Максим Игоревич.
+Copyright (c) 2026 Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7).
 
 ## Контакты
 
