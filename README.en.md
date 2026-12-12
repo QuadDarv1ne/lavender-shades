@@ -16,7 +16,7 @@ Rainlit Avenue and Quiet Dawn.
 Visual previews of all eleven themes:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
-| :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: |
 | ![Azure Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-dawn.png) | ![Lilac Bloom](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/lilac-bloom.png) | ![Midnight Lavender](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/midnight-lavender.png) | ![Cosmic Haze](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/cosmic-haze.png) |
 | Deep Nebula | Mauve Night | Nebula Core | Violet Dust |
 | ![Deep Nebula](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/deep-nebula.png) | ![Mauve Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/mauve-night.png) | ![Nebula Core](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/nebula-core.png) | ![Violet Dust](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/violet-dust.png) |
