@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-7C3AED.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/LICENSE)
 [![VS Code Theme](https://img.shields.io/badge/VS%20Code-Theme-2563EB.svg)](https://code.visualstudio.com)
-[![Version](https://img.shields.io/badge/version-1.1.0-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.1-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Documentation EN](https://img.shields.io/badge/docs-English-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
@@ -27,7 +27,7 @@ Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal, Rainlit Avenue
 
 **Почта:** maksimqwe42@mail.ru
 
-**Версия:** 1.1.0
+**Версия:** 1.0.1
 
 > 🇬🇧 English documentation: [README.en.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
@@ -67,7 +67,7 @@ Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal, Rainlit Avenue
 ```bash
 git clone https://github.com/QuadDarv1ne/lavender-shades.git
 cd lavender-shades
-npx @vscode/vsce package     # создаст lavender-shades-1.1.0.vsix
+npx @vscode/vsce package     # создаст lavender-shades-1.0.1.vsix
 ```
 
 Затем установите полученный `.vsix`, как в варианте A.
