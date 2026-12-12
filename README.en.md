@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-7C3AED.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/LICENSE)
 [![VS Code Theme](https://img.shields.io/badge/VS%20Code-Theme-2563EB.svg)](https://code.visualstudio.com)
-[![Version](https://img.shields.io/badge/version-1.0.1-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.2-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Документация RU](https://img.shields.io/badge/docs-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.md)
 
@@ -31,7 +31,7 @@ Generated interface mockups showing all twelve themes:
 
 **Email:** maksimqwe42@mail.ru
 
-**Version:** 1.0.1
+**Version:** 1.0.2
 
 > 🇷🇺 Русская документация: [README.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.md)
 
@@ -73,7 +73,7 @@ Generated interface mockups showing all twelve themes:
 git clone https://github.com/QuadDarv1ne/lavender-shades.git
 cd lavender-shades
 npm run validate
-npm run package              # produces lavender-shades-1.0.1.vsix
+npm run package              # produces lavender-shades-1.0.2.vsix
 ```
 
 Then install the generated `.vsix` as in Option A.
