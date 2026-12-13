@@ -26,23 +26,32 @@ jobs:
           done
 
       - name: Check theme manifest entries
-        run: node -e "
-          const p = require('./package.json');
-          const fs = require('fs');
-          if (!p.contributes || p.contributes.themes.length !== 12) {
-            console.error('Expected 12 themes in package.json'); process.exit(1);
+        run: |
+          node <<'NODE'
+          const fs = require("fs");
+          const manifest = require("./package.json");
+          const themes = manifest.contributes?.themes;
+
+          if (!Array.isArray(themes) || themes.length !== 12) {
+            console.error("Expected 12 themes in package.json");
+            process.exit(1);
           }
-          for (const t of p.contributes.themes) {
-            if (!fs.existsSync(t.path)) {
-              console.error('Missing theme file: ' + t.path); process.exit(1);
+
+          for (const theme of themes) {
+            if (!fs.existsSync(theme.path)) {
+              console.error(`Missing theme file: ${theme.path}`);
+              process.exit(1);
             }
-            const j = JSON.parse(fs.readFileSync(t.path, 'utf8'));
-            if (!j.colors || !j.tokenColors) {
-              console.error('Theme missing colors/tokenColors: ' + t.path); process.exit(1);
+
+            const data = JSON.parse(fs.readFileSync(theme.path, "utf8"));
+            if (!data.colors || !data.tokenColors) {
+              console.error(`Theme missing colors/tokenColors: ${theme.path}`);
+              process.exit(1);
             }
-            console.log('Theme OK: ' + t.label);
+
+            console.log(`Theme OK: ${theme.label}`);
           }
-        "
+          NODE
 
       - name: Validate theme structure and contrast
         run: npm run validate
