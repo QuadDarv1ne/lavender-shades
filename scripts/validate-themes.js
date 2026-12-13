@@ -7,32 +7,46 @@ const packageJson = JSON.parse(
 );
 
 function parseHex(hex) {
-  const value = hex.replace("#", "").slice(0, 6);
-  if (!/^[0-9A-Fa-f]{6}$/.test(value)) {
+  const value = hex.replace("#", "");
+  if (!/^[0-9A-Fa-f]{6}(?:[0-9A-Fa-f]{2})?$/.test(value)) {
     throw new Error(`Invalid hex color: ${hex}`);
   }
-  return [0, 2, 4].map((offset) =>
-    parseInt(value.slice(offset, offset + 2), 16),
-  );
+  return {
+    channels: [0, 2, 4].map((offset) =>
+      parseInt(value.slice(offset, offset + 2), 16),
+    ),
+    alpha: value.length === 8 ? parseInt(value.slice(6, 8), 16) / 255 : 1,
+  };
 }
 
-function luminance(hex) {
-  const channels = parseHex(hex).map((value) => {
+function luminance(channels) {
+  const linearChannels = channels.map((value) => {
     const normalized = value / 255;
-    return normalized <= 0.03928
+    return normalized <= 0.04045
       ? normalized / 12.92
       : ((normalized + 0.055) / 1.055) ** 2.4;
   });
   return (
-    0.2126 * channels[0] +
-    0.7152 * channels[1] +
-    0.0722 * channels[2]
+    0.2126 * linearChannels[0] +
+    0.7152 * linearChannels[1] +
+    0.0722 * linearChannels[2]
   );
 }
 
 function contrast(foreground, background) {
-  const foregroundLuminance = luminance(foreground);
-  const backgroundLuminance = luminance(background);
+  const foregroundColor = parseHex(foreground);
+  const backgroundColor = parseHex(background);
+  assert(
+    backgroundColor.alpha === 1,
+    `Contrast background must be opaque: ${background}`,
+  );
+  const visibleForeground = foregroundColor.channels.map(
+    (channel, index) =>
+      channel * foregroundColor.alpha +
+      backgroundColor.channels[index] * (1 - foregroundColor.alpha),
+  );
+  const foregroundLuminance = luminance(visibleForeground);
+  const backgroundLuminance = luminance(backgroundColor.channels);
   return (
     (Math.max(foregroundLuminance, backgroundLuminance) + 0.05) /
     (Math.min(foregroundLuminance, backgroundLuminance) + 0.05)
