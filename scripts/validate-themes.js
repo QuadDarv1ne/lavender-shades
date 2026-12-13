@@ -48,15 +48,59 @@ function assert(condition, message) {
 const themes = packageJson.contributes?.themes;
 assert(Array.isArray(themes) && themes.length > 0, "No themes declared");
 
+const themeDirectory = path.join(root, "themes");
+const themeFiles = fs
+  .readdirSync(themeDirectory)
+  .filter((file) => file.endsWith(".json"));
+const registeredFiles = new Set();
+const labels = new Set();
+const paths = new Set();
+
+if (packageJson.icon) {
+  assert(
+    fs.existsSync(path.resolve(root, packageJson.icon)),
+    `Missing extension icon: ${packageJson.icon}`,
+  );
+}
+
 for (const theme of themes) {
-  const themePath = path.join(root, theme.path);
+  assert(
+    typeof theme.label === "string" && theme.label.length > 0,
+    "Theme label is missing",
+  );
+  assert(
+    typeof theme.path === "string" && theme.path.length > 0,
+    `Theme path is missing: ${theme.label}`,
+  );
+
+  const themePath = path.resolve(root, theme.path);
+  assert(!labels.has(theme.label), `Duplicate theme label: ${theme.label}`);
+  assert(!paths.has(themePath), `Duplicate theme path: ${theme.path}`);
+  labels.add(theme.label);
+  paths.add(themePath);
   assert(fs.existsSync(themePath), `Missing theme file: ${theme.path}`);
 
   const data = JSON.parse(fs.readFileSync(themePath, "utf8"));
   assert(Boolean(data.name), `Theme name is missing: ${theme.path}`);
+  assert(
+    data.name === theme.label,
+    `${theme.path}: manifest label "${theme.label}" does not match theme name "${data.name}"`,
+  );
   assert(["light", "dark"].includes(data.type), `Invalid theme type: ${theme.path}`);
+  const expectedUiTheme = data.type === "light" ? "vs" : "vs-dark";
+  assert(
+    theme.uiTheme === expectedUiTheme,
+    `${theme.label}: uiTheme should be "${expectedUiTheme}" for a ${data.type} theme`,
+  );
   assert(data.colors && typeof data.colors === "object", `Missing colors: ${theme.path}`);
   assert(Array.isArray(data.tokenColors), `Missing tokenColors: ${theme.path}`);
+
+  const themeFile = path.relative(themeDirectory, themePath);
+  assert(
+    themeFiles.includes(themeFile),
+    `Theme path must point to a JSON file in themes/: ${theme.path}`,
+  );
+  registeredFiles.add(themeFile);
 
   const editorBackground = data.colors["editor.background"];
   assert(editorBackground, `Missing editor background: ${theme.path}`);
@@ -104,3 +148,9 @@ for (const theme of themes) {
 
   console.log(`Theme OK: ${theme.label}`);
 }
+
+const unregisteredFiles = themeFiles.filter((file) => !registeredFiles.has(file));
+assert(
+  unregisteredFiles.length === 0,
+  `Unregistered theme files: ${unregisteredFiles.join(", ")}`,
+);

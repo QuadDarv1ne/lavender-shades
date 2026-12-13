@@ -144,10 +144,11 @@ Each theme is a standalone JSON file under `themes/`. To tweak a theme:
 3. Reload VS Code (`Ctrl/Cmd+Shift+P` → **Developer: Reload Window**) to see
    the changes if the theme is already selected.
 
-`npm run validate` checks theme structure and syntax-color contrast (at least
-3:1), plus contrast for selected UI color pairs (at least 4.5:1). On Windows,
-`npm run banner` regenerates the header banner, `npm run icon` regenerates the
-icon, and `npm run previews` regenerates the visual mockups.
+`npm run validate` checks manifest registration, matching theme names and
+types, presence of all theme files and the icon, syntax-color contrast (at
+least 3:1), and selected UI color pairs (at least 4.5:1).
+On Windows, `npm run banner` regenerates the header banner, `npm run icon`
+regenerates the icon, and `npm run previews` regenerates the visual mockups.
 
 ## Palettes
 
