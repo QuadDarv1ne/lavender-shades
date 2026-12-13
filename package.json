@@ -1,7 +1,7 @@
 {
   "name": "lavender-shades",
   "displayName": "Lavender Shades",
-  "description": "Eighteen VS Code color themes: three soft light palettes and fifteen dark lavender, violet, city-night, spectrum, blue, orange and pink palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
+  "description": "Twenty-five VS Code color themes: three soft light palettes and twenty-two dark lavender, violet, city-night, spectrum, blue, orange, pink, green and gold palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
   "version": "1.0.0",
   "publisher": "maestro7it",
   "author": {
@@ -142,6 +142,41 @@
         "label": "Rose Bloom",
         "uiTheme": "vs-dark",
         "path": "./themes/rose-bloom-color-theme.json"
+      },
+      {
+        "label": "Royal Blue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/royal-blue-color-theme.json"
+      },
+      {
+        "label": "Azure Pulse",
+        "uiTheme": "vs-dark",
+        "path": "./themes/azure-pulse-color-theme.json"
+      },
+      {
+        "label": "Persian Blue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/persian-blue-color-theme.json"
+      },
+      {
+        "label": "Blue Degree",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blue-degree-color-theme.json"
+      },
+      {
+        "label": "Aqua Current",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aqua-current-color-theme.json"
+      },
+      {
+        "label": "Emerald Grove",
+        "uiTheme": "vs-dark",
+        "path": "./themes/emerald-grove-color-theme.json"
+      },
+      {
+        "label": "Golden Hour",
+        "uiTheme": "vs-dark",
+        "path": "./themes/golden-hour-color-theme.json"
       }
     ]
   },

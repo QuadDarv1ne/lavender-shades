@@ -15,8 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added Electric Tide, using the supplied indigo-to-cyan palette.
 - Added two Sapphire Night variations: Sapphire Glow and Sapphire Mist.
 - Added the warm orange Amber Ember and deep pink Rose Bloom themes.
+- Updated Rose Bloom with the Lavender Pink accent (`#FBA0E3`).
+- Added Royal Blue, Azure Pulse, Persian Blue, Blue Degree and Aqua Current from the supplied color swatches.
+- Added Emerald Grove and Golden Hour to complete the 25-theme collection.
 - Added an original cosmic README banner with the supplied ten-color spectrum.
-- Added generated previews and palette documentation for all eighteen themes.
+- Added generated previews and palette documentation for all twenty-five themes.
 - Reworked the 512 × 512 extension icon as an eight-petal color mark with rounded corners, an angled `maestro7it` signature and the author's script-style name.
 
 ### Changed

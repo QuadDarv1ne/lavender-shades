@@ -10,15 +10,16 @@
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Documentation EN](https://img.shields.io/badge/docs-English-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
-**Восемнадцать тем оформления для VS Code: три мягкие светлые палитры и пятнадцать
-тёмных оттенков лаванды, фиолетового, городских огней, синего, оранжевого и розового.**
+**Двадцать пять тем оформления для VS Code: три мягкие светлые палитры и двадцать две
+тёмные палитры лаванды, фиолетового, городских огней, синего, оранжевого, розового, зелёного и золотого.**
 
 В коллекцию входят Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic Haze,
 Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal, Rainlit Avenue,
 Quiet Dawn, Prism Haze, Sapphire Night, Electric Tide, Sapphire Glow,
-Sapphire Mist, Amber Ember и Rose Bloom.
+Sapphire Mist, Amber Ember, Rose Bloom, Royal Blue, Azure Pulse, Persian Blue,
+Blue Degree, Aqua Current, Emerald Grove и Golden Hour.
 
-Сгенерированные макеты интерфейса со всеми восемнадцатью темами:
+Сгенерированные макеты интерфейса со всеми двадцатью пятью темами:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: | :---: |
@@ -31,6 +32,10 @@ Sapphire Mist, Amber Ember и Rose Bloom.
 | ![Sapphire Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-night.png) | ![Electric Tide](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/electric-tide.png) | | |
 | Sapphire Glow | Sapphire Mist | Amber Ember | Rose Bloom |
 | ![Sapphire Glow](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-glow.png) | ![Sapphire Mist](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-mist.png) | ![Amber Ember](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/amber-ember.png) | ![Rose Bloom](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/rose-bloom.png) |
+| Royal Blue | Azure Pulse | Persian Blue | Blue Degree |
+| ![Royal Blue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/royal-blue.png) | ![Azure Pulse](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-pulse.png) | ![Persian Blue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/persian-blue.png) | ![Blue Degree](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/blue-degree.png) |
+| Aqua Current | Emerald Grove | Golden Hour | |
+| ![Aqua Current](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/aqua-current.png) | ![Emerald Grove](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/emerald-grove.png) | ![Golden Hour](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/golden-hour.png) | |
 
 **Автор:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)
 
@@ -63,7 +68,14 @@ Sapphire Mist, Amber Ember и Rose Bloom.
 | **Sapphire Glow** | тёмная | `#0E1930` | `#4C7DFF` | Более насыщенная сапфировая палитра с ярким кобальтовым и циановым свечением. |
 | **Sapphire Mist** | тёмная | `#182431` | `#779EC7` | Спокойная сине-серая вариация Sapphire Night с мягкими акцентами. |
 | **Amber Ember** | тёмная | `#1E1714` | `#F08B35` | Тёплая оранжевая тема с оттенками янтаря и мягкого золота. |
-| **Rose Bloom** | тёмная | `#211827` | `#E879B9` | Глубокая розовая палитра с акцентами розы и нежной фуксии. |
+| **Rose Bloom** | тёмная | `#211827` | `#FBA0E3` | Глубокая розовая палитра с лавандово-розовым акцентом. |
+| **Royal Blue** | тёмная | `#10182C` | `#4169E1` | Насыщенная королевская синь на глубоком ночном фоне. |
+| **Azure Pulse** | тёмная | `#0C172A` | `#007FFF` | Чистый лазурный акцент на холодной тёмно-синей основе. |
+| **Persian Blue** | тёмная | `#140D27` | `#6600FF` | Глубокий сине-фиолетовый фон с ярким персидским синим. |
+| **Blue Degree** | тёмная | `#0D1A2C` | `#007DFF` | Контрастная синяя тема с ярким электрическим акцентом. |
+| **Aqua Current** | тёмная | `#0B1926` | `#008CF0` | Морская сине-голубая палитра с мягкими аква-оттенками. |
+| **Emerald Grove** | тёмная | `#0D1B19` | `#22B77A` | Спокойные изумрудные акценты на глубоком зелёном фоне. |
+| **Golden Hour** | тёмная | `#20180F` | `#E5A83B` | Тёплая золотистая палитра с янтарным свечением. |
 
 ## Установка
 
@@ -76,7 +88,7 @@ Sapphire Mist, Amber Ember и Rose Bloom.
 4. Выберите скачанный файл `.vsix`.
 5. Перезапустите VS Code.
 6. Палитра команд → **Preferences: Color Theme** → выберите
-   одну из восемнадцати доступных тем.
+   одну из двадцати пяти доступных тем.
 
 ### Вариант B — сборка из исходников (Node.js и npm)
 
@@ -96,7 +108,7 @@ npm run package              # создаст lavender-shades-1.0.0.vsix
    - Linux/macOS: `~/.vscode/extensions/lavender-shades`
 2. Скопируйте `package.json` и каталог `themes/` в созданный каталог.
 3. Перезапустите VS Code.
-4. Палитра команд → **Preferences: Color Theme** → выберите одну из восемнадцати тем.
+4. Палитра команд → **Preferences: Color Theme** → выберите одну из двадцати пяти тем.
 
 ## Структура репозитория
 
@@ -110,7 +122,7 @@ lavender-shades/
 ├── CHANGELOG.md                            # история изменений и таблицы палитры
 ├── LICENSE                                 # лицензия MIT
 ├── icon.png                                # иконка расширения для Marketplace
-├── package.json                            # манифест расширения: регистрация восемнадцати тем
+├── package.json                            # манифест расширения: регистрация двадцати пяти тем
 ├── preview/                                # сгенерированные макеты тем и QR-код
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
@@ -130,6 +142,13 @@ lavender-shades/
 │   ├── sapphire-mist.png
 │   ├── amber-ember.png
 │   ├── rose-bloom.png
+│   ├── royal-blue.png
+│   ├── azure-pulse.png
+│   ├── persian-blue.png
+│   ├── blue-degree.png
+│   ├── aqua-current.png
+│   ├── emerald-grove.png
+│   ├── golden-hour.png
 │   ├── lavender-shades-banner.png
 │   └── support-sbp-qr.png                  # QR-код СБП для поддержки автора
 ├── scripts/
@@ -155,7 +174,14 @@ lavender-shades/
     ├── sapphire-glow-color-theme.json      # тёмная: яркий кобальт и циан
     ├── sapphire-mist-color-theme.json      # тёмная: мягкие сине-серые оттенки
     ├── amber-ember-color-theme.json        # тёмная: янтарная и оранжевая палитра
-    └── rose-bloom-color-theme.json         # тёмная: глубокие розовые оттенки
+    ├── rose-bloom-color-theme.json         # тёмная: глубокие розовые оттенки
+    ├── royal-blue-color-theme.json         # тёмная: королевский синий
+    ├── azure-pulse-color-theme.json        # тёмная: лазурный
+    ├── persian-blue-color-theme.json       # тёмная: персидский синий
+    ├── blue-degree-color-theme.json        # тёмная: насыщенный синий
+    ├── aqua-current-color-theme.json       # тёмная: синий и аква
+    ├── emerald-grove-color-theme.json      # тёмная: изумрудные оттенки
+    └── golden-hour-color-theme.json        # тёмная: золотой и янтарный
 ```
 
 ## Разработка
@@ -201,7 +227,14 @@ lavender-shades/
 | Sapphire Glow | `#0E1930` | `#EDF5FF` | `#4C7DFF` |
 | Sapphire Mist | `#182431` | `#E7EFF4` | `#779EC7` |
 | Amber Ember | `#1E1714` | `#F4E9DE` | `#F08B35` |
-| Rose Bloom | `#211827` | `#F3E9F1` | `#E879B9` |
+| Rose Bloom | `#211827` | `#F3E9F1` | `#FBA0E3` |
+| Royal Blue | `#10182C` | `#E8EEFF` | `#4169E1` |
+| Azure Pulse | `#0C172A` | `#E6F3FF` | `#007FFF` |
+| Persian Blue | `#140D27` | `#F0EAFF` | `#6600FF` |
+| Blue Degree | `#0D1A2C` | `#EAF2FF` | `#007DFF` |
+| Aqua Current | `#0B1926` | `#E6F4FA` | `#008CF0` |
+| Emerald Grove | `#0D1B19` | `#E5F5EE` | `#22B77A` |
+| Golden Hour | `#20180F` | `#F7F0E4` | `#E5A83B` |
 
 Полные таблицы цветов — в [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
 

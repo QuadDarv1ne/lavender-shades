@@ -10,15 +10,16 @@
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Документация RU](https://img.shields.io/badge/docs-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.md)
 
-**Eighteen VS Code color themes: three soft light palettes and fifteen dark
-lavender, violet, city-night, blue, orange and pink variations.**
+**Twenty-five VS Code color themes: three soft light palettes and twenty-two dark
+lavender, violet, city-night, blue, orange, pink, green and gold variations.**
 
 The collection includes Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic
 Haze, Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal,
 Rainlit Avenue, Quiet Dawn, Prism Haze, Sapphire Night, Electric Tide,
-Sapphire Glow, Sapphire Mist, Amber Ember and Rose Bloom.
+Sapphire Glow, Sapphire Mist, Amber Ember, Rose Bloom, Royal Blue, Azure Pulse,
+Persian Blue, Blue Degree, Aqua Current, Emerald Grove and Golden Hour.
 
-Generated interface mockups showing all eighteen themes:
+Generated interface mockups showing all twenty-five themes:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: | :---: |
@@ -31,6 +32,10 @@ Generated interface mockups showing all eighteen themes:
 | ![Sapphire Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-night.png) | ![Electric Tide](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/electric-tide.png) | | |
 | Sapphire Glow | Sapphire Mist | Amber Ember | Rose Bloom |
 | ![Sapphire Glow](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-glow.png) | ![Sapphire Mist](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-mist.png) | ![Amber Ember](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/amber-ember.png) | ![Rose Bloom](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/rose-bloom.png) |
+| Royal Blue | Azure Pulse | Persian Blue | Blue Degree |
+| ![Royal Blue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/royal-blue.png) | ![Azure Pulse](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-pulse.png) | ![Persian Blue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/persian-blue.png) | ![Blue Degree](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/blue-degree.png) |
+| Aqua Current | Emerald Grove | Golden Hour | |
+| ![Aqua Current](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/aqua-current.png) | ![Emerald Grove](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/emerald-grove.png) | ![Golden Hour](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/golden-hour.png) | |
 
 **Author:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7) / Maksim Igorevich Dupley
 
@@ -63,7 +68,14 @@ Generated interface mockups showing all eighteen themes:
 | **Sapphire Glow** | dark | `#0E1930` | `#4C7DFF` | A vivid sapphire variant with glowing cobalt and cyan accents. |
 | **Sapphire Mist** | dark | `#182431` | `#779EC7` | A calm blue-gray take on Sapphire Night with muted accents. |
 | **Amber Ember** | dark | `#1E1714` | `#F08B35` | A warm orange theme with amber and soft-gold tones. |
-| **Rose Bloom** | dark | `#211827` | `#E879B9` | A deep pink palette with rose and gentle fuchsia accents. |
+| **Rose Bloom** | dark | `#211827` | `#FBA0E3` | A deep pink palette highlighted by Lavender Pink. |
+| **Royal Blue** | dark | `#10182C` | `#4169E1` | Rich royal blue against a deep night background. |
+| **Azure Pulse** | dark | `#0C172A` | `#007FFF` | A crisp azure accent on a cool midnight-blue base. |
+| **Persian Blue** | dark | `#140D27` | `#6600FF` | Deep blue-violet surfaces with vivid Persian Blue highlights. |
+| **Blue Degree** | dark | `#0D1A2C` | `#007DFF` | A high-contrast blue theme with electric accents. |
+| **Aqua Current** | dark | `#0B1926` | `#008CF0` | Oceanic blue with soft aqua tones. |
+| **Emerald Grove** | dark | `#0D1B19` | `#22B77A` | Calm emerald accents on a deep green background. |
+| **Golden Hour** | dark | `#20180F` | `#E5A83B` | A warm golden palette with amber glow. |
 
 ## Install
 
@@ -76,7 +88,7 @@ Generated interface mockups showing all eighteen themes:
 4. Select the downloaded `.vsix` file.
 5. Restart VS Code.
 6. Command Palette → **Preferences: Color Theme** → pick
-   any of the eighteen available themes.
+   any of the twenty-five available themes.
 
 ### Option B — Build from source (Node.js and npm)
 
@@ -96,7 +108,7 @@ Then install the generated `.vsix` as in Option A.
    - Linux/macOS: `~/.vscode/extensions/lavender-shades`
 2. Copy `package.json` and the `themes/` directory into it.
 3. Restart VS Code.
-4. Command Palette → **Preferences: Color Theme** → pick one of the eighteen.
+4. Command Palette → **Preferences: Color Theme** → pick one of the twenty-five.
 
 ## Repository structure
 
@@ -110,7 +122,7 @@ lavender-shades/
 ├── CHANGELOG.md                            # release history and palette tables
 ├── LICENSE                                 # MIT license
 ├── icon.png                                # extension icon for the Marketplace
-├── package.json                            # extension manifest: registers all eighteen themes
+├── package.json                            # extension manifest: registers all twenty-five themes
 ├── preview/                                # generated theme mockups and support QR
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
@@ -130,6 +142,13 @@ lavender-shades/
 │   ├── sapphire-mist.png
 │   ├── amber-ember.png
 │   ├── rose-bloom.png
+│   ├── royal-blue.png
+│   ├── azure-pulse.png
+│   ├── persian-blue.png
+│   ├── blue-degree.png
+│   ├── aqua-current.png
+│   ├── emerald-grove.png
+│   ├── golden-hour.png
 │   ├── lavender-shades-banner.png
 │   └── support-sbp-qr.png                  # SBP QR code for supporting the author
 ├── scripts/
@@ -155,7 +174,14 @@ lavender-shades/
     ├── sapphire-glow-color-theme.json      # dark: vivid cobalt and cyan
     ├── sapphire-mist-color-theme.json      # dark: soft blue-gray shades
     ├── amber-ember-color-theme.json        # dark: amber and orange palette
-    └── rose-bloom-color-theme.json         # dark: deep pink shades
+    ├── rose-bloom-color-theme.json         # dark: deep pink shades
+    ├── royal-blue-color-theme.json         # dark: royal blue
+    ├── azure-pulse-color-theme.json        # dark: azure
+    ├── persian-blue-color-theme.json       # dark: Persian Blue
+    ├── blue-degree-color-theme.json        # dark: vivid blue
+    ├── aqua-current-color-theme.json       # dark: blue and aqua
+    ├── emerald-grove-color-theme.json      # dark: emerald shades
+    └── golden-hour-color-theme.json        # dark: gold and amber
 ```
 
 ## Development
@@ -198,7 +224,14 @@ comfortable UI. Contrast is checked with `npm run validate`.
 | Sapphire Glow | `#0E1930` | `#EDF5FF` | `#4C7DFF` |
 | Sapphire Mist | `#182431` | `#E7EFF4` | `#779EC7` |
 | Amber Ember | `#1E1714` | `#F4E9DE` | `#F08B35` |
-| Rose Bloom | `#211827` | `#F3E9F1` | `#E879B9` |
+| Rose Bloom | `#211827` | `#F3E9F1` | `#FBA0E3` |
+| Royal Blue | `#10182C` | `#E8EEFF` | `#4169E1` |
+| Azure Pulse | `#0C172A` | `#E6F3FF` | `#007FFF` |
+| Persian Blue | `#140D27` | `#F0EAFF` | `#6600FF` |
+| Blue Degree | `#0D1A2C` | `#EAF2FF` | `#007DFF` |
+| Aqua Current | `#0B1926` | `#E6F4FA` | `#008CF0` |
+| Emerald Grove | `#0D1B19` | `#E5F5EE` | `#22B77A` |
+| Golden Hour | `#20180F` | `#F7F0E4` | `#E5A83B` |
 
 Full color tables — in [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
 
