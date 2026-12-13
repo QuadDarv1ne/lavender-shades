@@ -10,14 +10,14 @@
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Документация RU](https://img.shields.io/badge/docs-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.md)
 
-**Thirteen VS Code color themes: three soft light palettes and ten dark
-lavender, violet, city-night, vivid-spectrum and sapphire-blue variations.**
+**Fourteen VS Code color themes: three soft light palettes and eleven dark
+lavender, violet, city-night, vivid-spectrum and blue variations.**
 
 The collection includes Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic
 Haze, Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal,
-Rainlit Avenue, Quiet Dawn, Prism Haze and Sapphire Night.
+Rainlit Avenue, Quiet Dawn, Prism Haze, Sapphire Night and Electric Tide.
 
-Generated interface mockups showing all thirteen themes:
+Generated interface mockups showing all fourteen themes:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: | :---: |
@@ -26,8 +26,8 @@ Generated interface mockups showing all thirteen themes:
 | ![Deep Nebula](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/deep-nebula.png) | ![Mauve Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/mauve-night.png) | ![Nebula Core](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/nebula-core.png) | ![Violet Dust](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/violet-dust.png) |
 | Night Signal | Rainlit Avenue | Quiet Dawn | Prism Haze |
 | ![Night Signal](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/night-signal.png) | ![Rainlit Avenue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/rainlit-avenue.png) | ![Quiet Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/quiet-dawn.png) | ![Prism Haze](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/prism-haze.png) |
-| Sapphire Night | | | |
-| ![Sapphire Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-night.png) | | | |
+| Sapphire Night | Electric Tide | | |
+| ![Sapphire Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-night.png) | ![Electric Tide](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/electric-tide.png) | | |
 
 **Author:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7) / Maksim Igorevich Dupley
 
@@ -56,6 +56,7 @@ Generated interface mockups showing all thirteen themes:
 | **Rainlit Avenue** | dark | `#233238` | `#9BC3C9` | A subdued blue-green palette with evening-light accents. |
 | **Prism Haze** | dark | `#1D1D35` | `#F72585` | A dark backdrop with expressive pink-to-cyan accents inspired by the supplied palette. |
 | **Sapphire Night** | dark | `#101B2D` | `#5AA8FF` | Deep navy with vivid sapphire accents and cool syntax colors. |
+| **Electric Tide** | dark | `#11182D` | `#4895EF` | Indigo-blue palette flowing from `#3F37C9` and `#4361EE` to `#4895EF` and `#4CC9F0`. |
 
 ## Install
 
@@ -68,7 +69,7 @@ Generated interface mockups showing all thirteen themes:
 4. Select the downloaded `.vsix` file.
 5. Restart VS Code.
 6. Command Palette → **Preferences: Color Theme** → pick
-   any of the thirteen available themes.
+   any of the fourteen available themes.
 
 ### Option B — Build from source (Node.js and npm)
 
@@ -88,7 +89,7 @@ Then install the generated `.vsix` as in Option A.
    - Linux/macOS: `~/.vscode/extensions/lavender-shades`
 2. Copy `package.json` and the `themes/` directory into it.
 3. Restart VS Code.
-4. Command Palette → **Preferences: Color Theme** → pick one of the thirteen.
+4. Command Palette → **Preferences: Color Theme** → pick one of the fourteen.
 
 ## Repository structure
 
@@ -102,7 +103,7 @@ lavender-shades/
 ├── CHANGELOG.md                            # release history and palette tables
 ├── LICENSE                                 # MIT license
 ├── icon.png                                # extension icon for the Marketplace
-├── package.json                            # extension manifest: registers all thirteen themes
+├── package.json                            # extension manifest: registers all fourteen themes
 ├── preview/                                # generated theme mockups and support QR
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
@@ -117,6 +118,7 @@ lavender-shades/
 │   ├── quiet-dawn.png
 │   ├── prism-haze.png
 │   ├── sapphire-night.png
+│   ├── electric-tide.png
 │   ├── lavender-shades-banner.png
 │   └── support-sbp-qr.png                  # SBP QR code for supporting the author
 ├── scripts/
@@ -137,7 +139,8 @@ lavender-shades/
     ├── rainlit-avenue-color-theme.json     # dark: rainy evening city
     ├── quiet-dawn-color-theme.json         # light: soft blue dawn
     ├── prism-haze-color-theme.json         # dark: pink-violet-blue spectrum
-    └── sapphire-night-color-theme.json     # dark: deep blue and sapphire accents
+    ├── sapphire-night-color-theme.json     # dark: deep blue and sapphire accents
+    └── electric-tide-color-theme.json      # dark: indigo, vivid blue and cyan
 ```
 
 ## Development
@@ -176,6 +179,7 @@ comfortable UI. Contrast is checked with `npm run validate`.
 | Rainlit Avenue | `#233238` | `#DAE9EA` | `#9BC3C9` |
 | Prism Haze | `#1D1D35` | `#E4DDEE` | `#F72585` |
 | Sapphire Night | `#101B2D` | `#E4F0FF` | `#5AA8FF` |
+| Electric Tide | `#11182D` | `#EAF2FF` | `#4895EF` |
 
 Full color tables — in [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
 

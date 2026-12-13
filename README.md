@@ -10,14 +10,14 @@
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Documentation EN](https://img.shields.io/badge/docs-English-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
-**Тринадцать тем оформления для VS Code: три мягкие светлые палитры и десять
-тёмных оттенков лаванды, фиолетового, городских огней, яркого спектра и синего сапфира.**
+**Четырнадцать тем оформления для VS Code: три мягкие светлые палитры и одиннадцать
+тёмных оттенков лаванды, фиолетового, городских огней, яркого спектра и синего.**
 
 В коллекцию входят Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic Haze,
 Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal, Rainlit Avenue,
-Quiet Dawn, Prism Haze и Sapphire Night.
+Quiet Dawn, Prism Haze, Sapphire Night и Electric Tide.
 
-Сгенерированные макеты интерфейса со всеми тринадцатью темами:
+Сгенерированные макеты интерфейса со всеми четырнадцатью темами:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: | :---: |
@@ -26,8 +26,8 @@ Quiet Dawn, Prism Haze и Sapphire Night.
 | ![Deep Nebula](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/deep-nebula.png) | ![Mauve Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/mauve-night.png) | ![Nebula Core](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/nebula-core.png) | ![Violet Dust](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/violet-dust.png) |
 | Night Signal | Rainlit Avenue | Quiet Dawn | Prism Haze |
 | ![Night Signal](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/night-signal.png) | ![Rainlit Avenue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/rainlit-avenue.png) | ![Quiet Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/quiet-dawn.png) | ![Prism Haze](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/prism-haze.png) |
-| Sapphire Night | | | |
-| ![Sapphire Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-night.png) | | | |
+| Sapphire Night | Electric Tide | | |
+| ![Sapphire Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-night.png) | ![Electric Tide](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/electric-tide.png) | | |
 
 **Автор:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)
 
@@ -56,6 +56,7 @@ Quiet Dawn, Prism Haze и Sapphire Night.
 | **Rainlit Avenue** | тёмная | `#233238` | `#9BC3C9` | Приглушённая сине-зелёная палитра с оттенками вечерних огней. |
 | **Prism Haze** | тёмная | `#1D1D35` | `#F72585` | Тёмный фон и выразительные акценты от розового до бирюзового по мотивам присланной палитры. |
 | **Sapphire Night** | тёмная | `#101B2D` | `#5AA8FF` | Глубокий синий фон с яркими сапфировыми акцентами и прохладной подсветкой кода. |
+| **Electric Tide** | тёмная | `#11182D` | `#4895EF` | Индиго-голубая палитра с переходом от `#3F37C9` и `#4361EE` к `#4895EF` и `#4CC9F0`. |
 
 ## Установка
 
@@ -68,7 +69,7 @@ Quiet Dawn, Prism Haze и Sapphire Night.
 4. Выберите скачанный файл `.vsix`.
 5. Перезапустите VS Code.
 6. Палитра команд → **Preferences: Color Theme** → выберите
-   одну из тринадцати доступных тем.
+   одну из четырнадцати доступных тем.
 
 ### Вариант B — сборка из исходников (Node.js и npm)
 
@@ -88,7 +89,7 @@ npm run package              # создаст lavender-shades-1.0.0.vsix
    - Linux/macOS: `~/.vscode/extensions/lavender-shades`
 2. Скопируйте `package.json` и каталог `themes/` в созданный каталог.
 3. Перезапустите VS Code.
-4. Палитра команд → **Preferences: Color Theme** → выберите одну из тринадцати тем.
+4. Палитра команд → **Preferences: Color Theme** → выберите одну из четырнадцати тем.
 
 ## Структура репозитория
 
@@ -102,7 +103,7 @@ lavender-shades/
 ├── CHANGELOG.md                            # история изменений и таблицы палитры
 ├── LICENSE                                 # лицензия MIT
 ├── icon.png                                # иконка расширения для Marketplace
-├── package.json                            # манифест расширения: регистрация тринадцати тем
+├── package.json                            # манифест расширения: регистрация четырнадцати тем
 ├── preview/                                # сгенерированные макеты тем и QR-код
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
@@ -117,6 +118,7 @@ lavender-shades/
 │   ├── quiet-dawn.png
 │   ├── prism-haze.png
 │   ├── sapphire-night.png
+│   ├── electric-tide.png
 │   ├── lavender-shades-banner.png
 │   └── support-sbp-qr.png                  # QR-код СБП для поддержки автора
 ├── scripts/
@@ -137,7 +139,8 @@ lavender-shades/
     ├── rainlit-avenue-color-theme.json     # тёмная: дождливый вечерний город
     ├── quiet-dawn-color-theme.json         # светлая: спокойный голубой рассвет
     ├── prism-haze-color-theme.json         # тёмная: розово-фиолетово-голубой спектр
-    └── sapphire-night-color-theme.json     # тёмная: глубокие синие и сапфировые оттенки
+    ├── sapphire-night-color-theme.json     # тёмная: глубокие синие и сапфировые оттенки
+    └── electric-tide-color-theme.json      # тёмная: индиго, ярко-синий и циан
 ```
 
 ## Разработка
@@ -179,6 +182,7 @@ lavender-shades/
 | Rainlit Avenue | `#233238` | `#DAE9EA` | `#9BC3C9` |
 | Prism Haze | `#1D1D35` | `#E4DDEE` | `#F72585` |
 | Sapphire Night | `#101B2D` | `#E4F0FF` | `#5AA8FF` |
+| Electric Tide | `#11182D` | `#EAF2FF` | `#4895EF` |
 
 Полные таблицы цветов — в [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
 
