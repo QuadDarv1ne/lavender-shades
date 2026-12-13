@@ -10,14 +10,15 @@
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Documentation EN](https://img.shields.io/badge/docs-English-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
-**Четырнадцать тем оформления для VS Code: три мягкие светлые палитры и одиннадцать
-тёмных оттенков лаванды, фиолетового, городских огней, яркого спектра и синего.**
+**Восемнадцать тем оформления для VS Code: три мягкие светлые палитры и пятнадцать
+тёмных оттенков лаванды, фиолетового, городских огней, синего, оранжевого и розового.**
 
 В коллекцию входят Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic Haze,
 Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal, Rainlit Avenue,
-Quiet Dawn, Prism Haze, Sapphire Night и Electric Tide.
+Quiet Dawn, Prism Haze, Sapphire Night, Electric Tide, Sapphire Glow,
+Sapphire Mist, Amber Ember и Rose Bloom.
 
-Сгенерированные макеты интерфейса со всеми четырнадцатью темами:
+Сгенерированные макеты интерфейса со всеми восемнадцатью темами:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: | :---: |
@@ -28,6 +29,8 @@ Quiet Dawn, Prism Haze, Sapphire Night и Electric Tide.
 | ![Night Signal](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/night-signal.png) | ![Rainlit Avenue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/rainlit-avenue.png) | ![Quiet Dawn](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/quiet-dawn.png) | ![Prism Haze](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/prism-haze.png) |
 | Sapphire Night | Electric Tide | | |
 | ![Sapphire Night](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-night.png) | ![Electric Tide](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/electric-tide.png) | | |
+| Sapphire Glow | Sapphire Mist | Amber Ember | Rose Bloom |
+| ![Sapphire Glow](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-glow.png) | ![Sapphire Mist](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-mist.png) | ![Amber Ember](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/amber-ember.png) | ![Rose Bloom](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/rose-bloom.png) |
 
 **Автор:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)
 
@@ -57,6 +60,10 @@ Quiet Dawn, Prism Haze, Sapphire Night и Electric Tide.
 | **Prism Haze** | тёмная | `#1D1D35` | `#F72585` | Тёмный фон и выразительные акценты от розового до бирюзового по мотивам присланной палитры. |
 | **Sapphire Night** | тёмная | `#101B2D` | `#5AA8FF` | Глубокий синий фон с яркими сапфировыми акцентами и прохладной подсветкой кода. |
 | **Electric Tide** | тёмная | `#11182D` | `#4895EF` | Индиго-голубая палитра с переходом от `#3F37C9` и `#4361EE` к `#4895EF` и `#4CC9F0`. |
+| **Sapphire Glow** | тёмная | `#0E1930` | `#4C7DFF` | Более насыщенная сапфировая палитра с ярким кобальтовым и циановым свечением. |
+| **Sapphire Mist** | тёмная | `#182431` | `#779EC7` | Спокойная сине-серая вариация Sapphire Night с мягкими акцентами. |
+| **Amber Ember** | тёмная | `#1E1714` | `#F08B35` | Тёплая оранжевая тема с оттенками янтаря и мягкого золота. |
+| **Rose Bloom** | тёмная | `#211827` | `#E879B9` | Глубокая розовая палитра с акцентами розы и нежной фуксии. |
 
 ## Установка
 
@@ -69,7 +76,7 @@ Quiet Dawn, Prism Haze, Sapphire Night и Electric Tide.
 4. Выберите скачанный файл `.vsix`.
 5. Перезапустите VS Code.
 6. Палитра команд → **Preferences: Color Theme** → выберите
-   одну из четырнадцати доступных тем.
+   одну из восемнадцати доступных тем.
 
 ### Вариант B — сборка из исходников (Node.js и npm)
 
@@ -89,7 +96,7 @@ npm run package              # создаст lavender-shades-1.0.0.vsix
    - Linux/macOS: `~/.vscode/extensions/lavender-shades`
 2. Скопируйте `package.json` и каталог `themes/` в созданный каталог.
 3. Перезапустите VS Code.
-4. Палитра команд → **Preferences: Color Theme** → выберите одну из четырнадцати тем.
+4. Палитра команд → **Preferences: Color Theme** → выберите одну из восемнадцати тем.
 
 ## Структура репозитория
 
@@ -103,7 +110,7 @@ lavender-shades/
 ├── CHANGELOG.md                            # история изменений и таблицы палитры
 ├── LICENSE                                 # лицензия MIT
 ├── icon.png                                # иконка расширения для Marketplace
-├── package.json                            # манифест расширения: регистрация четырнадцати тем
+├── package.json                            # манифест расширения: регистрация восемнадцати тем
 ├── preview/                                # сгенерированные макеты тем и QR-код
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
@@ -119,6 +126,10 @@ lavender-shades/
 │   ├── prism-haze.png
 │   ├── sapphire-night.png
 │   ├── electric-tide.png
+│   ├── sapphire-glow.png
+│   ├── sapphire-mist.png
+│   ├── amber-ember.png
+│   ├── rose-bloom.png
 │   ├── lavender-shades-banner.png
 │   └── support-sbp-qr.png                  # QR-код СБП для поддержки автора
 ├── scripts/
@@ -140,7 +151,11 @@ lavender-shades/
     ├── quiet-dawn-color-theme.json         # светлая: спокойный голубой рассвет
     ├── prism-haze-color-theme.json         # тёмная: розово-фиолетово-голубой спектр
     ├── sapphire-night-color-theme.json     # тёмная: глубокие синие и сапфировые оттенки
-    └── electric-tide-color-theme.json      # тёмная: индиго, ярко-синий и циан
+    ├── electric-tide-color-theme.json      # тёмная: индиго, ярко-синий и циан
+    ├── sapphire-glow-color-theme.json      # тёмная: яркий кобальт и циан
+    ├── sapphire-mist-color-theme.json      # тёмная: мягкие сине-серые оттенки
+    ├── amber-ember-color-theme.json        # тёмная: янтарная и оранжевая палитра
+    └── rose-bloom-color-theme.json         # тёмная: глубокие розовые оттенки
 ```
 
 ## Разработка
@@ -183,6 +198,10 @@ lavender-shades/
 | Prism Haze | `#1D1D35` | `#E4DDEE` | `#F72585` |
 | Sapphire Night | `#101B2D` | `#E4F0FF` | `#5AA8FF` |
 | Electric Tide | `#11182D` | `#EAF2FF` | `#4895EF` |
+| Sapphire Glow | `#0E1930` | `#EDF5FF` | `#4C7DFF` |
+| Sapphire Mist | `#182431` | `#E7EFF4` | `#779EC7` |
+| Amber Ember | `#1E1714` | `#F4E9DE` | `#F08B35` |
+| Rose Bloom | `#211827` | `#F3E9F1` | `#E879B9` |
 
 Полные таблицы цветов — в [CHANGELOG.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md).
 

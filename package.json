@@ -1,7 +1,7 @@
 {
   "name": "lavender-shades",
   "displayName": "Lavender Shades",
-  "description": "Fourteen VS Code color themes: three soft light palettes and eleven dark lavender, violet, city-night, spectrum and blue palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
+  "description": "Eighteen VS Code color themes: three soft light palettes and fifteen dark lavender, violet, city-night, spectrum, blue, orange and pink palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
   "version": "1.0.0",
   "publisher": "maestro7it",
   "author": {
@@ -25,6 +25,9 @@
     "Light Theme",
     "Dark Theme",
     "Blue Theme",
+    "Sapphire Theme",
+    "Orange Theme",
+    "Pink Theme",
     "Purple Theme",
     "City Night",
     "Teal Theme",
@@ -119,6 +122,26 @@
         "label": "Electric Tide",
         "uiTheme": "vs-dark",
         "path": "./themes/electric-tide-color-theme.json"
+      },
+      {
+        "label": "Sapphire Glow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sapphire-glow-color-theme.json"
+      },
+      {
+        "label": "Sapphire Mist",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sapphire-mist-color-theme.json"
+      },
+      {
+        "label": "Amber Ember",
+        "uiTheme": "vs-dark",
+        "path": "./themes/amber-ember-color-theme.json"
+      },
+      {
+        "label": "Rose Bloom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rose-bloom-color-theme.json"
       }
     ]
   },

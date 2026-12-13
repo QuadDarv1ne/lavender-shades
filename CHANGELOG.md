@@ -13,8 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added Prism Haze, a dark theme inspired by the supplied pink-to-cyan palette.
 - Added Sapphire Night, a deep blue theme with vivid sapphire accents.
 - Added Electric Tide, using the supplied indigo-to-cyan palette.
+- Added two Sapphire Night variations: Sapphire Glow and Sapphire Mist.
+- Added the warm orange Amber Ember and deep pink Rose Bloom themes.
 - Added an original cosmic README banner with the supplied ten-color spectrum.
-- Added generated previews and palette documentation for all fourteen themes.
+- Added generated previews and palette documentation for all eighteen themes.
 - Reworked the 512 × 512 extension icon as an eight-petal color mark with rounded corners, an angled `maestro7it` signature and the author's script-style name.
 
 ### Changed
