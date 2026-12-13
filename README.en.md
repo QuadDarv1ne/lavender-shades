@@ -64,16 +64,16 @@ Generated interface mockups showing all twenty-five themes:
 | **Rainlit Avenue** | dark | `#233238` | `#9BC3C9` | A subdued blue-green palette with evening-light accents. |
 | **Prism Haze** | dark | `#1D1D35` | `#F72585` | A dark backdrop with expressive pink-to-cyan accents inspired by the supplied palette. |
 | **Sapphire Night** | dark | `#101B2D` | `#5AA8FF` | Deep navy with vivid sapphire accents and cool syntax colors. |
-| **Electric Tide** | dark | `#11182D` | `#4895EF` | Indigo-blue palette flowing from `#3F37C9` and `#4361EE` to `#4895EF` and `#4CC9F0`. |
-| **Sapphire Glow** | dark | `#0E1930` | `#4C7DFF` | A vivid sapphire variant with glowing cobalt and cyan accents. |
+| **Electric Tide** | dark | `#0B1028` | `#4895EF` | A saturated indigo theme with vivid cyan and violet accents. |
+| **Sapphire Glow** | dark | `#090E1B` | `#4C7DFF` | An almost-black sapphire theme with electric cyan glow. |
 | **Sapphire Mist** | dark | `#182431` | `#779EC7` | A calm blue-gray take on Sapphire Night with muted accents. |
 | **Amber Ember** | dark | `#1E1714` | `#F08B35` | A warm orange theme with amber and soft-gold tones. |
 | **Rose Bloom** | dark | `#211827` | `#FBA0E3` | A deep pink palette highlighted by Lavender Pink. |
-| **Royal Blue** | dark | `#10182C` | `#4169E1` | Rich royal blue against a deep night background. |
-| **Azure Pulse** | dark | `#0C172A` | `#007FFF` | A crisp azure accent on a cool midnight-blue base. |
-| **Persian Blue** | dark | `#140D27` | `#6600FF` | Deep blue-violet surfaces with vivid Persian Blue highlights. |
-| **Blue Degree** | dark | `#0D1A2C` | `#007DFF` | A high-contrast blue theme with electric accents. |
-| **Aqua Current** | dark | `#0B1926` | `#008CF0` | Oceanic blue with soft aqua tones. |
+| **Royal Blue** | dark | `#0D111F` | `#4169E1` | Near-graphite surfaces, royal blue and warm golden details. |
+| **Azure Pulse** | dark | `#101C28` | `#007FFF` | Blue-graphite surfaces with electric azure and bright cyan. |
+| **Persian Blue** | dark | `#160D2D` | `#6600FF` | Violet-indigo surfaces with vivid Persian Blue highlights. |
+| **Blue Degree** | dark | `#161D29` | `#007DFF` | Lighter neutral surfaces with electric blue and golden syntax accents. |
+| **Aqua Current** | dark | `#0A1D20` | `#008CF0` | Deep sea-green surfaces with aqua-cyan accents. |
 | **Emerald Grove** | dark | `#0D1B19` | `#22B77A` | Calm emerald accents on a deep green background. |
 | **Golden Hour** | dark | `#20180F` | `#E5A83B` | A warm golden palette with amber glow. |
 
@@ -123,7 +123,7 @@ lavender-shades/
 ├── LICENSE                                 # MIT license
 ├── icon.png                                # extension icon for the Marketplace
 ├── package.json                            # extension manifest: registers all twenty-five themes
-├── preview/                                # generated theme mockups and support QR
+├── preview/                                # generated theme mockups and support QR codes
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
 │   ├── midnight-lavender.png
@@ -150,7 +150,10 @@ lavender-shades/
 │   ├── emerald-grove.png
 │   ├── golden-hour.png
 │   ├── lavender-shades-banner.png
-│   └── support-sbp-qr.png                  # SBP QR code for supporting the author
+│   └── QR-codes/                           # banner and QR codes for support
+│       ├── stream_banner_transparent.png
+│       ├── qr_5_ORCID.png
+│       └── qr_6_Maestro7IT.png
 ├── scripts/
 │   ├── generate-banner.ps1                 # generate the header banner
 │   ├── generate-icon.ps1                   # generate the icon (Windows)
@@ -220,16 +223,16 @@ comfortable UI. Contrast is checked with `npm run validate`.
 | Rainlit Avenue | `#233238` | `#DAE9EA` | `#9BC3C9` |
 | Prism Haze | `#1D1D35` | `#E4DDEE` | `#F72585` |
 | Sapphire Night | `#101B2D` | `#E4F0FF` | `#5AA8FF` |
-| Electric Tide | `#11182D` | `#EAF2FF` | `#4895EF` |
-| Sapphire Glow | `#0E1930` | `#EDF5FF` | `#4C7DFF` |
+| Electric Tide | `#0B1028` | `#EAF2FF` | `#4895EF` |
+| Sapphire Glow | `#090E1B` | `#EDF5FF` | `#4C7DFF` |
 | Sapphire Mist | `#182431` | `#E7EFF4` | `#779EC7` |
 | Amber Ember | `#1E1714` | `#F4E9DE` | `#F08B35` |
 | Rose Bloom | `#211827` | `#F3E9F1` | `#FBA0E3` |
-| Royal Blue | `#10182C` | `#E8EEFF` | `#4169E1` |
-| Azure Pulse | `#0C172A` | `#E6F3FF` | `#007FFF` |
-| Persian Blue | `#140D27` | `#F0EAFF` | `#6600FF` |
-| Blue Degree | `#0D1A2C` | `#EAF2FF` | `#007DFF` |
-| Aqua Current | `#0B1926` | `#E6F4FA` | `#008CF0` |
+| Royal Blue | `#0D111F` | `#E8EEFF` | `#4169E1` |
+| Azure Pulse | `#101C28` | `#E6F3FF` | `#007FFF` |
+| Persian Blue | `#160D2D` | `#F0EAFF` | `#6600FF` |
+| Blue Degree | `#161D29` | `#EAF2FF` | `#007DFF` |
+| Aqua Current | `#0A1D20` | `#E6F4FA` | `#008CF0` |
 | Emerald Grove | `#0D1B19` | `#E5F5EE` | `#22B77A` |
 | Golden Hour | `#20180F` | `#F7F0E4` | `#E5A83B` |
 
@@ -243,7 +246,9 @@ free, and any support helps the Maestro7IT programming school grow:
 - SBP transfer by phone number: **+7 915 048-02-49** (Dupley Maxim, T-Bank);
 - or a transfer to a T-Bank card by phone number via the bank's app.
 
-![SBP QR code for a phone-number transfer](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/support-sbp-qr.png)
+<a href="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/stream_banner_transparent.png">
+  <img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/stream_banner_transparent.png" alt="Support the author and subscribe to Maestro7IT channels" width="100%">
+</a>
 
 <details>
 <summary>🏦 Bank transfer details</summary>
@@ -279,3 +284,16 @@ Copyright (c) 2026 Дуплей Максим Игоревич - Dupley Maxim Igo
 - ORCID: [orcid.org/0009-0007-7605-539X](https://orcid.org/0009-0007-7605-539X)
 - Stepik: [stepik.org/users/150943726/teach](https://stepik.org/users/150943726/teach)
 - Chess: [worldchess.com/profile/1094367](https://worldchess.com/profile/1094367)
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://school-maestro7it.ru/"><img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/qr_6_Maestro7IT.png" alt="Maestro7IT school QR code" width="180"></a><br>
+      <sub>Maestro7IT school</sub>
+    </td>
+    <td align="center">
+      <a href="https://orcid.org/0009-0007-7605-539X"><img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/qr_5_ORCID.png" alt="ORCID profile QR code" width="180"></a><br>
+      <sub>ORCID</sub>
+    </td>
+  </tr>
+</table>

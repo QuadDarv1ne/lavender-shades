@@ -64,16 +64,16 @@ Blue Degree, Aqua Current, Emerald Grove и Golden Hour.
 | **Rainlit Avenue** | тёмная | `#233238` | `#9BC3C9` | Приглушённая сине-зелёная палитра с оттенками вечерних огней. |
 | **Prism Haze** | тёмная | `#1D1D35` | `#F72585` | Тёмный фон и выразительные акценты от розового до бирюзового по мотивам присланной палитры. |
 | **Sapphire Night** | тёмная | `#101B2D` | `#5AA8FF` | Глубокий синий фон с яркими сапфировыми акцентами и прохладной подсветкой кода. |
-| **Electric Tide** | тёмная | `#11182D` | `#4895EF` | Индиго-голубая палитра с переходом от `#3F37C9` и `#4361EE` к `#4895EF` и `#4CC9F0`. |
-| **Sapphire Glow** | тёмная | `#0E1930` | `#4C7DFF` | Более насыщенная сапфировая палитра с ярким кобальтовым и циановым свечением. |
+| **Electric Tide** | тёмная | `#0B1028` | `#4895EF` | Насыщенная индиго-тема с яркими циановыми и фиолетовыми акцентами. |
+| **Sapphire Glow** | тёмная | `#090E1B` | `#4C7DFF` | Почти чёрная сапфировая тема с электрическим циановым свечением. |
 | **Sapphire Mist** | тёмная | `#182431` | `#779EC7` | Спокойная сине-серая вариация Sapphire Night с мягкими акцентами. |
 | **Amber Ember** | тёмная | `#1E1714` | `#F08B35` | Тёплая оранжевая тема с оттенками янтаря и мягкого золота. |
 | **Rose Bloom** | тёмная | `#211827` | `#FBA0E3` | Глубокая розовая палитра с лавандово-розовым акцентом. |
-| **Royal Blue** | тёмная | `#10182C` | `#4169E1` | Насыщенная королевская синь на глубоком ночном фоне. |
-| **Azure Pulse** | тёмная | `#0C172A` | `#007FFF` | Чистый лазурный акцент на холодной тёмно-синей основе. |
-| **Persian Blue** | тёмная | `#140D27` | `#6600FF` | Глубокий сине-фиолетовый фон с ярким персидским синим. |
-| **Blue Degree** | тёмная | `#0D1A2C` | `#007DFF` | Контрастная синяя тема с ярким электрическим акцентом. |
-| **Aqua Current** | тёмная | `#0B1926` | `#008CF0` | Морская сине-голубая палитра с мягкими аква-оттенками. |
+| **Royal Blue** | тёмная | `#0D111F` | `#4169E1` | Почти графитовая основа, королевский синий и тёплые золотые детали. |
+| **Azure Pulse** | тёмная | `#101C28` | `#007FFF` | Сине-графитовая тема с электрическим лазурным и ярким цианом. |
+| **Persian Blue** | тёмная | `#160D2D` | `#6600FF` | Фиолетово-индиговая основа с выразительным персидским синим. |
+| **Blue Degree** | тёмная | `#161D29` | `#007DFF` | Светлее и нейтральнее по фону, с электрическим синим и золотыми токенами. |
+| **Aqua Current** | тёмная | `#0A1D20` | `#008CF0` | Тёмная морская зелень с аква-циановыми акцентами. |
 | **Emerald Grove** | тёмная | `#0D1B19` | `#22B77A` | Спокойные изумрудные акценты на глубоком зелёном фоне. |
 | **Golden Hour** | тёмная | `#20180F` | `#E5A83B` | Тёплая золотистая палитра с янтарным свечением. |
 
@@ -150,7 +150,10 @@ lavender-shades/
 │   ├── emerald-grove.png
 │   ├── golden-hour.png
 │   ├── lavender-shades-banner.png
-│   └── support-sbp-qr.png                  # QR-код СБП для поддержки автора
+│   └── QR-codes/                           # баннер и QR-коды для поддержки
+│       ├── stream_banner_transparent.png
+│       ├── qr_5_ORCID.png
+│       └── qr_6_Maestro7IT.png
 ├── scripts/
 │   ├── generate-banner.ps1                 # генерация верхнего баннера
 │   ├── generate-icon.ps1                   # генерация иконки (Windows)
@@ -223,16 +226,16 @@ lavender-shades/
 | Rainlit Avenue | `#233238` | `#DAE9EA` | `#9BC3C9` |
 | Prism Haze | `#1D1D35` | `#E4DDEE` | `#F72585` |
 | Sapphire Night | `#101B2D` | `#E4F0FF` | `#5AA8FF` |
-| Electric Tide | `#11182D` | `#EAF2FF` | `#4895EF` |
-| Sapphire Glow | `#0E1930` | `#EDF5FF` | `#4C7DFF` |
+| Electric Tide | `#0B1028` | `#EAF2FF` | `#4895EF` |
+| Sapphire Glow | `#090E1B` | `#EDF5FF` | `#4C7DFF` |
 | Sapphire Mist | `#182431` | `#E7EFF4` | `#779EC7` |
 | Amber Ember | `#1E1714` | `#F4E9DE` | `#F08B35` |
 | Rose Bloom | `#211827` | `#F3E9F1` | `#FBA0E3` |
-| Royal Blue | `#10182C` | `#E8EEFF` | `#4169E1` |
-| Azure Pulse | `#0C172A` | `#E6F3FF` | `#007FFF` |
-| Persian Blue | `#140D27` | `#F0EAFF` | `#6600FF` |
-| Blue Degree | `#0D1A2C` | `#EAF2FF` | `#007DFF` |
-| Aqua Current | `#0B1926` | `#E6F4FA` | `#008CF0` |
+| Royal Blue | `#0D111F` | `#E8EEFF` | `#4169E1` |
+| Azure Pulse | `#101C28` | `#E6F3FF` | `#007FFF` |
+| Persian Blue | `#160D2D` | `#F0EAFF` | `#6600FF` |
+| Blue Degree | `#161D29` | `#EAF2FF` | `#007DFF` |
+| Aqua Current | `#0A1D20` | `#E6F4FA` | `#008CF0` |
 | Emerald Grove | `#0D1B19` | `#E5F5EE` | `#22B77A` |
 | Golden Hour | `#20180F` | `#F7F0E4` | `#E5A83B` |
 
@@ -248,7 +251,9 @@ lavender-shades/
   Т-Банк);
 - переводом на карту Т-Банка по номеру телефона через приложение банка.
 
-![QR-код СБП для перевода по номеру телефона](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/support-sbp-qr.png)
+<a href="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/stream_banner_transparent.png">
+  <img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/stream_banner_transparent.png" alt="Поддержать автора и подписаться на каналы Maestro7IT" width="100%">
+</a>
 
 <details>
 <summary>🏦 Реквизиты для банковского перевода</summary>
@@ -284,3 +289,16 @@ Copyright (c) 2026 Дуплей Максим Игоревич - Dupley Maxim Igo
 - ORCID: [orcid.org/0009-0007-7605-539X](https://orcid.org/0009-0007-7605-539X)
 - Stepik: [stepik.org/users/150943726/teach](https://stepik.org/users/150943726/teach)
 - Chess: [worldchess.com/profile/1094367](https://worldchess.com/profile/1094367)
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://school-maestro7it.ru/"><img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/qr_6_Maestro7IT.png" alt="QR-код школы Maestro7IT" width="180"></a><br>
+      <sub>Школа Maestro7IT</sub>
+    </td>
+    <td align="center">
+      <a href="https://orcid.org/0009-0007-7605-539X"><img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/qr_5_ORCID.png" alt="QR-код профиля ORCID" width="180"></a><br>
+      <sub>ORCID</sub>
+    </td>
+  </tr>
+</table>

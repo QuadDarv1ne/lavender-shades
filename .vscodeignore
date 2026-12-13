@@ -23,3 +23,7 @@ CODE_OF_CONDUCT.md
 *.log
 .tilda_tmp*
 image.png
+
+# Support QR codes / banner are README-only, not part of the extension
+preview/QR-codes/**
+preview/support-sbp-qr.png

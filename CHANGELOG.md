@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated Rose Bloom with the Lavender Pink accent (`#FBA0E3`).
 - Added Royal Blue, Azure Pulse, Persian Blue, Blue Degree and Aqua Current from the supplied color swatches.
 - Added Emerald Grove and Golden Hour to complete the 25-theme collection.
+- Refined the blue theme variants with more distinct background, UI and syntax palettes.
 - Added an original cosmic README banner with the supplied ten-color spectrum.
 - Added generated previews and palette documentation for all twenty-five themes.
 - Reworked the 512 × 512 extension icon as an eight-petal color mark with rounded corners, an angled `maestro7it` signature and the author's script-style name.
@@ -35,6 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved text contrast in inactive tabs and extension buttons for the light themes.
 - Fixed the badge and status-bar text colors in the Azure Dawn and Lilac Bloom themes.
 - Added automated theme structure and contrast validation to CI.
+- Reworked the support section: replaced the SBP QR code with a combined "Support / Subscribe" banner and added Maestro7IT school and ORCID QR codes to the contacts; excluded support QR codes from the VSIX package.
 
 ## [1.0.1] - 2026-12-13
 
