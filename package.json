@@ -114,6 +114,7 @@
   },
   "license": "MIT",
   "scripts": {
+    "test": "node --test scripts/color-contrast.test.js",
     "validate": "node scripts/validate-themes.js",
     "banner": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-banner.ps1",
     "icon": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icon.ps1",
