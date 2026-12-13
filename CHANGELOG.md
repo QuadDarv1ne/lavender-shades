@@ -11,8 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Added three original city-night-inspired themes: Night Signal, Rainlit Avenue and Quiet Dawn.
 - Added Prism Haze, a dark theme inspired by the supplied pink-to-cyan palette.
+- Added Sapphire Night, a deep blue theme with vivid sapphire accents.
 - Added an original cosmic README banner with the supplied ten-color spectrum.
-- Added generated previews and palette documentation for all twelve themes.
+- Added generated previews and palette documentation for all thirteen themes.
 - Reworked the 512 × 512 extension icon as an eight-petal color mark with rounded corners, an angled `maestro7it` signature and the author's script-style name.
 
 ### Changed
