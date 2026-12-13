@@ -18,42 +18,7 @@ jobs:
         with:
           node-version: 20
 
-      - name: Validate JSON files
-        run: |
-          for f in themes/*.json package.json; do
-            node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))" \
-              && echo "OK: $f" || { echo "INVALID JSON: $f"; exit 1; }
-          done
-
-      - name: Check theme manifest entries
-        run: |
-          node <<'NODE'
-          const fs = require("fs");
-          const manifest = require("./package.json");
-          const themes = manifest.contributes?.themes;
-
-          if (!Array.isArray(themes) || themes.length !== 12) {
-            console.error("Expected 12 themes in package.json");
-            process.exit(1);
-          }
-
-          for (const theme of themes) {
-            if (!fs.existsSync(theme.path)) {
-              console.error(`Missing theme file: ${theme.path}`);
-              process.exit(1);
-            }
-
-            const data = JSON.parse(fs.readFileSync(theme.path, "utf8"));
-            if (!data.colors || !data.tokenColors) {
-              console.error(`Theme missing colors/tokenColors: ${theme.path}`);
-              process.exit(1);
-            }
-
-            console.log(`Theme OK: ${theme.label}`);
-          }
-          NODE
-
-      - name: Validate theme structure and contrast
+      - name: Validate theme manifest, structure and contrast
         run: npm run validate
 
       - name: Package VSIX
