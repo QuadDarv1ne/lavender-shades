@@ -81,9 +81,9 @@ npm run package              # создаст lavender-shades-1.0.0.vsix
 ### Вариант C — ручная установка (без инструментов сборки)
 
 1. Создайте каталог расширения:
-   - Windows: `%USERPROFILE%\.vscode\extensions\lavender-shades`
-   - Linux/macOS: `~/.vscode/extensions/lavender-shades`
-2. Скопируйте `package.json` и каталог `themes/` в созданный каталог.
+   - Windows: `%USERPROFILE%\.vscode\extensions\maestro7it.lavender-shades-1.0.0`
+   - Linux/macOS: `~/.vscode/extensions/maestro7it.lavender-shades-1.0.0`
+2. Скопируйте `package.json`, `icon.png` и каталог `themes/` в созданный каталог.
 3. Перезапустите VS Code.
 4. Палитра команд → **Preferences: Color Theme** → выберите одну из двенадцати тем.
 
