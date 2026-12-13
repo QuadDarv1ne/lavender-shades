@@ -81,9 +81,9 @@ Then install the generated `.vsix` as in Option A.
 ### Option C — Manual install (no build tools)
 
 1. Create the extension directory:
-   - Windows: `%USERPROFILE%\.vscode\extensions\maestro7it.lavender-shades-1.0.0`
-   - Linux/macOS: `~/.vscode/extensions/maestro7it.lavender-shades-1.0.0`
-2. Copy `package.json`, `icon.png`, and the `themes/` directory into it.
+   - Windows: `%USERPROFILE%\.vscode\extensions\lavender-shades`
+   - Linux/macOS: `~/.vscode/extensions/lavender-shades`
+2. Copy `package.json` and the `themes/` directory into it.
 3. Restart VS Code.
 4. Command Palette → **Preferences: Color Theme** → pick one of the twelve.
 

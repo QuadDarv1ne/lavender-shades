@@ -18,7 +18,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Removed the duplicate icon image from both README headers; the package icon remains configured in the manifest.
-- Corrected manual installation instructions to use the VS Code extension folder name and include the package icon.
 - Registered five new dark themes (Cosmic Haze, Deep Nebula, Mauve Night, Nebula Core and Violet Dust); all eight themes are included in the 1.0.1 VSIX.
 - Reduced the interface background brightness across the three original themes by 8%.
 - Darkened low-contrast syntax colors in the light themes to preserve readability.
