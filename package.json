@@ -186,6 +186,8 @@
     "validate": "node scripts/validate-themes.js",
     "validate:report": "node scripts/validate-themes.js --warn-only",
     "validate:json": "node scripts/validate-themes.js --json",
+    "polish": "node scripts/polish-contrast.js",
+    "polish:dry": "node scripts/polish-contrast.js --dry",
     "banner": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-banner.ps1",
     "icon": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icon.ps1",
     "previews": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-previews.ps1",

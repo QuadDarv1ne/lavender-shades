@@ -47,7 +47,7 @@
     "dropdown.border": "#24364A",
     "dropdown.foreground": "#E7EFF4",
     "editor.background": "#182431",
-    "editor.foreground": "#E7EFF4",
+    "editor.foreground": "#e0eaf1",
     "editorLineNumber.foreground": "#A7B5C4",
     "editorCursor.foreground": "#8ECED6",
     "editor.selectionBackground": "#334C68",
@@ -389,7 +389,7 @@
       "name": "[Support]",
       "scope": "support",
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -410,7 +410,7 @@
       "name": "[Variable]",
       "scope": "variable",
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -529,7 +529,7 @@
         "source.stylus variable"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -599,7 +599,7 @@
       "name": "[JSON] - Color for Support",
       "scope": "source.json support",
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -777,7 +777,7 @@
       "name": "[JAVASCRIPT] - Color for Text inside JSX",
       "scope": "JSXNested",
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -936,7 +936,7 @@
       "scope": "markup.bold.markdown",
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -944,7 +944,7 @@
       "scope": "markup.italic.markdown",
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1001,7 +1001,7 @@
         "markup.inline.raw.markdown"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1087,7 +1087,7 @@
         "variable.control.import.include.pug"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1158,7 +1158,7 @@
         "variable.language.this.php"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1253,7 +1253,7 @@
         "variable.other.assignment.go"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1300,7 +1300,7 @@
         "variable.other.ruby"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1333,7 +1333,7 @@
         "punctuation.definition.variable.shell"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1342,7 +1342,7 @@
         "variable.graphql"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1360,7 +1360,7 @@
         "source.sql"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1472,7 +1472,7 @@
         "variable.other.env"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1481,7 +1481,7 @@
         "source.env"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1558,7 +1558,7 @@
         "markup.deleted"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1567,7 +1567,7 @@
         "markup.inserted"
       ],
       "settings": {
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1577,7 +1577,7 @@
       ],
       "settings": {
         "fontStyle": "underline",
-        "foreground": "#E7EFF4"
+        "foreground": "#e0eaf1"
       }
     },
     {
@@ -1611,14 +1611,14 @@
     "property": "#C8D9E2",
     "variable.other.property": "#C8D9E2",
     "variable.other.constant": "#E6C98C",
-    "enumMember": "#E7EFF4",
-    "builtinConstant": "#E7EFF4",
+    "enumMember": "#e0eaf1",
+    "builtinConstant": "#e0eaf1",
     "string.escape": "#91CDBB",
     "comment.documentation": "#A7B5C4",
     "modifier": "#91AFCF",
-    "variable": "#E7EFF4",
+    "variable": "#e0eaf1",
     "parameter": "#B9B2D8",
     "type": "#A4D7DC",
-    "typeParameter": "#E7EFF4"
+    "typeParameter": "#e0eaf1"
   }
 }

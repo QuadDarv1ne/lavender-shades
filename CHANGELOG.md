@@ -15,8 +15,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   — restoring `package.json` after each build.
 - `Release` workflow: on a `v*` tag, validates the themes, builds both
   variants and attaches both `.vsix` files to the GitHub Release.
+- `scripts/polish-contrast.js` (`npm run polish`, `npm run polish:dry`):
+  readability pass that darkens light-theme tokens below 4.5:1 and dims dark
+  themes above 13:1 while preserving hue and saturation.
 
 ### Changed
+
+- Improved reading comfort in every theme: all token colors now sit between
+  4.5:1 and 12.9:1 against their editor background. The three light themes
+  (Azure Dawn, Lilac Bloom, Quiet Dawn) gained readable syntax colors —
+  previously 107–130 tokens were below 4.5:1 — and the harsh near-white tokens
+  in fifteen dark themes (up to 16.3:1) are softened. Regenerated all theme
+  previews.
 
 - Renamed the package to `lavender-shades-themes` ("Lavender Shades Themes",
   publisher `maestro7it`); a second publication under publisher `QuadDarv1ne`

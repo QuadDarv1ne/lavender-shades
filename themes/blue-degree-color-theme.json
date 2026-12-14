@@ -47,7 +47,7 @@
     "dropdown.border": "#283648",
     "dropdown.foreground": "#eef3fb",
     "editor.background": "#131b26",
-    "editor.foreground": "#eef3fb",
+    "editor.foreground": "#d1dff4",
     "editorLineNumber.foreground": "#a5b1c0",
     "editorCursor.foreground": "#86ade1",
     "editor.selectionBackground": "#3f5573",
@@ -309,7 +309,7 @@
       "name": "[Meta] — The main color for Meta",
       "scope": "meta",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -327,28 +327,28 @@
         "punctuation.definition.parameters.end.js"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[Punctuation] — The main color for Punctuation",
       "scope": "punctuation",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[Punctuation] — Color for Punctuation Parameters",
       "scope": "punctuation.definition.parameters",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[Punctuation] — Color for Punctuation Template Expression",
       "scope": "punctuation.definition.template-expression",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -389,7 +389,7 @@
       "name": "[Support]",
       "scope": "support",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -403,14 +403,14 @@
       "name": "[Support] Variable Property DOM Colors",
       "scope": "support.variable.property.dom",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[Variable]",
       "scope": "variable",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -440,7 +440,7 @@
         "source.ini punctuation.definition"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -450,7 +450,7 @@
         "punctuation.separator.key-value.ini"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -529,7 +529,7 @@
         "source.stylus variable"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -561,7 +561,7 @@
       "name": "[HTML] - Color for ID value",
       "scope": "meta.toc-list.id.html",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -592,14 +592,14 @@
         "meta.tag.other"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[JSON] - Color for Support",
       "scope": "source.json support",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -649,7 +649,7 @@
       "name": "[JAVASCRIPT] — Docs Keywords",
       "scope": "punctuation.definition.block.tag.jsdoc",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -678,14 +678,14 @@
         "punctuation.definition.tag.end.js"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[JAVASCRIPT REACT] — JSX HTML Children Text",
       "scope": "meta.jsx.children.js",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -705,7 +705,7 @@
       "name": "[JAVASCRIPT] — Docs Useless stuff",
       "scope": "punctuation.definition.bracket.curly",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -729,14 +729,14 @@
       "name": "[JAVASCRIPT] Typescript/React Children",
       "scope": "meta.jsx.children.tsx",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[JAVASCRIPT] - Object keys",
       "scope": "meta.object-literal.key.js",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -770,14 +770,14 @@
         "variable.other.object.property"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[JAVASCRIPT] - Color for Text inside JSX",
       "scope": "JSXNested",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -825,14 +825,14 @@
       "name": "[TYPESCRIPT] - Color for Punctuation Parameters",
       "scope": "source.ts punctuation.definition.parameters",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[TYPESCRIPT] - Color for Punctuation Arrow Parameters",
       "scope": "meta.arrow.ts punctuation.definition.parameters",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -861,7 +861,7 @@
         "punctuation.definition.inserted.diff"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -871,7 +871,7 @@
         "punctuation.definition.deleted.diff"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -880,14 +880,14 @@
         "meta.embedded.block.diff"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[MARKDOWN] - Color for Paragraph",
       "scope": "meta.paragraph.markdown",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -911,7 +911,7 @@
       "name": "[MARKDOWN] - Color for Quote Punctuation",
       "scope": "beginning.punctuation.definition.quote.markdown",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -921,14 +921,14 @@
         "punctuation.definition.quote.begin.markdown"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[MARKDOWN] - Color for Separator",
       "scope": "meta.separator.markdown",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -936,7 +936,7 @@
       "scope": "markup.bold.markdown",
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -944,7 +944,7 @@
       "scope": "markup.italic.markdown",
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -955,7 +955,7 @@
         "markup.list.unnumbered.markdown"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1001,7 +1001,7 @@
         "markup.inline.raw.markdown"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1014,7 +1014,7 @@
         "punctuation.definition.italic.markdown"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1087,7 +1087,7 @@
         "variable.control.import.include.pug"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1158,7 +1158,7 @@
         "variable.language.this.php"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1186,7 +1186,7 @@
         "punctuation.definition.block.sequence.item.yaml"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1215,7 +1215,7 @@
         "end.bracket.round.blade.php"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1253,7 +1253,7 @@
         "variable.other.assignment.go"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1276,7 +1276,7 @@
         "punctuation.section.scope.end.ruby"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1300,14 +1300,14 @@
         "variable.other.ruby"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
       "name": "[RUBY] - Separators",
       "scope": "punctuation.separator.other.ruby",
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1333,7 +1333,7 @@
         "punctuation.definition.variable.shell"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1342,7 +1342,7 @@
         "variable.graphql"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1360,7 +1360,7 @@
         "source.sql"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1408,7 +1408,7 @@
         "punctuation.definition.table.array.toml"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1472,7 +1472,7 @@
         "variable.other.env"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1481,7 +1481,7 @@
         "source.env"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1501,7 +1501,7 @@
         "variable.object.property"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1558,7 +1558,7 @@
         "markup.deleted"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1567,7 +1567,7 @@
         "markup.inserted"
       ],
       "settings": {
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1577,7 +1577,7 @@
       ],
       "settings": {
         "fontStyle": "underline",
-        "foreground": "#eef3fb"
+        "foreground": "#d1dff4"
       }
     },
     {
@@ -1607,18 +1607,18 @@
   "semanticTokenColors": {
     "function": "#a1c0e8",
     "method": "#a1c0e8",
-    "memberOperatorFunction": "#eef3fb",
-    "property": "#eef3fb",
-    "variable.other.property": "#eef3fb",
+    "memberOperatorFunction": "#d1dff4",
+    "property": "#d1dff4",
+    "variable.other.property": "#d1dff4",
     "variable.other.constant": "#86ade1",
-    "enumMember": "#eef3fb",
-    "builtinConstant": "#eef3fb",
+    "enumMember": "#d1dff4",
+    "builtinConstant": "#d1dff4",
     "string.escape": "#91DFC1",
     "comment.documentation": "#a5b1c0",
     "modifier": "#a1c0e8",
-    "variable": "#eef3fb",
+    "variable": "#d1dff4",
     "parameter": "#a1c0e8",
     "type": "#97c3de",
-    "typeParameter": "#eef3fb"
+    "typeParameter": "#d1dff4"
   }
 }

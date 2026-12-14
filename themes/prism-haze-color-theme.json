@@ -316,7 +316,7 @@
       "name": "[invalid] — The main color for invalid",
       "scope": "invalid",
       "settings": {
-        "foreground": "#F72585"
+        "foreground": "#f8348d"
       }
     },
     {

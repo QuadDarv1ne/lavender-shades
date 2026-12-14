@@ -221,6 +221,13 @@ build and restores it verbatim afterwards. CI runs the same command on every
 push, and the `Release` workflow attaches both files to a GitHub Release when
 a `v*` tag is pushed.
 
+`npm run polish` improves reading comfort across all themes: in light themes
+tokens below 4.5:1 are darkened to 4.5:1, in dark themes tokens brighter than
+13:1 are dimmed (so pure white stops glaring) and anything below 4.5:1 is
+lifted. Hue and saturation are preserved, so each palette stays recognizable;
+`npm run polish:dry` prints the plan without writing files. Regenerate the
+previews afterwards with `npm run previews`.
+
 > **CI status:** as of 2026-12-14 GitHub Actions runs fail immediately with
 > `runner_id: 0` and an empty step list — this is a runner block on the account
 > side, not a code error. All checks pass locally: `npm test` (4/4),
