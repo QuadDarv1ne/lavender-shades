@@ -219,7 +219,9 @@ and `--json` (`npm run validate:json`) emits a machine-readable result.
 `npm test` checks the contrast calculations and hex parsing, including
 translucent and shorthand colors.
 On Windows, `npm run banner` regenerates the header banner, `npm run icon`
-regenerates the icon, and `npm run previews` regenerates the visual mockups.
+regenerates the icon, `npm run previews` regenerates the visual mockups, and
+`npm run social` regenerates the repository social card
+(`.github/social-preview.png`, 1280×640).
 
 `npm run build:variants` packages both Marketplace variants from this single
 source tree: `lavender-shades-themes-<version>.vsix` for publisher

@@ -221,7 +221,9 @@ lavender-shades/
 `npm test` проверяет расчёт контрастности и разбор hex-цветов, включая
 прозрачные и сокращённые значения.
 В Windows `npm run banner` пересоздаёт верхний баннер, `npm run icon` —
-иконку, а `npm run previews` — визуальные макеты.
+иконку, `npm run previews` — визуальные макеты, а `npm run social` —
+картинку карточки репозитория при шаринге (`.github/social-preview.png`,
+1280×640).
 
 `npm run build:variants` собирает оба варианта для Marketplace из одного
 исходника: `lavender-shades-themes-<версия>.vsix` для издателя `maestro7it` и

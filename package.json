@@ -193,6 +193,7 @@
     "banner": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-banner.ps1",
     "icon": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icon.ps1",
     "previews": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-previews.ps1",
+    "social": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-social-preview.ps1",
     "package": "npx --yes @vscode/vsce package --no-dependencies",
     "build:variants": "node scripts/build-variants.js"
   },
