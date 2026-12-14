@@ -101,7 +101,7 @@ Generated interface mockups showing all twenty-five themes:
 git clone https://github.com/QuadDarv1ne/lavender-shades.git
 cd lavender-shades
 npm run validate
-npm run package              # produces lavender-shades-1.0.0.vsix
+npm run package              # produces lavender-shades-themes-1.0.0.vsix
 ```
 
 Then install the generated `.vsix` as in Option A.
@@ -159,11 +159,19 @@ lavender-shades/
 │       ├── stream_banner_transparent.png
 │       ├── qr_5_ORCID.png
 │       └── qr_6_Maestro7IT.png
-├── scripts/
+├── scripts/                                # build and check scripts
+│   ├── build-variants.js                   # build both Marketplace variants
+│   ├── color-contrast.js                   # WCAG contrast math
+│   ├── color-contrast.test.js              # contrast math tests
+│   ├── hsl.js                              # HSL utilities (parse, fit, alpha)
+│   ├── hsl.test.js                         # HSL utility tests
+│   ├── polish-contrast.js                  # syntax readability polish
+│   ├── polish-ui.js                        # workbench readability polish
 │   ├── generate-banner.ps1                 # generate the header banner
 │   ├── generate-icon.ps1                   # generate the icon (Windows)
 │   ├── generate-previews.ps1               # generate mockups (Windows)
 │   └── validate-themes.js                  # validate themes and contrast
+
 └── themes/                                 # theme JSON files
     ├── azure-dawn-color-theme.json         # light: blue-gray early morning sky
     ├── lilac-bloom-color-theme.json        # light: blooming lavender
@@ -236,7 +244,7 @@ active tab indicator to 3:1, and UI text brighter than 13:1 is dimmed.
 
 > **CI status:** as of 2026-12-14 GitHub Actions runs fail immediately with
 > `runner_id: 0` and an empty step list — this is a runner block on the account
-> side, not a code error. All checks pass locally: `npm test` (4/4),
+> side, not a code error. All checks pass locally: `npm test` (15/15),
 > `npm run validate` (25 themes), `npm run build:variants` (both packages).
 > Once Actions access is restored the workflow will run unchanged — any push to
 > `main` or a manual run (Actions → CI → Run workflow) is enough. If CI is red

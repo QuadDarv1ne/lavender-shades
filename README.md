@@ -101,7 +101,7 @@ Blue Degree, Aqua Current, Emerald Grove и Golden Hour.
 git clone https://github.com/QuadDarv1ne/lavender-shades.git
 cd lavender-shades
 npm run validate
-npm run package              # создаст lavender-shades-1.0.0.vsix
+npm run package              # создаст lavender-shades-themes-1.0.0.vsix
 ```
 
 Затем установите полученный `.vsix`, как в варианте A.
@@ -159,11 +159,19 @@ lavender-shades/
 │       ├── stream_banner_transparent.png
 │       ├── qr_5_ORCID.png
 │       └── qr_6_Maestro7IT.png
-├── scripts/
+├── scripts/                                # скрипты сборки и проверки
+│   ├── build-variants.js                   # сборка обоих вариантов Marketplace
+│   ├── color-contrast.js                   # расчёт контраста WCAG
+│   ├── color-contrast.test.js              # тесты расчёта контраста
+│   ├── hsl.js                              # HSL-утилиты (parse, fit, альфа)
+│   ├── hsl.test.js                         # тесты HSL-утилит
+│   ├── polish-contrast.js                  # полировка читаемости синтаксиса
+│   ├── polish-ui.js                        # полировка читаемости интерфейса
 │   ├── generate-banner.ps1                 # генерация верхнего баннера
 │   ├── generate-icon.ps1                   # генерация иконки (Windows)
 │   ├── generate-previews.ps1               # генерация макетов (Windows)
 │   └── validate-themes.js                  # проверка тем и контраста
+
 └── themes/                                 # JSON-файлы тем
     ├── azure-dawn-color-theme.json         # светлая: сине-серая утренняя заря
     ├── lilac-bloom-color-theme.json        # светлая: цветущая лаванда
@@ -238,7 +246,7 @@ lavender-shades/
 > **Статус CI:** на 14.12.2026 запуски GitHub Actions падают сразу, с
 > `runner_id: 0` и пустым списком шагов — это блокировка раннеров на стороне
 > аккаунта, а не ошибка в коде. Все проверки локально зелёные: `npm test`
-> (4/4), `npm run validate` (25 тем), `npm run build:variants` (оба пакета).
+> (15/15), `npm run validate` (25 тем), `npm run build:variants` (оба пакета).
 > Когда доступ к Actions восстановится, воркфлоу заработает без правок —
 > достаточно любого push в `main` или ручного запуска (Actions → CI → Run
 > workflow). Если CI снова красный, проверьте, что упавший шаг не `Set up
