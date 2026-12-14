@@ -80,9 +80,9 @@ Generated interface mockups showing all twenty-five themes:
 ## Install
 
 > **Marketplace publication names:** under the publisher **maestro7it** the
-> extension is published as `lavender-shades-themes`, under the publisher
-> **QuadDarv1ne** — as `lavender-shades-pro`. The display name in both cases
-> is "Lavender Shades".
+> extension is published as `lavender-shades-themes` ("Lavender Shades Themes"),
+> under the publisher **QuadDarv1ne** — as `lavender-shades-pro`
+> ("Lavender Shades Pro"). Both packages contain the same theme set.
 
 ### Option A — Install the VSIX (fastest)
 

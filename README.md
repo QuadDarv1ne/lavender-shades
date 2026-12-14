@@ -80,9 +80,9 @@ Blue Degree, Aqua Current, Emerald Grove и Golden Hour.
 ## Установка
 
 > **Имена публикации на Marketplace:** под издателем **maestro7it**
-> расширение называется `lavender-shades-themes`, под издателем
-> **QuadDarv1ne** — `lavender-shades-pro`. Отображаемое имя в обоих
-> случаях — «Lavender Shades».
+> расширение называется `lavender-shades-themes` («Lavender Shades Themes»),
+> под издателем **QuadDarv1ne** — `lavender-shades-pro`
+> («Lavender Shades Pro»). Набор тем в обоих пакетах одинаковый.
 
 ### Вариант A — установка VSIX (самый быстрый)
 
