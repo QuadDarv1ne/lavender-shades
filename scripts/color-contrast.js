@@ -1,8 +1,25 @@
+const HEX_PATTERN = /^#([0-9a-fA-F]{3,4}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
+
+function isValidHex(value) {
+  return typeof value === "string" && HEX_PATTERN.test(value);
+}
+
+function expandHex(hex) {
+  const value = hex.slice(1);
+  if (value.length === 3 || value.length === 4) {
+    return value
+      .split("")
+      .map((char) => char + char)
+      .join("");
+  }
+  return value;
+}
+
 function parseHex(hex) {
-  const value = hex.replace("#", "");
-  if (!/^[0-9A-Fa-f]{6}(?:[0-9A-Fa-f]{2})?$/.test(value)) {
+  if (!isValidHex(hex)) {
     throw new Error(`Invalid hex color: ${hex}`);
   }
+  const value = expandHex(hex);
   return {
     channels: [0, 2, 4].map((offset) =>
       parseInt(value.slice(offset, offset + 2), 16),
@@ -44,4 +61,4 @@ function contrast(foreground, background) {
   );
 }
 
-module.exports = { contrast };
+module.exports = { contrast, isValidHex, parseHex };

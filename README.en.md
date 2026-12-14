@@ -202,9 +202,14 @@ Each theme is a standalone JSON file under `themes/`. To tweak a theme:
    the changes if the theme is already selected.
 
 `npm run validate` checks manifest registration, matching theme names and
-types, presence of all theme files and the icon, syntax-color contrast (at
-least 3:1), and selected UI color pairs (at least 4.5:1).
-`npm test` checks the contrast calculations, including translucent colors.
+types, presence of all theme files and the icon, every hex color format,
+required `colors` keys, syntax-color contrast (at least 3:1) and UI color
+pairs (at least 4.5:1), the presence of a `preview/<name>.png` for each theme,
+and README theme-list synchronization. Failures set a non-zero exit code; the
+`--warn-only` flag (`npm run validate:report`) prints a report without failing,
+and `--json` (`npm run validate:json`) emits a machine-readable result.
+`npm test` checks the contrast calculations and hex parsing, including
+translucent and shorthand colors.
 On Windows, `npm run banner` regenerates the header banner, `npm run icon`
 regenerates the icon, and `npm run previews` regenerates the visual mockups.
 

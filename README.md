@@ -204,9 +204,14 @@ lavender-shades/
    **Developer: Reload Window**), чтобы увидеть изменения.
 
 `npm run validate` проверяет регистрацию тем в манифесте, соответствие имён и
-типов, наличие всех файлов и иконки, а также контраст синтаксических цветов
-(не ниже 3:1) и выбранных элементов интерфейса (не ниже 4.5:1).
-`npm test` проверяет расчёт контрастности, включая прозрачные цвета.
+типов, наличие всех файлов и иконки, формат всех hex-цветов, обязательные
+ключи `colors`, контраст синтаксических цветов (не ниже 3:1) и элементов
+интерфейса (не ниже 4.5:1), наличие превью `preview/<имя>.png` для каждой темы
+и синхронизацию списка тем в обоих README. Ошибки приводят к ненулевому коду
+возврата; флаг `--warn-only` (`npm run validate:report`) выводит отчёт без
+падения, а `--json` (`npm run validate:json`) — машиночитаемый результат.
+`npm test` проверяет расчёт контрастности и разбор hex-цветов, включая
+прозрачные и сокращённые значения.
 В Windows `npm run banner` пересоздаёт верхний баннер, `npm run icon` —
 иконку, а `npm run previews` — визуальные макеты.
 
@@ -285,15 +290,15 @@ Copyright (c) 2026 Дуплей Максим Игоревич - Dupley Maxim Igo
 
 ## Контакты
 
-- Сайт школы: [school-maestro7it.ru](https://school-maestro7it.ru/)
-- Почта автора: maksimqwe42@mail.ru
-- GitHub: [github.com/QuadDarv1ne](https://github.com/QuadDarv1ne)
-- VK: [vk.com/maestro7it](https://vk.com/maestro7it)
-- VK Video: [live.vkvideo.ru/quadd4rv1n7](https://live.vkvideo.ru/quadd4rv1n7)
-- Rutube: [rutube.ru/channel/83050882](https://rutube.ru/channel/83050882/)
-- ORCID: [orcid.org/0009-0007-7605-539X](https://orcid.org/0009-0007-7605-539X)
-- Stepik: [stepik.org/users/150943726/teach](https://stepik.org/users/150943726/teach)
-- Chess: [worldchess.com/profile/1094367](https://worldchess.com/profile/1094367)
+- ❀ Сайт школы: [school-maestro7it.ru](https://school-maestro7it.ru/)
+- ❀ Почта автора: maksimqwe42@mail.ru
+- ❀ GitHub: [github.com/QuadDarv1ne](https://github.com/QuadDarv1ne)
+- ➜ VK: [vk.com/maestro7it](https://vk.com/maestro7it)
+- ➜ VK Video: [live.vkvideo.ru/quadd4rv1n7](https://live.vkvideo.ru/quadd4rv1n7)
+- ➜ Rutube: [rutube.ru/channel/83050882](https://rutube.ru/channel/83050882/)
+- ➜ ORCID: [orcid.org/0009-0007-7605-539X](https://orcid.org/0009-0007-7605-539X)
+- ➜ Stepik: [stepik.org/users/150943726/teach](https://stepik.org/users/150943726/teach)
+- ➜ Chess: [worldchess.com/profile/1094367](https://worldchess.com/profile/1094367)
 
 <table align="center">
   <tr>

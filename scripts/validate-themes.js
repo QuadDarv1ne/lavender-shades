@@ -1,124 +1,410 @@
 const fs = require("fs");
 const path = require("path");
-const { contrast } = require("./color-contrast");
+const { contrast, isValidHex } = require("./color-contrast");
 
 const root = path.resolve(__dirname, "..");
-const packageJson = JSON.parse(
-  fs.readFileSync(path.join(root, "package.json"), "utf8"),
-);
 
-function assert(condition, message) {
-  if (!condition) {
-    throw new Error(message);
+const argv = process.argv.slice(2);
+const warnOnly = argv.includes("--warn-only");
+const jsonOutput = argv.includes("--json");
+
+const errors = [];
+const warnings = [];
+let themeCount = 0;
+
+function fail(message) {
+  errors.push(message);
+}
+
+function warn(message) {
+  warnings.push(message);
+}
+
+function readJson(filePath, location) {
+  try {
+    return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  } catch (error) {
+    fail(`${location}: ${error.message}`);
+    return null;
   }
 }
 
+// Core UI colors every theme must define. Derived from the intersection of the
+// keys used across the shipped themes and by scripts/generate-previews.ps1.
+const REQUIRED_COLORS = [
+  "editor.background",
+  "editor.foreground",
+  "editorCursor.foreground",
+  "editorLineNumber.foreground",
+  "editor.lineHighlightBackground",
+  "sideBar.background",
+  "sideBar.foreground",
+  "sideBarTitle.foreground",
+  "activityBar.background",
+  "activityBar.foreground",
+  "statusBar.background",
+  "statusBar.foreground",
+  "titleBar.activeBackground",
+  "titleBar.activeForeground",
+  "tab.activeBackground",
+  "tab.activeForeground",
+  "tab.inactiveBackground",
+  "tab.inactiveForeground",
+  "editorGroupHeader.tabsBackground",
+  "list.activeSelectionBackground",
+  "list.activeSelectionForeground",
+  "button.background",
+  "button.foreground",
+  "badge.background",
+  "badge.foreground",
+  "extensionButton.prominentBackground",
+  "extensionButton.prominentForeground",
+];
+
+// UI foreground/background pairs that must meet WCAG AA (4.5:1). Pairs whose
+// keys are missing from a theme are skipped.
+const CONTRAST_PAIRS = [
+  ["editor", "editor.background", "editor.foreground"],
+  ["side bar", "sideBar.background", "sideBar.foreground"],
+  ["activity bar", "activityBar.background", "activityBar.foreground"],
+  ["title bar", "titleBar.activeBackground", "titleBar.activeForeground"],
+  ["active tab", "tab.activeBackground", "tab.activeForeground"],
+  ["inactive tab", "tab.inactiveBackground", "tab.inactiveForeground"],
+  ["status bar", "statusBar.background", "statusBar.foreground"],
+  [
+    "debug status bar",
+    "statusBar.debuggingBackground",
+    "statusBar.debuggingForeground",
+  ],
+  ["badge", "badge.background", "badge.foreground"],
+  [
+    "extension button",
+    "extensionButton.prominentBackground",
+    "extensionButton.prominentForeground",
+  ],
+  [
+    "active list item",
+    "list.activeSelectionBackground",
+    "list.activeSelectionForeground",
+  ],
+  ["input", "input.background", "input.foreground"],
+  ["dropdown", "dropdown.background", "dropdown.foreground"],
+  [
+    "suggest widget",
+    "editorSuggestWidget.background",
+    "editorSuggestWidget.foreground",
+  ],
+  ["notifications", "notifications.background", "notifications.foreground"],
+  ["terminal", "terminal.background", "terminal.foreground"],
+];
+
+const MIN_PAIR_CONTRAST = 4.5;
+const MIN_TOKEN_CONTRAST = 3;
+const BANNER_PREVIEW = "lavender-shades-banner.png";
+const README_FILES = ["README.md", "README.en.md"];
+
+function checkHex(value, location) {
+  if (typeof value !== "string" || !isValidHex(value)) {
+    fail(`${location}: invalid color "${value}"`);
+    return false;
+  }
+  return true;
+}
+
+const packageJson = readJson(path.join(root, "package.json"), "package.json");
+if (!packageJson) {
+  report();
+  return;
+}
+
 const themes = packageJson.contributes?.themes;
-assert(Array.isArray(themes) && themes.length > 0, "No themes declared");
+if (!Array.isArray(themes) || themes.length === 0) {
+  fail("No themes declared in package.json (contributes.themes)");
+  report();
+  return;
+}
+themeCount = themes.length;
 
 const themeDirectory = path.join(root, "themes");
+if (!fs.existsSync(themeDirectory)) {
+  fail("Missing themes directory");
+  report();
+  return;
+}
 const themeFiles = fs
   .readdirSync(themeDirectory)
   .filter((file) => file.endsWith(".json"));
 const registeredFiles = new Set();
 const labels = new Set();
 const paths = new Set();
+const expectedPreviews = new Map();
 
 if (packageJson.icon) {
-  assert(
-    fs.existsSync(path.resolve(root, packageJson.icon)),
-    `Missing extension icon: ${packageJson.icon}`,
-  );
+  const iconPath = path.resolve(root, packageJson.icon);
+  if (!fs.existsSync(iconPath)) {
+    fail(`Missing extension icon: ${packageJson.icon}`);
+  }
 }
 
 for (const theme of themes) {
-  assert(
-    typeof theme.label === "string" && theme.label.length > 0,
-    "Theme label is missing",
-  );
-  assert(
-    typeof theme.path === "string" && theme.path.length > 0,
-    `Theme path is missing: ${theme.label}`,
-  );
+  const errorsBeforeTheme = errors.length;
+
+  if (typeof theme.label !== "string" || theme.label.length === 0) {
+    fail("Theme label is missing");
+    continue;
+  }
+  if (typeof theme.path !== "string" || theme.path.length === 0) {
+    fail(`Theme path is missing: ${theme.label}`);
+    continue;
+  }
 
   const themePath = path.resolve(root, theme.path);
-  assert(!labels.has(theme.label), `Duplicate theme label: ${theme.label}`);
-  assert(!paths.has(themePath), `Duplicate theme path: ${theme.path}`);
+  if (labels.has(theme.label)) {
+    fail(`Duplicate theme label: ${theme.label}`);
+  }
+  if (paths.has(themePath)) {
+    fail(`Duplicate theme path: ${theme.path}`);
+  }
   labels.add(theme.label);
   paths.add(themePath);
-  assert(fs.existsSync(themePath), `Missing theme file: ${theme.path}`);
 
-  const data = JSON.parse(fs.readFileSync(themePath, "utf8"));
-  assert(Boolean(data.name), `Theme name is missing: ${theme.path}`);
-  assert(
-    data.name === theme.label,
-    `${theme.path}: manifest label "${theme.label}" does not match theme name "${data.name}"`,
-  );
-  assert(["light", "dark"].includes(data.type), `Invalid theme type: ${theme.path}`);
-  const expectedUiTheme = data.type === "light" ? "vs" : "vs-dark";
-  assert(
-    theme.uiTheme === expectedUiTheme,
-    `${theme.label}: uiTheme should be "${expectedUiTheme}" for a ${data.type} theme`,
-  );
-  assert(data.colors && typeof data.colors === "object", `Missing colors: ${theme.path}`);
-  assert(Array.isArray(data.tokenColors), `Missing tokenColors: ${theme.path}`);
+  if (!fs.existsSync(themePath)) {
+    fail(`Missing theme file: ${theme.path}`);
+    continue;
+  }
+
+  const data = readJson(themePath, theme.path);
+  if (!data) {
+    continue;
+  }
+
+  if (!data.name) {
+    fail(`Theme name is missing: ${theme.path}`);
+  } else if (data.name !== theme.label) {
+    fail(
+      `${theme.path}: manifest label "${theme.label}" does not match theme name "${data.name}"`,
+    );
+  }
+
+  if (!["light", "dark"].includes(data.type)) {
+    fail(`Invalid theme type: ${theme.path}`);
+  } else {
+    const expectedUiTheme = data.type === "light" ? "vs" : "vs-dark";
+    if (theme.uiTheme !== expectedUiTheme) {
+      fail(
+        `${theme.label}: uiTheme should be "${expectedUiTheme}" for a ${data.type} theme`,
+      );
+    }
+  }
+
+  if (!data.$schema) {
+    warn(`${theme.label}: missing "$schema" property`);
+  }
+
+  if (!data.colors || typeof data.colors !== "object") {
+    fail(`Missing colors: ${theme.path}`);
+  }
+  if (!Array.isArray(data.tokenColors)) {
+    fail(`Missing tokenColors: ${theme.path}`);
+  }
 
   const themeFile = path.relative(themeDirectory, themePath);
-  assert(
-    themeFiles.includes(themeFile),
-    `Theme path must point to a JSON file in themes/: ${theme.path}`,
-  );
+  if (!themeFiles.includes(themeFile)) {
+    fail(`Theme path must point to a JSON file in themes/: ${theme.path}`);
+  }
   registeredFiles.add(themeFile);
 
-  const editorBackground = data.colors["editor.background"];
-  assert(editorBackground, `Missing editor background: ${theme.path}`);
+  const colors = data.colors && typeof data.colors === "object" ? data.colors : {};
 
-  for (const rule of data.tokenColors) {
-    const foreground = rule.settings?.foreground;
-    if (!foreground) continue;
-    const ratio = contrast(foreground, editorBackground);
-    assert(
-      ratio >= 3,
-      `${theme.label}: token color ${foreground} against ${editorBackground} is ${ratio.toFixed(2)}:1`,
-    );
+  for (const key of REQUIRED_COLORS) {
+    if (!(key in colors)) {
+      fail(`${theme.label}: missing required color "${key}"`);
+    }
+  }
+
+  for (const [key, value] of Object.entries(colors)) {
+    checkHex(value, `${theme.label} colors["${key}"]`);
+  }
+
+  if (Array.isArray(data.tokenColors)) {
+    for (const [index, rule] of data.tokenColors.entries()) {
+      const settings = rule?.settings || {};
+      if (settings.foreground) {
+        checkHex(
+          settings.foreground,
+          `${theme.label} tokenColors[${index}].settings.foreground`,
+        );
+      }
+      if (settings.background) {
+        checkHex(
+          settings.background,
+          `${theme.label} tokenColors[${index}].settings.background`,
+        );
+      }
+    }
   }
 
   for (const [scope, settings] of Object.entries(data.semanticTokenColors || {})) {
     const foreground =
       typeof settings === "string" ? settings : settings?.foreground;
-    if (!foreground) continue;
-    const ratio = contrast(foreground, editorBackground);
-    assert(
-      ratio >= 3,
-      `${theme.label}: semantic token ${scope} color ${foreground} against ${editorBackground} is ${ratio.toFixed(2)}:1`,
-    );
+    if (foreground) {
+      checkHex(
+        foreground,
+        `${theme.label} semanticTokenColors["${scope}"]`,
+      );
+    }
   }
 
-  const pairs = [
-    ["badge", "badge.background", "badge.foreground", 4.5],
-    ["extension button", "extensionButton.prominentBackground", "extensionButton.prominentForeground", 4.5],
-    ["inactive tab", "tab.inactiveBackground", "tab.inactiveForeground", 4.5],
-    ["status bar", "statusBar.background", "statusBar.foreground", 4.5],
-    ["debug status bar", "statusBar.debuggingBackground", "statusBar.debuggingForeground", 4.5],
-    ["active list item", "list.activeSelectionBackground", "list.activeSelectionForeground", 4.5],
-  ];
+  const editorBackground = colors["editor.background"];
+  if (!editorBackground) {
+    fail(`Missing editor background: ${theme.path}`);
+  } else if (isValidHex(editorBackground)) {
+    if (Array.isArray(data.tokenColors)) {
+      for (const [index, rule] of data.tokenColors.entries()) {
+        const foreground = rule?.settings?.foreground;
+        if (!foreground || !isValidHex(foreground)) continue;
+        const ratio = contrast(foreground, editorBackground);
+        if (ratio < MIN_TOKEN_CONTRAST) {
+          fail(
+            `${theme.label}: tokenColors[${index}] color ${foreground} against ${editorBackground} is ${ratio.toFixed(2)}:1`,
+          );
+        }
+      }
+    }
 
-  for (const [label, backgroundKey, foregroundKey, minimum] of pairs) {
-    const background = data.colors[backgroundKey];
-    const foreground = data.colors[foregroundKey];
+    for (const [scope, settings] of Object.entries(
+      data.semanticTokenColors || {},
+    )) {
+      const foreground =
+        typeof settings === "string" ? settings : settings?.foreground;
+      if (!foreground || !isValidHex(foreground)) continue;
+      const ratio = contrast(foreground, editorBackground);
+      if (ratio < MIN_TOKEN_CONTRAST) {
+        fail(
+          `${theme.label}: semantic token ${scope} color ${foreground} against ${editorBackground} is ${ratio.toFixed(2)}:1`,
+        );
+      }
+    }
+  }
+
+  for (const [label, backgroundKey, foregroundKey] of CONTRAST_PAIRS) {
+    const background = colors[backgroundKey];
+    const foreground = colors[foregroundKey];
     if (!background || !foreground) continue;
+    if (!isValidHex(background) || !isValidHex(foreground)) continue;
     const ratio = contrast(foreground, background);
-    assert(
-      ratio >= minimum,
-      `${theme.label}: ${label} contrast is ${ratio.toFixed(2)}:1 (${foreground} on ${background})`,
-    );
+    if (ratio < MIN_PAIR_CONTRAST) {
+      fail(
+        `${theme.label}: ${label} contrast is ${ratio.toFixed(2)}:1 (${foreground} on ${background})`,
+      );
+    }
   }
 
-  console.log(`Theme OK: ${theme.label}`);
+  const previewName = path
+    .basename(theme.path)
+    .replace(/-color-theme\.json$/, ".png");
+  if (previewName === path.basename(theme.path)) {
+    warn(
+      `${theme.label}: theme file does not follow the "*-color-theme.json" naming convention`,
+    );
+  }
+  expectedPreviews.set(previewName, theme.label);
+
+  if (errors.length === errorsBeforeTheme) {
+    log(`Theme OK: ${theme.label}`);
+  }
 }
 
 const unregisteredFiles = themeFiles.filter((file) => !registeredFiles.has(file));
-assert(
-  unregisteredFiles.length === 0,
-  `Unregistered theme files: ${unregisteredFiles.join(", ")}`,
-);
+if (unregisteredFiles.length > 0) {
+  fail(`Unregistered theme files: ${unregisteredFiles.join(", ")}`);
+}
+
+checkPreviews();
+checkReadmes();
+report();
+
+function checkPreviews() {
+  const previewDirectory = path.join(root, "preview");
+  if (!fs.existsSync(previewDirectory)) {
+    fail("Missing preview directory");
+    return;
+  }
+
+  for (const [previewName, label] of expectedPreviews) {
+    const previewPath = path.join(previewDirectory, previewName);
+    if (!fs.existsSync(previewPath)) {
+      fail(`${label}: missing preview image preview/${previewName}`);
+      continue;
+    }
+    if (fs.statSync(previewPath).size === 0) {
+      fail(`${label}: preview image preview/${previewName} is empty`);
+    }
+  }
+
+  const previewFiles = fs
+    .readdirSync(previewDirectory)
+    .filter((file) => file.endsWith(".png"));
+  const known = new Set([...expectedPreviews.keys(), BANNER_PREVIEW]);
+  const orphans = previewFiles.filter((file) => !known.has(file));
+  if (orphans.length > 0) {
+    warn(`Orphan preview images: ${orphans.join(", ")}`);
+  }
+}
+
+function checkReadmes() {
+  for (const readme of README_FILES) {
+    const readmePath = path.join(root, readme);
+    if (!fs.existsSync(readmePath)) {
+      warn(`Missing ${readme}`);
+      continue;
+    }
+    const content = fs.readFileSync(readmePath, "utf8");
+    for (const [previewName, label] of expectedPreviews) {
+      if (!content.includes(label)) {
+        warn(`${readme}: theme "${label}" is not mentioned`);
+      }
+      if (!content.includes(`preview/${previewName}`)) {
+        warn(`${readme}: missing preview link for "${label}" (preview/${previewName})`);
+      }
+    }
+  }
+}
+
+function log(message) {
+  if (!jsonOutput) {
+    console.log(message);
+  }
+}
+
+function report() {
+  if (jsonOutput) {
+    console.log(
+      JSON.stringify(
+        {
+          themes: themeCount,
+          errors,
+          warnings,
+          ok: errors.length === 0,
+        },
+        null,
+        2,
+      ),
+    );
+  } else {
+    for (const message of warnings) {
+      console.warn(`WARN  ${message}`);
+    }
+    for (const message of errors) {
+      console.error(`ERROR ${message}`);
+    }
+    console.log(
+      `Validated ${themeCount} theme(s): ` +
+        `${errors.length} error(s), ${warnings.length} warning(s)`,
+    );
+  }
+
+  if (errors.length > 0 && !warnOnly) {
+    process.exitCode = 1;
+  }
+}

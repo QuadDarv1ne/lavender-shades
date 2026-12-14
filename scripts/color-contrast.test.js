@@ -1,6 +1,6 @@
 const assert = require("node:assert/strict");
 const { test } = require("node:test");
-const { contrast } = require("./color-contrast");
+const { contrast, isValidHex, parseHex } = require("./color-contrast");
 
 test("calculates the contrast of opaque black and white", () => {
   assert.equal(contrast("#000000", "#FFFFFF"), 21);
@@ -19,4 +19,60 @@ test("rejects transparent backgrounds with no defined canvas", () => {
     () => contrast("#000000", "#FFFFFF80"),
     /Contrast background must be opaque/,
   );
+});
+
+test("recognizes valid hex colors of every supported length", () => {
+  for (const hex of [
+    "#fff",
+    "#FFF",
+    "#ffff",
+    "#123456",
+    "#ABCDEF",
+    "#12345678",
+    "#abcdef00",
+  ]) {
+    assert.equal(isValidHex(hex), true, `${hex} should be valid`);
+  }
+});
+
+test("rejects malformed hex colors", () => {
+  for (const hex of [
+    "fff",
+    "#12",
+    "#12345",
+    "#1234567",
+    "#123456789",
+    "#gggggg",
+    "",
+    "#",
+    "red",
+    "rgb(0, 0, 0)",
+    null,
+    undefined,
+    42,
+  ]) {
+    assert.equal(isValidHex(hex), false, `${String(hex)} should be invalid`);
+  }
+});
+
+test("expands short hex colors before computing contrast", () => {
+  assert.equal(contrast("#fff", "#000"), 21);
+  assert.equal(contrast("#000", "#fff"), 21);
+});
+
+test("parses a six-digit hex color as an opaque value", () => {
+  assert.deepEqual(parseHex("#112233"), {
+    channels: [0x11, 0x22, 0x33],
+    alpha: 1,
+  });
+});
+
+test("parses an eight-digit hex color with alpha", () => {
+  const parsed = parseHex("#11223380");
+  assert.deepEqual(parsed.channels, [0x11, 0x22, 0x33]);
+  assert.ok(Math.abs(parsed.alpha - 0x80 / 255) < 1e-9);
+});
+
+test("throws when parsing an invalid hex color", () => {
+  assert.throws(() => parseHex("#zzzzzz"), /Invalid hex color/);
 });

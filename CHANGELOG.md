@@ -28,6 +28,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added an original cosmic README banner with the supplied ten-color spectrum.
 - Added generated previews and palette documentation for all twenty-five themes.
 - Reworked the 512 × 512 extension icon as an eight-petal color mark with rounded corners, an angled `maestro7it` signature and the author's script-style name.
+- Extended `scripts/validate-themes.js` into a full validator: it now checks every hex color, required `colors` keys, per-theme preview images, orphan previews and README theme-list synchronization, collects errors and warnings into a summary report, and supports `--warn-only` and `--json` modes (`npm run validate:report`, `npm run validate:json`).
+- Added `isValidHex`/`parseHex` to `scripts/color-contrast.js` with 3/4/6/8-digit hex support, and new unit tests covering shorthand, translucent and malformed colors.
 
 ### Changed
 
