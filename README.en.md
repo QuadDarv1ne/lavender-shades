@@ -221,6 +221,15 @@ build and restores it verbatim afterwards. CI runs the same command on every
 push, and the `Release` workflow attaches both files to a GitHub Release when
 a `v*` tag is pushed.
 
+> **CI status:** as of 2026-12-14 GitHub Actions runs fail immediately with
+> `runner_id: 0` and an empty step list — this is a runner block on the account
+> side, not a code error. All checks pass locally: `npm test` (4/4),
+> `npm run validate` (25 themes), `npm run build:variants` (both packages).
+> Once Actions access is restored the workflow will run unchanged — any push to
+> `main` or a manual run (Actions → CI → Run workflow) is enough. If CI is red
+> again, make sure the failing step is not `Set up job` (a block symptom) but
+> one of the build steps.
+
 ## Palettes
 
 Each theme has its own palette, tuned for readable syntax highlighting and a
