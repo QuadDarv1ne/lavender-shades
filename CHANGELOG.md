@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Renamed the package to `lavender-shades-themes` (publisher `maestro7it`); a
+  second publication under publisher `QuadDarv1ne` uses the name
+  `lavender-shades-pro`. Display name remains "Lavender Shades".
+
 ### Added
 
 - Added three original city-night-inspired themes: Night Signal, Rainlit Avenue and Quiet Dawn.
