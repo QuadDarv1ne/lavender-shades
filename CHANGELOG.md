@@ -41,6 +41,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `validate-themes.js` now checks 22 additional UI foreground/background pairs
   plus relaxed floors for line numbers, inactive icons, ignored files, focus
   borders and search highlights, so these regressions fail CI.
+- README ru/en: the support banner is now a link to the Maestro7IT Rutube
+  channel, and a centered "Support the project" button plus compact channel
+  buttons (Rutube, VK, VK Video, Stepik, school site) sit right before the
+  closing thank-you line.
 
 - Renamed the package to `lavender-shades-themes` ("Lavender Shades Themes",
   publisher `maestro7it`); a second publication under publisher `QuadDarv1ne`

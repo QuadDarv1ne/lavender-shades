@@ -290,7 +290,7 @@ lavender-shades/
   Т-Банк);
 - переводом на карту Т-Банка по номеру телефона через приложение банка.
 
-<a href="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/stream_banner_transparent.png">
+<a href="https://rutube.ru/channel/83050882/" title="Каналы Maestro7IT на Rutube">
   <img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/stream_banner_transparent.png" alt="Поддержать автора и подписаться на каналы Maestro7IT" width="100%">
 </a>
 
@@ -308,6 +308,24 @@ lavender-shades/
 Игоревич. НДС не облагается.
 
 </details>
+
+<br>
+
+<p align="center">
+  <a href="https://rutube.ru/channel/83050882/">
+    <img src="https://img.shields.io/badge/%E2%9D%A4_%D0%9F%D0%9E%D0%94%D0%94%D0%95%D0%A0%D0%96%D0%90%D0%A2%D0%AC_%D0%9F%D0%A0%D0%9E%D0%95%D0%9A%D0%A2-7C3AED?style=for-the-badge&labelColor=241F44" alt="Поддержать проект" height="46">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://rutube.ru/channel/83050882/"><img src="https://img.shields.io/badge/Rutube-241F44?style=flat-square" alt="Rutube"></a>
+  <a href="https://vk.com/maestro7it"><img src="https://img.shields.io/badge/VK-241F44?style=flat-square&logo=vk&logoColor=E6C9FF" alt="VK"></a>
+  <a href="https://live.vkvideo.ru/quadd4rv1n7"><img src="https://img.shields.io/badge/VK_Video-241F44?style=flat-square&logo=vk&logoColor=E6C9FF" alt="VK Video"></a>
+  <a href="https://stepik.org/users/150943726/teach"><img src="https://img.shields.io/badge/Stepik-241F44?style=flat-square" alt="Stepik"></a>
+  <a href="https://school-maestro7it.ru/"><img src="https://img.shields.io/badge/%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0_Maestro7IT-241F44?style=flat-square&logo=googlescholar&logoColor=E6C9FF" alt="Школа Maestro7IT"></a>
+</p>
+
+<p align="center"><sub>Подписка на каналы Maestro7IT — тоже поддержка проекта 💜</sub></p>
 
 Спасибо каждому, кто помогает школе программирования Maestro7IT!
 

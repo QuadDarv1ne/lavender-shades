@@ -286,7 +286,7 @@ free, and any support helps the Maestro7IT programming school grow:
 - SBP transfer by phone number: **+7 915 048-02-49** (Dupley Maxim, T-Bank);
 - or a transfer to a T-Bank card by phone number via the bank's app.
 
-<a href="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/stream_banner_transparent.png">
+<a href="https://rutube.ru/channel/83050882/" title="Maestro7IT channels on Rutube">
   <img src="https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/QR-codes/stream_banner_transparent.png" alt="Support the author and subscribe to Maestro7IT channels" width="100%">
 </a>
 
@@ -304,6 +304,24 @@ free, and any support helps the Maestro7IT programming school grow:
 Igorevich. Not subject to VAT.
 
 </details>
+
+<br>
+
+<p align="center">
+  <a href="https://rutube.ru/channel/83050882/">
+    <img src="https://img.shields.io/badge/%E2%9D%A4_SUPPORT_THE_PROJECT-7C3AED?style=for-the-badge&labelColor=241F44" alt="Support the project" height="46">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://rutube.ru/channel/83050882/"><img src="https://img.shields.io/badge/Rutube-241F44?style=flat-square" alt="Rutube"></a>
+  <a href="https://vk.com/maestro7it"><img src="https://img.shields.io/badge/VK-241F44?style=flat-square&logo=vk&logoColor=E6C9FF" alt="VK"></a>
+  <a href="https://live.vkvideo.ru/quadd4rv1n7"><img src="https://img.shields.io/badge/VK_Video-241F44?style=flat-square&logo=vk&logoColor=E6C9FF" alt="VK Video"></a>
+  <a href="https://stepik.org/users/150943726/teach"><img src="https://img.shields.io/badge/Stepik-241F44?style=flat-square" alt="Stepik"></a>
+  <a href="https://school-maestro7it.ru/"><img src="https://img.shields.io/badge/Maestro7IT_School-241F44?style=flat-square&logo=googlescholar&logoColor=E6C9FF" alt="Maestro7IT School"></a>
+</p>
+
+<p align="center"><sub>Subscribing to Maestro7IT channels also supports the project 💜</sub></p>
 
 Thanks to everyone who supports the Maestro7IT programming school!
 
