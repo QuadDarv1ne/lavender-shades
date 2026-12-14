@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `scripts/build-variants.js` (`npm run build:variants`): builds both
+  Marketplace variants from one source tree — `lavender-shades-themes` for
+  publisher `maestro7it` and `lavender-shades-pro` for publisher `QuadDarv1ne`
+  — restoring `package.json` after each build.
+- `Release` workflow: on a `v*` tag, validates the themes, builds both
+  variants and attaches both `.vsix` files to the GitHub Release.
+
 ### Changed
 
 - Renamed the package to `lavender-shades-themes` ("Lavender Shades Themes",

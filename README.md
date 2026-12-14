@@ -215,6 +215,13 @@ lavender-shades/
 В Windows `npm run banner` пересоздаёт верхний баннер, `npm run icon` —
 иконку, а `npm run previews` — визуальные макеты.
 
+`npm run build:variants` собирает оба варианта для Marketplace из одного
+исходника: `lavender-shades-themes-<версия>.vsix` для издателя `maestro7it` и
+`lavender-shades-pro-<версия>.vsix` для издателя `QuadDarv1ne`. Скрипт меняет
+`package.json` только на время каждой сборки и затем возвращает его в
+исходный вид. CI выполняет ту же команду при каждом пуше, а воркфлоу `Release`
+прикреплает оба файла к GitHub Release при пуше тега `v*`.
+
 ## Палитры
 
 Каждая тема построена на собственной палитре, рассчитанной на читаемую

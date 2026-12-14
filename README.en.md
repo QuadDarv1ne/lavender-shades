@@ -213,6 +213,14 @@ translucent and shorthand colors.
 On Windows, `npm run banner` regenerates the header banner, `npm run icon`
 regenerates the icon, and `npm run previews` regenerates the visual mockups.
 
+`npm run build:variants` packages both Marketplace variants from this single
+source tree: `lavender-shades-themes-<version>.vsix` for publisher
+`maestro7it` and `lavender-shades-pro-<version>.vsix` for publisher
+`QuadDarv1ne`. The script patches `package.json` only for the duration of each
+build and restores it verbatim afterwards. CI runs the same command on every
+push, and the `Release` workflow attaches both files to a GitHub Release when
+a `v*` tag is pushed.
+
 ## Palettes
 
 Each theme has its own palette, tuned for readable syntax highlighting and a
