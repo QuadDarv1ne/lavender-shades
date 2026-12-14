@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## [1.0.1] - 2026-12-14
 
 ### Added
 
@@ -37,17 +37,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed the badge and status-bar text colors in the Azure Dawn and Lilac Bloom themes.
 - Added automated theme structure and contrast validation to CI.
 - Reworked the support section: replaced the SBP QR code with a combined "Support / Subscribe" banner and added Maestro7IT school and ORCID QR codes to the contacts; excluded support QR codes from the VSIX package.
-
-## [1.0.1] - 2026-12-13
-
-### Added
-
-- Marketplace listing polish: extended `description` (readability, WCAG, semantic highlighting), category `Other`, keywords `Semantic Highlighting` and `WCAG`, sidebar badges (license, latest release), explicit `qna: marketplace`.
-- Sponsor link (`sponsor.url`) pointing to the "Support the author" section of the README.
-
-### Changed
-
-- Extension `description` now mentions readability tuning and semantic highlighting support.
+- Refreshed the palettes of thirteen dark themes and regenerated their previews.
+- Fixed the Electric Tide extension button contrast (white text on `#385eff`, hover `#2f6cf5`) to pass the contrast validator.
+- Marketplace listing polish: extended `description` (readability, WCAG, semantic highlighting), category `Other`, keywords `Semantic Highlighting` and `WCAG`, sidebar badges (license, latest release), explicit `qna: marketplace`; sponsor link (`sponsor.url`) pointing to the "Support the author" section.
 
 ## [1.0.0] - 2026-12-13
 
