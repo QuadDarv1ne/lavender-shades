@@ -106,7 +106,7 @@
     "editorHoverWidget.border": "#42628A",
     "editorSuggestWidget.background": "#142238",
     "editorSuggestWidget.border": "#42628A",
-    "editorSuggestWidget.foreground": "#E4F0FF",
+    "editorSuggestWidget.foreground": "#c8e0ff",
     "editorSuggestWidget.highlightForeground": "#8BC6FF",
     "editorSuggestWidget.selectedBackground": "#23456A",
     "debugToolBar.background": "#1B2D46",
@@ -125,7 +125,7 @@
     "input.background": "#101B2D",
     "input.border": "#1B314D",
     "input.foreground": "#E4F0FF",
-    "input.placeholderForeground": "#8EA7C0AA",
+    "input.placeholderForeground": "#a5b9cdaa",
     "inputOption.activeBorder": "#8FAEFF",
     "inputValidation.errorBackground": "#1C3049",
     "inputValidation.errorBorder": "#FFD477",
@@ -269,7 +269,7 @@
     "titleBar.border": "#0C1626",
     "breadcrumb.background": "#142238",
     "menu.background": "#142238",
-    "menu.foreground": "#E4F0FF"
+    "menu.foreground": "#c8e0ff"
   },
   "tokenColors": [
     {

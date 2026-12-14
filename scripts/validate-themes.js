@@ -96,10 +96,58 @@ const CONTRAST_PAIRS = [
   ],
   ["notifications", "notifications.background", "notifications.foreground"],
   ["terminal", "terminal.background", "terminal.foreground"],
+  ["breadcrumb", "breadcrumb.background", "breadcrumb.foreground"],
+  ["inactive panel title", "panel.background", "panelTitle.inactiveForeground"],
+  [
+    "side bar section header",
+    "sideBar.background",
+    "sideBarSectionHeader.foreground",
+  ],
+  [
+    "suggest widget selection",
+    "editorSuggestWidget.selectedBackground",
+    "editorSuggestWidget.selectedForeground",
+  ],
+  ["list hover", "list.hoverBackground", "list.hoverForeground"],
+  [
+    "inactive list item",
+    "list.inactiveSelectionBackground",
+    "list.inactiveSelectionForeground",
+  ],
+  ["hyperlink", "editor.background", "textLink.foreground"],
+  [
+    "modified file",
+    "sideBar.background",
+    "gitDecoration.modifiedResourceForeground",
+  ],
+  ["input placeholder", "input.background", "input.placeholderForeground"],
+  ["menu", "menu.background", "menu.foreground"],
+  ["quick input", "quickInput.background", "quickInput.foreground"],
+  [
+    "editor widget",
+    "editorWidget.background",
+    "editorWidget.foreground",
+  ],
 ];
 
 const MIN_PAIR_CONTRAST = 4.5;
 const MIN_TOKEN_CONTRAST = 3;
+
+// Secondary UI surfaces: quiet by design, so a lower floor is allowed.
+const RELAXED_PAIRS = [
+  ["line numbers", "editor.background", "editorLineNumber.foreground", 3.5],
+  ["inactive activity bar icon", "activityBar.background", "activityBar.inactiveForeground", 3],
+  [
+    "ignored file",
+    "sideBar.background",
+    "gitDecoration.ignoredResourceForeground",
+    3,
+  ],
+  ["focus border", "editor.background", "focusBorder", 3],
+  ["focus border (side bar)", "sideBar.background", "focusBorder", 3],
+  ["active tab border", "tab.activeBackground", "tab.activeBorder", 3],
+  ["find match", "editor.background", "editor.findMatchBackground", 2.2],
+];
 const BANNER_PREVIEW = "lavender-shades-banner.png";
 const README_FILES = ["README.md", "README.en.md"];
 
@@ -296,6 +344,19 @@ for (const theme of themes) {
     if (ratio < MIN_PAIR_CONTRAST) {
       fail(
         `${theme.label}: ${label} contrast is ${ratio.toFixed(2)}:1 (${foreground} on ${background})`,
+      );
+    }
+  }
+
+  for (const [label, backgroundKey, foregroundKey, minimum] of RELAXED_PAIRS) {
+    const background = colors[backgroundKey];
+    const foreground = colors[foregroundKey];
+    if (!background || !foreground) continue;
+    if (!isValidHex(background) || !isValidHex(foreground)) continue;
+    const ratio = contrast(foreground, background);
+    if (ratio < minimum) {
+      fail(
+        `${theme.label}: ${label} contrast is ${ratio.toFixed(2)}:1 (${foreground} on ${background}), needs ${minimum}:1`,
       );
     }
   }

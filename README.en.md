@@ -228,6 +228,12 @@ lifted. Hue and saturation are preserved, so each palette stays recognizable;
 `npm run polish:dry` prints the plan without writing files. Regenerate the
 previews afterwards with `npm run previews`.
 
+`npm run polish:ui` does the same for the workbench: panel titles, breadcrumbs,
+side bar headers, menus, inputs, hover widgets, links, git decorations,
+placeholders and focus borders. Faint text is lifted to 4.5:1, borders and the
+active tab indicator to 3:1, and UI text brighter than 13:1 is dimmed.
+`npm run polish:ui:dry` previews the plan.
+
 > **CI status:** as of 2026-12-14 GitHub Actions runs fail immediately with
 > `runner_id: 0` and an empty step list — this is a runner block on the account
 > side, not a code error. All checks pass locally: `npm test` (4/4),

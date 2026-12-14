@@ -19,6 +19,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   readability pass that darkens light-theme tokens below 4.5:1 and dims dark
   themes above 13:1 while preserving hue and saturation.
 
+- `scripts/polish-ui.js` (`npm run polish:ui`, `npm run polish:ui:dry`):
+  workbench readability pass covering panel titles, breadcrumbs, side bar
+  headers, menus, quick input, hover widgets, hyperlinks, git decorations,
+  placeholders, focus borders, active tab borders and search highlights.
+
 ### Changed
 
 - Improved reading comfort in every theme: all token colors now sit between
@@ -27,6 +32,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   previously 107–130 tokens were below 4.5:1 — and the harsh near-white tokens
   in fifteen dark themes (up to 16.3:1) are softened. Regenerated all theme
   previews.
+- Workbench polish across 25 themes (140 UI colors): unreadable UI text is
+  fixed (search-hit highlight was 1.04–1.18:1 on selected list rows in the
+  light themes, placeholders 1.92:1, hyperlinks 3.55:1), faint panel titles,
+  breadcrumbs and side bar headers are lifted to 4.5:1, focus borders and
+  active tab borders reach 3:1, and UI text brighter than 13:1 is dimmed so no
+  panel item glares. Light themes no longer show washed-out line numbers.
+- `validate-themes.js` now checks 22 additional UI foreground/background pairs
+  plus relaxed floors for line numbers, inactive icons, ignored files, focus
+  borders and search highlights, so these regressions fail CI.
 
 - Renamed the package to `lavender-shades-themes` ("Lavender Shades Themes",
   publisher `maestro7it`); a second publication under publisher `QuadDarv1ne`
