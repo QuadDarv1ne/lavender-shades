@@ -317,7 +317,7 @@ lavender-shades/
   </a>
 </p>
 
-<p align="center"><sub>Подписка на каналы Maestro7IT — тоже поддержка проекта 💜</sub></p>
+<p align="center"><sub>Подписка на каналы — тоже поддержка проекта 💜</sub></p>
 
 <p align="center"><strong>Спасибо каждому, кто помогает школе программирования Maestro7IT</strong></p>
 
