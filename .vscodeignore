@@ -24,6 +24,7 @@ CODE_OF_CONDUCT.md
 .tilda_tmp*
 image.png
 
-# Support QR codes / banner are README-only, not part of the extension
+# Support QR codes / banner / poster are README-only, not part of the extension
 preview/QR-codes/**
 preview/support-sbp-qr.png
+preview/lavender-shades-poster.png
