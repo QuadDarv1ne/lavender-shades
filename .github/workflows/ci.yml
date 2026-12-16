@@ -18,6 +18,9 @@ jobs:
         with:
           node-version: 20
 
+      - name: Install dependencies
+        run: npm ci
+
       - name: Test contrast calculations
         run: npm test
 
@@ -28,21 +31,7 @@ jobs:
         run: npm run build:variants
 
       - name: Verify packaged variants
-        run: |
-          node -e '
-          const fs = require("node:fs");
-          const expected = [
-            "maestro7it.lavender-shades-themes",
-            "QuadDarv1ne.lavender-shades-pro",
-          ];
-          const files = fs.readdirSync(".").filter((f) => f.endsWith(".vsix"));
-          if (files.length !== expected.length) {
-            throw new Error(`Expected ${expected.length} VSIX files, got ${files.length}: ${files.join(", ")}`);
-          }
-          for (const file of files) {
-            console.log(`OK: ${file}`);
-          }
-          '
+        run: npm run verify:vsix
 
       - name: Upload VSIX artifacts
         uses: actions/upload-artifact@v4

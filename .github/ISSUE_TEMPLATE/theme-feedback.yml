@@ -1,0 +1,48 @@
+name: Theme feedback
+description: Контраст, цвет UI или синтаксиса в конкретной теме
+title: "[Theme] "
+labels: ["theme"]
+body:
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - Azure Dawn
+        - Lilac Bloom
+        - Quiet Dawn
+        - Midnight Lavender
+        - Cosmic Haze
+        - Deep Nebula
+        - Mauve Night
+        - Nebula Core
+        - Violet Dust
+        - Night Signal
+        - Rainlit Avenue
+        - Prism Haze
+        - Sapphire Night
+        - Electric Tide
+        - Sapphire Glow
+        - Sapphire Mist
+        - Amber Ember
+        - Rose Bloom
+        - Royal Blue
+        - Azure Pulse
+        - Persian Blue
+        - Blue Degree
+        - Aqua Current
+        - Emerald Grove
+        - Golden Hour
+        - Other
+  - type: input
+    id: vscode
+    attributes:
+      label: Editor
+      placeholder: "VS Code 1.96 / Cursor 0.44"
+  - type: textarea
+    id: steps
+    attributes:
+      label: What looks wrong?
+      description: UI element or syntax scope, скриншот приветствуется
+    validations:
+      required: true

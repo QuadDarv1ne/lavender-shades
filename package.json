@@ -194,8 +194,18 @@
     "icon": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icon.ps1",
     "previews": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-previews.ps1",
     "social": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-social-preview.ps1",
-    "package": "npx --yes @vscode/vsce package --no-dependencies",
-    "build:variants": "node scripts/build-variants.js"
+    "package": "npm exec --no -- @vscode/vsce package --no-dependencies",
+    "build:variants": "node scripts/build-variants.js",
+    "verify:vsix": "node scripts/verify-vsix.js",
+    "apply:extras": "node scripts/apply-workbench-extras.js",
+    "apply:extras:dry": "node scripts/apply-workbench-extras.js --dry",
+    "apply:brackets": "node scripts/apply-bracket-colors.js",
+    "apply:brackets:dry": "node scripts/apply-bracket-colors.js --dry",
+    "harmonize:terminal-cursor": "node scripts/harmonize-terminal-cursor.js",
+    "harmonize:terminal-cursor:dry": "node scripts/harmonize-terminal-cursor.js --dry"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.7.1"
   },
   "repository": {
     "type": "git",

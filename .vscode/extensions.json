@@ -1,0 +1,16 @@
+{
+    "recommendations": [
+        "maestro7it.lavender-shades-themes",
+        "ritwickdey.liveserver",
+        "ms-python.python",
+        "davidanson.vscode-markdownlint",
+        "ms-vscode.notepadplusplus-keybindings",
+        "ms-ceintl.vscode-language-pack-ru",
+        "ms-python.vscode-python-envs",
+        "yandex-cloud.sourcecraft-code-assist",
+        "alexcvzz.vscode-sqlite",
+        "qwtel.sqlite-viewer",
+        "mtxr.sqltools",
+        "enkia.tokyo-night"
+    ]
+}

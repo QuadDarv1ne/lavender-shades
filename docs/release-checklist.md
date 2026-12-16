@@ -1,0 +1,39 @@
+# Release checklist (1.0.x)
+
+Используйте перед тегом `v*` и публикацией на Marketplace.
+
+## Версия
+
+- [ ] Обновить `version` в `package.json`
+- [ ] Заполнить `CHANGELOG.md` (`[Unreleased]` → новая секция с датой)
+
+## Качество
+
+- [ ] `npm ci`
+- [ ] `npm test`
+- [ ] `npm run validate` (0 errors; warnings разобраны)
+- [ ] `npm run build:variants`
+- [ ] `npm run verify:vsix` (оба файла, ~1.6 MB, без `todo.md` / `.tilda_tmp`)
+
+## Превью (если менялись цвета)
+
+- [ ] Windows: `npm run previews` для затронутых тем
+- [ ] README ru/en: таблицы и скриншоты при новой теме
+
+## GitHub
+
+- [ ] Push в `main`
+- [ ] Тег `vX.Y.Z` → workflow **Release** прикрепит оба `.vsix`
+- [ ] Проверить артефакты на странице Release
+
+## Visual Studio Marketplace (два листинга)
+
+- [ ] **maestro7it** → `lavender-shades-themes`
+- [ ] **QuadDarv1ne** → `lavender-shades-pro`
+- [ ] Одинаковый набор файлов, changelog из `CHANGELOG.md`
+- [ ] При необходимости обновить gallery screenshots (до 5)
+
+## Smoke test
+
+- [ ] Установить VSIX → **Preferences: Color Theme** → 2–3 темы
+- [ ] Редактор, терминал (ANSI), git decorations, чат / Copilot UI

@@ -7,6 +7,36 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Chat, inline chat and ghost-text workbench colors in all 25 themes; helpers
+  `npm run apply:extras` / `apply:extras:dry`.
+- `scripts/verify-vsix.js` (`npm run verify:vsix`) and stricter CI packaging
+  checks; pinned `@vscode/vsce` with `package-lock.json`.
+- `CONTRIBUTING.md`, GitHub issue template for theme feedback, and
+  `.vscode/launch.json` for Extension Development Host.
+- Bracket pair colorization keys in all themes (`npm run apply:brackets`).
+- `harmonize-terminal-cursor.js` — theme-local terminal cursor instead of
+  copied `#FFD477` in 13 palettes.
+- Dependabot (npm + GitHub Actions), `docs/release-checklist.md`, palette
+  request issue template.
+
+### Changed
+
+- `.vscodeignore`: exclude `todo.md`, `docs/` and temporary `.tilda_tmp*`
+  assets so VSIX size stays ~1.6 MB instead of bundling draft files.
+- README (ru/en): contributor notes, recommended editor settings for semantic
+  highlighting.
+- Validator: allowlist for README-only preview `lavender-shades-poster.png`;
+  warnings for missing recommended chat/inline UI keys; dark-theme brightness
+  cap (13:1) on syntax and main editor text.
+- `withAlpha` replaces an existing alpha channel instead of producing invalid
+  10-digit hex.
+
+### Fixed
+
+- Duplicate `withAlpha` definition in `scripts/hsl.js`.
+
 ## [1.0.1] - 2026-12-14
 
 ### Added

@@ -209,6 +209,20 @@ Each theme is a standalone JSON file under `themes/`. To tweak a theme:
 3. Reload VS Code (`Ctrl/Cmd+Shift+P` → **Developer: Reload Window**) to see
    the changes if the theme is already selected.
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contributor workflow. Press F5 in
+this folder to launch an **Extension Development Host** (`.vscode/launch.json`).
+
+### Recommended editor settings
+
+```json
+{
+  "editor.semanticHighlighting.enabled": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.inlineSuggest.enabled": true
+}
+```
+
 `npm run validate` checks manifest registration, matching theme names and
 types, presence of all theme files and the icon, every hex color format,
 required `colors` keys, syntax-color contrast (at least 3:1) and UI color

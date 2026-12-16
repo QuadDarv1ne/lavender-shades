@@ -20,6 +20,16 @@ function warn(message) {
   warnings.push(message);
 }
 
+function warnIfTooBright(themeLabel, itemLabel, foreground, background, isDark) {
+  if (!isDark || !isValidHex(foreground) || !isValidHex(background)) return;
+  const ratio = contrast(foreground, background);
+  if (ratio > MAX_DARK_CONTRAST) {
+    warn(
+      `${themeLabel}: ${itemLabel} very bright ${ratio.toFixed(2)}:1 (${foreground} on ${background}); try npm run polish`,
+    );
+  }
+}
+
 function readJson(filePath, location) {
   try {
     return JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -31,6 +41,16 @@ function readJson(filePath, location) {
 
 // Core UI colors every theme must define. Derived from the intersection of the
 // keys used across the shipped themes and by scripts/generate-previews.ps1.
+// Modern workbench keys; missing keys trigger a warning (not a hard fail).
+const RECOMMENDED_COLORS = [
+  "chat.slashCommandBackground",
+  "chat.slashCommandForeground",
+  "inlineChat.background",
+  "inlineChatInput.background",
+  "editorGhostText.foreground",
+  "editorBracketHighlight.foreground1",
+];
+
 const REQUIRED_COLORS = [
   "editor.background",
   "editor.foreground",
@@ -132,6 +152,7 @@ const CONTRAST_PAIRS = [
 
 const MIN_PAIR_CONTRAST = 4.5;
 const MIN_TOKEN_CONTRAST = 3;
+const MAX_DARK_CONTRAST = 13;
 
 // Secondary UI surfaces: quiet by design, so a lower floor is allowed.
 const RELAXED_PAIRS = [
@@ -149,6 +170,11 @@ const RELAXED_PAIRS = [
   ["find match", "editor.background", "editor.findMatchBackground", 2.2],
 ];
 const BANNER_PREVIEW = "lavender-shades-banner.png";
+// README / docs only — not theme previews (excluded from .vsix via .vscodeignore).
+const README_ONLY_PREVIEWS = new Set([
+  BANNER_PREVIEW,
+  "lavender-shades-poster.png",
+]);
 const README_FILES = ["README.md", "README.en.md"];
 
 function checkHex(value, location) {
@@ -263,10 +289,19 @@ for (const theme of themes) {
   registeredFiles.add(themeFile);
 
   const colors = data.colors && typeof data.colors === "object" ? data.colors : {};
+  const isDark = data.type === "dark";
 
   for (const key of REQUIRED_COLORS) {
     if (!(key in colors)) {
       fail(`${theme.label}: missing required color "${key}"`);
+    }
+  }
+
+  for (const key of RECOMMENDED_COLORS) {
+    if (!(key in colors)) {
+      warn(
+        `${theme.label}: missing recommended color "${key}" (run npm run apply:extras)`,
+      );
     }
   }
 
@@ -317,6 +352,13 @@ for (const theme of themes) {
             `${theme.label}: tokenColors[${index}] color ${foreground} against ${editorBackground} is ${ratio.toFixed(2)}:1`,
           );
         }
+        warnIfTooBright(
+          theme.label,
+          `tokenColors[${index}]`,
+          foreground,
+          editorBackground,
+          isDark,
+        );
       }
     }
 
@@ -332,6 +374,24 @@ for (const theme of themes) {
           `${theme.label}: semantic token ${scope} color ${foreground} against ${editorBackground} is ${ratio.toFixed(2)}:1`,
         );
       }
+      warnIfTooBright(
+        theme.label,
+        `semantic ${scope}`,
+        foreground,
+        editorBackground,
+        isDark,
+      );
+    }
+
+    const mainText = colors["editor.foreground"];
+    if (mainText) {
+      warnIfTooBright(
+        theme.label,
+        "editor text",
+        mainText,
+        editorBackground,
+        isDark,
+      );
     }
   }
 
@@ -406,7 +466,7 @@ function checkPreviews() {
   const previewFiles = fs
     .readdirSync(previewDirectory)
     .filter((file) => file.endsWith(".png"));
-  const known = new Set([...expectedPreviews.keys(), BANNER_PREVIEW]);
+  const known = new Set([...expectedPreviews.keys(), ...README_ONLY_PREVIEWS]);
   const orphans = previewFiles.filter((file) => !known.has(file));
   if (orphans.length > 0) {
     warn(`Orphan preview images: ${orphans.join(", ")}`);

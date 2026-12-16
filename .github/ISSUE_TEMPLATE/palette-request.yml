@@ -1,0 +1,36 @@
+name: Palette request
+description: Предложить новую тему или вариацию палитры
+title: "[Palette] "
+labels: ["palette"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Proposed theme name
+      placeholder: "Aurora Drift"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Light or dark
+      options:
+        - dark
+        - light
+  - type: textarea
+    id: colors
+    attributes:
+      label: Reference colors
+      description: Hex list, screenshot or mood (city night, warm gold, etc.)
+    validations:
+      required: true
+  - type: checkboxes
+    id: family
+    attributes:
+      label: Family (optional)
+      options:
+        - label: Lavender / purple
+        - label: Sapphire / blue
+        - label: Warm (amber / rose / gold)
+        - label: Green / teal
+        - label: Other

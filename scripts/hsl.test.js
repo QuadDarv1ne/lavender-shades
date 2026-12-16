@@ -1,7 +1,19 @@
 const assert = require("node:assert/strict");
 const { test } = require("node:test");
 const { contrast } = require("./color-contrast");
-const { fit, parseColor, rgbToHsl, hslToRgb, toHex } = require("./hsl");
+const {
+  fit,
+  parseColor,
+  rgbToHsl,
+  hslToRgb,
+  toHex,
+  withAlpha,
+} = require("./hsl");
+
+test("replaces alpha instead of appending to #RRGGBBAA", () => {
+  assert.equal(withAlpha("#f39f9fF5", "33"), "#f39f9f33");
+  assert.equal(withAlpha("#3366cc", "aa"), "#3366ccaa");
+});
 
 test("round-trips a hex color through HSL", () => {
   for (const hex of ["#3366cc", "#f08e3a", "#0d1b19", "#ffffff", "#000000"]) {

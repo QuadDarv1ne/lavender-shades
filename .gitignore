@@ -26,5 +26,7 @@ npm-debug.log*
 scripts/tmp-*
 image.png
 
-# Local editor settings
-.vscode/
+# Local editor settings (keep shared launch/recommendations)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json

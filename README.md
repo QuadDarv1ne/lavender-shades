@@ -211,6 +211,23 @@ lavender-shades/
 3. Если тема уже выбрана, перезагрузите окно VS Code (`Ctrl/Cmd+Shift+P` →
    **Developer: Reload Window**), чтобы увидеть изменения.
 
+Подробнее для контрибьюторов: [CONTRIBUTING.md](CONTRIBUTING.md). F5 в этой
+папке запускает **Extension Development Host** с темами из репозитория
+(см. `.vscode/launch.json`).
+
+### Рекомендуемые настройки редактора
+
+Для семантической подсветки и аккуратного UI вместе с темами Lavender Shades:
+
+```json
+{
+  "editor.semanticHighlighting.enabled": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.inlineSuggest.enabled": true
+}
+```
+
 `npm run validate` проверяет регистрацию тем в манифесте, соответствие имён и
 типов, наличие всех файлов и иконки, формат всех hex-цветов, обязательные
 ключи `colors`, контраст синтаксических цветов (не ниже 3:1) и элементов

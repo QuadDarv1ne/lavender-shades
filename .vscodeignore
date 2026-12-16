@@ -18,9 +18,13 @@ scripts/**
 # на вкладке "Changelog". Не нужные внутри расширения доки:
 CONTRIBUTING.md
 CODE_OF_CONDUCT.md
+todo.md
+docs/**
 
 # Misc
 *.log
+.tilda_tmp/**
+**/.tilda_tmp/**
 .tilda_tmp*
 image.png
 

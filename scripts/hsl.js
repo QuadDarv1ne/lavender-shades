@@ -74,11 +74,19 @@ function hslToRgb(h, s, l) {
 }
 
 function withAlpha(hex, alpha) {
-  return alpha ? hex + alpha : hex;
-}
-
-function withAlpha(hex, alpha) {
-  return alpha ? hex + alpha : hex;
+  if (!alpha) return hex;
+  if (!hex || hex[0] !== "#") return hex;
+  const len = hex.length;
+  if (len === 5) return hex.slice(0, 4) + alpha[0];
+  if (len === 9) return hex.slice(0, 7) + alpha;
+  if (len === 7) return hex + alpha;
+  if (len === 4) {
+    return (
+      "#" +
+      hex[1] + hex[1] + hex[2] + hex[2] + hex[3] + hex[3] + alpha
+    );
+  }
+  return hex + alpha;
 }
 
 // Smallest lightness change that makes `hex` reach `target` against every

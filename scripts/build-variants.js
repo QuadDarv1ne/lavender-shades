@@ -50,7 +50,7 @@ function build(variant) {
   console.log(
     `\n==> Packaging ${variant.publisher}.${variant.name} (${variant.displayName}) v${base.version}`,
   );
-  execSync("npx --yes @vscode/vsce package --no-dependencies", {
+  execSync("npm exec --no -- @vscode/vsce package --no-dependencies", {
     cwd: root,
     stdio: "inherit",
   });
