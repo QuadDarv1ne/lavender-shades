@@ -314,7 +314,25 @@
     "editorBracketPairGuide.background5": "#b8a2e233",
     "editorBracketPairGuide.activeBackground5": "#b8a2e277",
     "editorBracketPairGuide.background6": "#dc869333",
-    "editorBracketPairGuide.activeBackground6": "#dc869377"
+    "editorBracketPairGuide.activeBackground6": "#dc869377",
+    "editorUnicodeHighlight.background": "#d2a6b640",
+    "editorUnicodeHighlight.border": "#d2a6b6",
+    "testing.iconPassed": "#4e8a5e",
+    "testing.iconFailed": "#dc8693",
+    "testing.iconErrored": "#dc8693",
+    "testing.iconSkipped": "#9d86b8",
+    "testing.iconQueued": "#d2a6b6",
+    "testing.iconUnset": "#9d86b8",
+    "testing.runAction": "#f3dc9f",
+    "testing.peekBorder": "#b08ed6",
+    "testing.peekHeaderBackground": "#1e1227",
+    "testing.messagePeekBorder": "#b08ed6",
+    "testing.messagePeekHeaderBackground": "#1e1227",
+    "testing.message.info.decorationForeground": "#e8bdfd",
+    "testing.message.error.decorationForeground": "#dc8693",
+    "testing.coveredBackground": "#4e8a5e33",
+    "testing.coveredGutterBackground": "#4e8a5e",
+    "testing.uncoveredBackground": "#dc869333"
   },
   "tokenColors": [
     {

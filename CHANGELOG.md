@@ -18,8 +18,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bracket pair colorization keys in all themes (`npm run apply:brackets`).
 - `harmonize-terminal-cursor.js` — theme-local terminal cursor instead of
   copied `#FFD477` in 13 palettes.
-- Dependabot (npm + GitHub Actions), `docs/release-checklist.md`, palette
-  request issue template.
+- Dependabot (npm + GitHub Actions), `docs/release-checklist.md`,
+  `docs/theme-picker.md`, palette request issue template, and
+  `CODE_OF_CONDUCT.md`.
+- Testing / unicode UI colors (`npm run apply:testing`) and theme similarity
+  report (`npm run report:similarity`).
+- Diff overlay readability checks via `contrastOnOverlay` in the validator.
 
 ### Changed
 
@@ -32,6 +36,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   cap (13:1) on syntax and main editor text.
 - `withAlpha` replaces an existing alpha channel instead of producing invalid
   10-digit hex.
+- GitHub Release workflow enables auto-generated release notes.
+- Cross-platform preview generator `scripts/generate-previews.js` (`npm run
+  previews`); Windows PowerShell script kept as `previews:ps`.
+- Deep theme similarity report (`npm run report:similarity:deep`).
+- Open VSX publishing notes in `docs/open-vsx.md`.
 
 ### Fixed
 

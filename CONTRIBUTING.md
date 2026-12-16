@@ -37,10 +37,13 @@ npm run validate
 | `npm run apply:extras` | добавить ключи chat / inline chat / ghost text, если их ещё нет |
 | `npm run apply:brackets` | bracket pair colorization / guides из ANSI-палитры |
 | `npm run harmonize:terminal-cursor` | заменить шаблонный `#FFD477` курсор терминала на акцент темы |
+| `npm run apply:testing` | цвета Test Explorer и unicode-highlight |
+| `npm run report:similarity` | темы с одинаковым `editor.background` |
 | `npm run polish` / `polish:ui` | автоподстройка читаемости токенов и workbench |
 | `npm run build:variants` | оба `.vsix` для Marketplace |
 | `npm run verify:vsix` | проверка имён и содержимого пакетов |
-| `npm run previews` | PNG-макеты (Windows, PowerShell) |
+| `npm run previews` | PNG-макеты 1600×900 (Node + sharp, все платформы) |
+| `npm run previews:ps` | то же через PowerShell (Windows, System.Drawing) |
 
 ## Pull request
 
@@ -56,6 +59,8 @@ Issue с референсом (hex или скрин), желаемым имен
 ## Релиз
 
 Чеклист перед тегом `v*`: [docs/release-checklist.md](docs/release-checklist.md).
+
+Поведение в сообществе: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## Лицензия
 

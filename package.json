@@ -192,7 +192,9 @@
     "polish:ui:dry": "node scripts/polish-ui.js --dry",
     "banner": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-banner.ps1",
     "icon": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icon.ps1",
-    "previews": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-previews.ps1",
+    "previews": "node scripts/generate-previews.js",
+    "previews:ps": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-previews.ps1",
+    "previews:dry": "node scripts/generate-previews.js --dry",
     "social": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-social-preview.ps1",
     "package": "npm exec --no -- @vscode/vsce package --no-dependencies",
     "build:variants": "node scripts/build-variants.js",
@@ -202,10 +204,15 @@
     "apply:brackets": "node scripts/apply-bracket-colors.js",
     "apply:brackets:dry": "node scripts/apply-bracket-colors.js --dry",
     "harmonize:terminal-cursor": "node scripts/harmonize-terminal-cursor.js",
-    "harmonize:terminal-cursor:dry": "node scripts/harmonize-terminal-cursor.js --dry"
+    "harmonize:terminal-cursor:dry": "node scripts/harmonize-terminal-cursor.js --dry",
+    "apply:testing": "node scripts/apply-testing-unicode.js",
+    "apply:testing:dry": "node scripts/apply-testing-unicode.js --dry",
+    "report:similarity": "node scripts/report-theme-similarity.js",
+    "report:similarity:deep": "node scripts/report-theme-similarity.js --overlap 0.92"
   },
   "devDependencies": {
-    "@vscode/vsce": "^3.7.1"
+    "@vscode/vsce": "^3.7.1",
+    "sharp": "^0.34.5"
   },
   "repository": {
     "type": "git",

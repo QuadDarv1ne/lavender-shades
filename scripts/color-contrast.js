@@ -42,17 +42,41 @@ function luminance(channels) {
   );
 }
 
+function blendChannels(foregroundColor, backgroundColor) {
+  return foregroundColor.channels.map(
+    (channel, index) =>
+      channel * foregroundColor.alpha +
+      backgroundColor.channels[index] * (1 - foregroundColor.alpha),
+  );
+}
+
+function channelsToHex(channels) {
+  return (
+    "#" +
+    channels
+      .map((v) => Math.max(0, Math.min(255, Math.round(v))))
+      .map((v) => v.toString(16).padStart(2, "0"))
+      .join("")
+  );
+}
+
+/** Opaque #RRGGBB result of compositing `foreground` over opaque `background`. */
+function compositeOver(foreground, background) {
+  const foregroundColor = parseHex(foreground);
+  const backgroundColor = parseHex(background);
+  if (backgroundColor.alpha !== 1) {
+    throw new Error(`Composite background must be opaque: ${background}`);
+  }
+  return channelsToHex(blendChannels(foregroundColor, backgroundColor));
+}
+
 function contrast(foreground, background) {
   const foregroundColor = parseHex(foreground);
   const backgroundColor = parseHex(background);
   if (backgroundColor.alpha !== 1) {
     throw new Error(`Contrast background must be opaque: ${background}`);
   }
-  const visibleForeground = foregroundColor.channels.map(
-    (channel, index) =>
-      channel * foregroundColor.alpha +
-      backgroundColor.channels[index] * (1 - foregroundColor.alpha),
-  );
+  const visibleForeground = blendChannels(foregroundColor, backgroundColor);
   const foregroundLuminance = luminance(visibleForeground);
   const backgroundLuminance = luminance(backgroundColor.channels);
   return (
@@ -61,4 +85,14 @@ function contrast(foreground, background) {
   );
 }
 
-module.exports = { contrast, isValidHex, parseHex };
+function contrastOnOverlay(text, overlay, base) {
+  return contrast(text, compositeOver(overlay, base));
+}
+
+module.exports = {
+  contrast,
+  contrastOnOverlay,
+  compositeOver,
+  isValidHex,
+  parseHex,
+};

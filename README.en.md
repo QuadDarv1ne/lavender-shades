@@ -169,7 +169,8 @@ lavender-shades/
 │   ├── polish-ui.js                        # workbench readability polish
 │   ├── generate-banner.ps1                 # generate the header banner
 │   ├── generate-icon.ps1                   # generate the icon (Windows)
-│   ├── generate-previews.ps1               # generate mockups (Windows)
+│   ├── generate-previews.js                # generate mockups (Node + sharp)
+│   ├── generate-previews.ps1               # same via PowerShell (Windows)
 │   └── validate-themes.js                  # validate themes and contrast
 
 └── themes/                                 # theme JSON files
@@ -208,6 +209,8 @@ Each theme is a standalone JSON file under `themes/`. To tweak a theme:
 2. Edit the `colors` (UI chrome) or `tokenColors` (syntax highlighting) blocks.
 3. Reload VS Code (`Ctrl/Cmd+Shift+P` → **Developer: Reload Window**) to see
    the changes if the theme is already selected.
+
+Not sure which palette to try? See [docs/theme-picker.md](docs/theme-picker.md).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contributor workflow. Press F5 in
 this folder to launch an **Extension Development Host** (`.vscode/launch.json`).

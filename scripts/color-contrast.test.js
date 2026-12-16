@@ -1,6 +1,21 @@
 const assert = require("node:assert/strict");
 const { test } = require("node:test");
-const { contrast, isValidHex, parseHex } = require("./color-contrast");
+const {
+  contrast,
+  contrastOnOverlay,
+  compositeOver,
+  isValidHex,
+  parseHex,
+} = require("./color-contrast");
+
+test("composites an overlay onto an opaque base", () => {
+  assert.equal(compositeOver("#00000080", "#FFFFFF").toLowerCase(), "#7f7f7f");
+});
+
+test("measures text contrast on a translucent diff overlay", () => {
+  const ratio = contrastOnOverlay("#DAC9F8", "#7ebc5a20", "#302c4b");
+  assert.ok(ratio >= 3, `expected readable diff insert, got ${ratio}`);
+});
 
 test("calculates the contrast of opaque black and white", () => {
   assert.equal(contrast("#000000", "#FFFFFF"), 21);

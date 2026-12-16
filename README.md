@@ -169,7 +169,8 @@ lavender-shades/
 │   ├── polish-ui.js                        # полировка читаемости интерфейса
 │   ├── generate-banner.ps1                 # генерация верхнего баннера
 │   ├── generate-icon.ps1                   # генерация иконки (Windows)
-│   ├── generate-previews.ps1               # генерация макетов (Windows)
+│   ├── generate-previews.js                # генерация макетов (Node + sharp)
+│   ├── generate-previews.ps1               # то же через PowerShell (Windows)
 │   └── validate-themes.js                  # проверка тем и контраста
 
 └── themes/                                 # JSON-файлы тем
@@ -210,6 +211,8 @@ lavender-shades/
    (подсветка синтаксиса).
 3. Если тема уже выбрана, перезагрузите окно VS Code (`Ctrl/Cmd+Shift+P` →
    **Developer: Reload Window**), чтобы увидеть изменения.
+
+Не знаете, с чего начать? См. [docs/theme-picker.md](docs/theme-picker.md).
 
 Подробнее для контрибьюторов: [CONTRIBUTING.md](CONTRIBUTING.md). F5 в этой
 папке запускает **Extension Development Host** с темами из репозитория

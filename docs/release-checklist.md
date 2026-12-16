@@ -17,7 +17,7 @@
 
 ## Превью (если менялись цвета)
 
-- [ ] Windows: `npm run previews` для затронутых тем
+- [ ] `npm run previews` (или `node scripts/generate-previews.js <slug>`) для затронутых тем
 - [ ] README ru/en: таблицы и скриншоты при новой теме
 
 ## GitHub
@@ -25,6 +25,10 @@
 - [ ] Push в `main`
 - [ ] Тег `vX.Y.Z` → workflow **Release** прикрепит оба `.vsix`
 - [ ] Проверить артефакты на странице Release
+
+## Open VSX (опционально)
+
+- [ ] См. [docs/open-vsx.md](open-vsx.md) — загрузка `.vsix` для Cursor/VSCodium
 
 ## Visual Studio Marketplace (два листинга)
 

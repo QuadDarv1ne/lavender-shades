@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const { contrast, isValidHex } = require("./color-contrast");
+const { contrast, contrastOnOverlay, isValidHex } = require("./color-contrast");
 
 const root = path.resolve(__dirname, "..");
 
@@ -152,7 +152,13 @@ const CONTRAST_PAIRS = [
 
 const MIN_PAIR_CONTRAST = 4.5;
 const MIN_TOKEN_CONTRAST = 3;
+const MIN_DIFF_OVERLAY_CONTRAST = 3;
 const MAX_DARK_CONTRAST = 13;
+
+const DIFF_OVERLAY_KEYS = [
+  ["diff inserted text", "diffEditor.insertedTextBackground"],
+  ["diff removed text", "diffEditor.removedTextBackground"],
+];
 
 // Secondary UI surfaces: quiet by design, so a lower floor is allowed.
 const RELAXED_PAIRS = [
@@ -392,6 +398,24 @@ for (const theme of themes) {
         editorBackground,
         isDark,
       );
+    }
+
+    for (const [label, overlayKey] of DIFF_OVERLAY_KEYS) {
+      const overlay = colors[overlayKey];
+      if (!overlay || !mainText || !isValidHex(overlay) || !isValidHex(mainText)) {
+        continue;
+      }
+      try {
+        const ratio = contrastOnOverlay(mainText, overlay, editorBackground);
+        if (ratio < MIN_DIFF_OVERLAY_CONTRAST) {
+          warn(
+            `${theme.label}: ${label} effective contrast is ${ratio.toFixed(2)}:1 ` +
+              `(${mainText} on ${overlayKey} over ${editorBackground})`,
+          );
+        }
+      } catch (error) {
+        warn(`${theme.label}: ${label} contrast check skipped: ${error.message}`);
+      }
     }
   }
 

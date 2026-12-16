@@ -27,6 +27,12 @@ jobs:
       - name: Validate theme manifest, structure and contrast
         run: npm run validate
 
+      - name: Check for duplicate editor backgrounds
+        run: npm run report:similarity
+
+      - name: Smoke-test preview generator
+        run: node scripts/generate-previews.js --dry midnight-lavender
+
       - name: Build both Marketplace variants
         run: npm run build:variants
 
