@@ -212,7 +212,7 @@
     "clean:artifacts": "node scripts/clean-artifacts.js"
   },
   "devDependencies": {
-    "@vscode/vsce": "^3.7.1",
+    "@vscode/vsce": "^4.1.1",
     "sharp": "^0.34.5"
   },
   "repository": {
