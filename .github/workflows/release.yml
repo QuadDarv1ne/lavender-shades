@@ -30,7 +30,7 @@ jobs:
         run: npm run build:variants
 
       - name: Attach VSIX files to the GitHub release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: "*.vsix"
           fail_on_unmatched_files: true
