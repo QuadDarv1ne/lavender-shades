@@ -331,7 +331,12 @@
     "testing.message.error.decorationForeground": "#ae5553",
     "testing.coveredBackground": "#37663933",
     "testing.coveredGutterBackground": "#376639",
-    "testing.uncoveredBackground": "#ae555333"
+    "testing.uncoveredBackground": "#ae555333",
+    "titleBar.border": "#9aa1c7",
+    "breadcrumb.background": "#dbdce4",
+    "menu.background": "#dbdce4",
+    "menu.foreground": "#23293f",
+    "editor.selectionForeground": "#23293f"
   },
   "tokenColors": [
     {

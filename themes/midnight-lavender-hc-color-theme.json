@@ -329,7 +329,14 @@
     "testing.coveredBackground": "#83c19633",
     "testing.coveredGutterBackground": "#83c196",
     "testing.uncoveredBackground": "#f39f9f33",
-    "editor.selectionForeground": "#FFFFFF"
+    "editor.selectionForeground": "#FFFFFF",
+    "titleBar.border": "#332e4e",
+    "breadcrumb.background": "#28253d",
+    "menu.background": "#28253d",
+    "menu.foreground": "#dac9f8",
+    "editor.selectionHighlightBorder": "#264f78",
+    "list.errorForeground": "#f39f9fF5",
+    "list.warningForeground": "#f3dc9f"
   },
   "tokenColors": [
     {

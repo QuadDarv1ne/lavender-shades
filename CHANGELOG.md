@@ -7,29 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.0.3] - 2026-12-16
+## [1.0.1] - 2026-12-16
 
 ### Added
 
+- Shared `tokenColors` scope structure (`themes/_shared/token-colors.structure.json`)
+  with `npm run extract:token-structure` and `npm run report:token-drift`; enforced
+  in `npm run validate`.
+- `npm run report:similarity -- --key-drift` and `npm run apply:workbench-keys`;
+  `workbench-color-keys.json` catalogs 334 workbench `colors` keys across all themes.
 - Three **high contrast** themes: Midnight Lavender HC, Sapphire Night HC,
   Azure Dawn HC (`type: hc`, `uiTheme: hc-black` / `hc-light`); `npm run generate:hc`.
 - **Product icon theme** *Lavender Shades Icons* (`icon-themes/`, `docs/product-icon-theme.md`).
 - Node generators for extension **icon** and README **banner** (`npm run icon`, `npm run banner`).
-
-### Changed
-
-- `polish-semantic-selection.js` balances readability on selection and editor
-  background; `polish-ui.js` covers status bar and active list items.
-- Validator accepts `type: hc` and checks manifest `uiTheme` for HC themes.
-- README (ru/en): twenty-eight themes, HC previews, Rutube install notes, product icons.
-- `docs/workbench-customizations.md`, `docs/manual-smoke-test.md`; release checklist
-  and ROADMAP updated for 1.0.3.
-
-## [1.0.2] - 2026-12-16
-
-### Added
-
-- Chat, inline chat and ghost-text workbench colors in all 25 themes; helpers
+- Chat, inline chat and ghost-text workbench colors in all themes; helpers
   `npm run apply:extras` / `apply:extras:dry`.
 - `scripts/verify-vsix.js` (`npm run verify:vsix`) and stricter CI packaging
   checks; pinned `@vscode/vsce` with `package-lock.json`.
@@ -40,26 +31,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Theme similarity reports (`report:similarity`, `report:similarity:deep`).
 - Cross-platform previews (`generate-previews.js`, `sharp`), all PNGs regenerated.
 - `docs/theme-picker.md`, `docs/open-vsx.md`, `docs/ci-troubleshooting.md`,
+  `docs/workbench-customizations.md`, `docs/manual-smoke-test.md`,
   `.github/ROADMAP.md`, optional `.githooks/pre-commit`, `npm run clean:artifacts`.
 - Open VSX manual workflow; CI `workflow_dispatch`.
-
-### Changed
-
-- `.vscodeignore` excludes draft files so VSIX stays ~1.6 MB.
-- README (ru/en): recommended editor settings, theme picker link.
-- Validator: diff/merge overlay readability, semantic tokens on selection
-  (warnings), dark-theme brightness cap (13:1).
-- `npm run previews` uses Node; PowerShell kept as `previews:ps`.
-- GitHub Release workflow enables auto-generated release notes.
-
-### Fixed
-
-- Duplicate `withAlpha` in `scripts/hsl.js`; alpha replacement for `#RRGGBBAA`.
-
-## [1.0.1] - 2026-12-14
-
-### Added
-
 - `scripts/build-variants.js` (`npm run build:variants`): builds both
   Marketplace variants from one source tree — `lavender-shades-themes` for
   publisher `maestro7it` and `lavender-shades-pro` for publisher `QuadDarv1ne`
@@ -77,6 +51,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `polish-semantic-selection.js` balances readability on selection and editor
+  background; `polish-ui.js` covers status bar and active list items.
+- Validator accepts `type: hc` and checks manifest `uiTheme` for HC themes.
+- README (ru/en): twenty-eight themes, HC previews, Rutube install notes, product icons.
+- `.vscodeignore` excludes draft files so VSIX stays compact (~1.8 MB with HC previews).
+- README (ru/en): recommended editor settings, theme picker link.
+- Validator: diff/merge overlay readability, semantic tokens on selection
+  (warnings), dark-theme brightness cap (13:1).
+- `npm run previews` uses Node; PowerShell kept as `previews:ps`.
+- GitHub Release workflow enables auto-generated release notes.
 - Improved reading comfort in every theme: all token colors now sit between
   4.5:1 and 12.9:1 against their editor background. The three light themes
   (Azure Dawn, Lilac Bloom, Quiet Dawn) gained readable syntax colors —
@@ -137,6 +121,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Refreshed the palettes of thirteen dark themes and regenerated their previews.
 - Fixed the Electric Tide extension button contrast (white text on `#385eff`, hover `#2f6cf5`) to pass the contrast validator.
 - Marketplace listing polish: extended `description` (readability, WCAG, semantic highlighting), category `Other`, keywords `Semantic Highlighting` and `WCAG`, sidebar badges (license, latest release), explicit `qna: marketplace`; sponsor link (`sponsor.url`) pointing to the "Support the author" section.
+
+### Fixed
+
+- Duplicate `withAlpha` in `scripts/hsl.js`; alpha replacement for `#RRGGBBAA`.
 
 ## [1.0.0] - 2026-12-13
 

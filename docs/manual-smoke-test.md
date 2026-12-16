@@ -23,6 +23,6 @@ Quick pass after theme or workbench changes. Check two dark, one light, and one 
 
 - [ ] Install fresh `.vsix` from `npm run build:variants`
 - [ ] **Preferences: Color Theme** — spot-check 3 palettes
-- [ ] **Preferences: Product Icon Theme** → *Lavender Shades Icons* (1.0.3+)
+- [ ] **Preferences: Product Icon Theme** → *Lavender Shades Icons*
 
 Record theme names and VS Code version in the release notes or PR description.

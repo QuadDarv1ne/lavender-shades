@@ -45,7 +45,9 @@
 - [x] **P1** Semantic на `editor.selectionBackground` — предупреждения в validate (светлые Lilac/Quiet — доработать polish при необходимости).
 - [x] **P1** Верхняя граница контраста (как в `polish`): в `validate` предупреждение, если токен или UI-текст > 13:1 на тёмных темах — ловить регрессии до релиза.
 - [x] **P2** Скрипт сравнения тем: `npm run report:similarity` (дубликаты `editor.background`; расширенный diff ключей — позже).
-- [ ] **P2** Вынести общий каркас темы (базовый `tokenColors` + общие UI-ключи) в `themes/_base.json` или JS-генератор; 25×~1600 строк сложно синхронизировать вручную. Миграция поэтапно: сначала shared scopes, потом colors.
+- [x] **P2** Общий каркас `tokenColors` — фаза 1: `themes/_shared/token-colors.structure.json`, drift + validate (см. `themes/_shared/README.md`).
+- [x] **P2** Фаза 2a: единый набор workbench `colors` (334 ключа), `apply:workbench-keys`, `workbench-color-keys.json`.
+- [ ] **P2** Фаза 2b: генератор/merge палитр вместо 28× полных JSON.
 - [x] **P2** Портировать `generate-previews.ps1` на Node + `sharp` — `generate-previews.js`, CI smoke `--dry`.
 - [x] **P2** Аналогично: `generate-banner.ps1`, `generate-icon.ps1`, `generate-social-preview.ps1` — кроссплатформенный вариант или CI-only job на `windows-latest` (banner/icon на Node; social preview — PS).
 - [ ] **P3** Визуальный regression: эталонные PNG + pixel diff с допуском (опционально, тяжёлый maintenance).
@@ -57,7 +59,7 @@
 - [x] **P1** В README: короткий раздел «Рекомендуемые настройки» — semantic highlighting, bracket colorization (ligatures — по желанию в FAQ).
 - [x] **P1** Marketplace: рекомендации для 5 скриншотов — `docs/theme-picker.md` (заливка в Marketplace вручную).
 - [x] **P2** Страница «выбор темы» — `docs/theme-picker.md`.
-- [x] **P2** CHANGELOG + релиз **1.0.2** (2026-12-16); **1.0.3** готов локально (HC, icons, Node assets); политика в CONTRIBUTING.
+- [x] **P2** CHANGELOG + релиз **1.0.1** (единый номер для всей доработки декабря 2026); политика в CONTRIBUTING.
 - [x] **P2** README.en.md — синхронизация с ru при каждом изменении списка тем (валидатор: имена + preview; тексты таблиц — вручную).
 - [x] **P3** Видео / Rutube-коротыш: как установить VSIX и переключить тему — ссылка из README.
 

@@ -7,7 +7,7 @@
 1. Issue по шаблону **Palette request** или комментарий к этому roadmap.
 2. Укажите референс-цвета, имя и light/dark.
 
-Текущий фокус после **1.0.3**:
+Текущий фокус после **1.0.1**:
 
 - Стабильный CI на GitHub Actions (`docs/ci-troubleshooting.md`)
 - Публикация на Open VSX (по желанию, `docs/open-vsx.md`)

@@ -38,7 +38,10 @@ npm run validate
 | `npm run apply:brackets` | bracket pair colorization / guides из ANSI-палитры |
 | `npm run harmonize:terminal-cursor` | заменить шаблонный `#FFD477` курсор терминала на акцент темы |
 | `npm run apply:testing` | цвета Test Explorer и unicode-highlight |
+| `npm run apply:workbench-keys` | добавить отсутствующие ключи `colors` по палитре темы |
 | `npm run report:similarity` | темы с одинаковым `editor.background` |
+| `npm run report:token-drift` | расхождение `tokenColors` с `themes/_shared/` |
+| `npm run extract:token-structure` | пересобрать shared structure после смены грамматик |
 | `npm run polish` / `polish:ui` | автоподстройка читаемости токенов и workbench |
 | `npm run polish:semantic-selection` | semantic-токены на selection (светлые / HC light) |
 | `npm run generate:hc` | пересборка HC-тем + `polish:ui` + semantic |

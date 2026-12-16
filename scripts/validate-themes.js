@@ -6,8 +6,15 @@ const {
   isValidHex,
   parseHex,
 } = require("./color-contrast");
+const {
+  loadStructure,
+  compareTokenColors,
+} = require("./lib/token-colors-structure");
 
 const root = path.resolve(__dirname, "..");
+
+let tokenStructure = null;
+let workbenchKeySet = null;
 
 const argv = process.argv.slice(2);
 const warnOnly = argv.includes("--warn-only");
@@ -23,6 +30,27 @@ function fail(message) {
 
 function warn(message) {
   warnings.push(message);
+}
+
+try {
+  tokenStructure = loadStructure();
+} catch (error) {
+  warn(`Shared tokenColors structure unavailable: ${error.message}`);
+}
+
+const workbenchKeysPath = path.join(
+  root,
+  "themes/_shared/workbench-color-keys.json",
+);
+if (fs.existsSync(workbenchKeysPath)) {
+  try {
+    const catalog = JSON.parse(fs.readFileSync(workbenchKeysPath, "utf8"));
+    if (Array.isArray(catalog.keys)) {
+      workbenchKeySet = new Set(catalog.keys);
+    }
+  } catch (error) {
+    warn(`workbench-color-keys.json unreadable: ${error.message}`);
+  }
 }
 
 function warnIfTooBright(themeLabel, itemLabel, foreground, background, isDark) {
@@ -308,6 +336,28 @@ for (const theme of themes) {
     fail(`Missing tokenColors: ${theme.path}`);
   }
 
+  if (tokenStructure) {
+    for (const issue of compareTokenColors(data.tokenColors, tokenStructure)) {
+      const label =
+        issue.name ||
+        (Array.isArray(issue.scope) ? issue.scope[0] : issue.scope) ||
+        issue.kind;
+      if (issue.kind === "count") {
+        fail(
+          `${theme.label}: tokenColors length ${issue.actual}, expected ${issue.expected} (shared structure)`,
+        );
+      } else if (issue.kind === "settings") {
+        warn(
+          `${theme.label}: tokenColors settings drift for "${label}" (run npm run report:token-drift)`,
+        );
+      } else {
+        fail(
+          `${theme.label}: tokenColors structure ${issue.kind} "${label}" (npm run report:token-drift)`,
+        );
+      }
+    }
+  }
+
   const themeFile = path.relative(themeDirectory, themePath);
   if (!themeFiles.includes(themeFile)) {
     fail(`Theme path must point to a JSON file in themes/: ${theme.path}`);
@@ -315,6 +365,14 @@ for (const theme of themes) {
   registeredFiles.add(themeFile);
 
   const colors = data.colors && typeof data.colors === "object" ? data.colors : {};
+  if (workbenchKeySet) {
+    const missing = [...workbenchKeySet].filter((key) => !(key in colors));
+    if (missing.length > 0) {
+      fail(
+        `${theme.label}: missing ${missing.length} workbench color key(s) (e.g. ${missing.slice(0, 4).join(", ")}); run npm run apply:workbench-keys`,
+      );
+    }
+  }
   const isDark =
     data.type === "dark" ||
     (data.type === "hc" && theme.uiTheme === "hc-black");

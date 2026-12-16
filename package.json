@@ -2,7 +2,7 @@
   "name": "lavender-shades-themes",
   "displayName": "Lavender Shades Themes",
   "description": "Twenty-eight VS Code color themes including three high-contrast variants, plus a Lavender Shades product icon theme. Soft light and dark lavender, violet, city-night, blue, orange, pink, green and gold palettes with semantic highlighting and WCAG-oriented validation.",
-  "version": "1.0.3",
+  "version": "1.0.1",
   "publisher": "maestro7it",
   "author": {
     "name": "Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)",
@@ -234,8 +234,12 @@
     "harmonize:terminal-cursor:dry": "node scripts/harmonize-terminal-cursor.js --dry",
     "apply:testing": "node scripts/apply-testing-unicode.js",
     "apply:testing:dry": "node scripts/apply-testing-unicode.js --dry",
+    "apply:workbench-keys": "node scripts/apply-workbench-keys.js",
+    "apply:workbench-keys:dry": "node scripts/apply-workbench-keys.js --dry",
     "report:similarity": "node scripts/report-theme-similarity.js",
     "report:similarity:deep": "node scripts/report-theme-similarity.js --overlap 0.92",
+    "extract:token-structure": "node scripts/extract-token-colors-structure.js",
+    "report:token-drift": "node scripts/report-token-colors-drift.js",
     "clean:artifacts": "node scripts/clean-artifacts.js"
   },
   "devDependencies": {

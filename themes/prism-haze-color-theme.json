@@ -332,7 +332,11 @@
     "testing.message.error.decorationForeground": "#F72585",
     "testing.coveredBackground": "#4CC9F033",
     "testing.coveredGutterBackground": "#4CC9F0",
-    "testing.uncoveredBackground": "#F7258533"
+    "testing.uncoveredBackground": "#F7258533",
+    "editor.selectionHighlightBorder": "#3A0CA3",
+    "list.errorForeground": "#F72585F5",
+    "list.warningForeground": "#4895EF",
+    "editor.selectionForeground": "#E4DDEE"
   },
   "tokenColors": [
     {

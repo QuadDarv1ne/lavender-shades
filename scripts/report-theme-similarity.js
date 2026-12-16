@@ -11,6 +11,7 @@ const jsonOut = process.argv.includes("--json");
 const overlapIdx = process.argv.indexOf("--overlap");
 const overlapMin =
   overlapIdx >= 0 ? Number(process.argv[overlapIdx + 1]) : 0;
+const keyDrift = process.argv.includes("--key-drift");
 
 const themes = [];
 
@@ -67,7 +68,32 @@ if (overlapMin > 0 && overlapMin <= 1) {
   }
 }
 
-const report = { duplicateBackgrounds, nearDuplicates };
+function keyUnion(themes) {
+  const all = new Set();
+  for (const t of themes) {
+    for (const k of Object.keys(t.colors)) all.add(k);
+  }
+  return all;
+}
+
+let keyDriftReport = [];
+if (keyDrift && themes.length > 0) {
+  const union = keyUnion(themes);
+  const ref = themes[0];
+  for (const theme of themes) {
+    const missing = [...union].filter((k) => !(k in theme.colors));
+    if (missing.length > 0) {
+      keyDriftReport.push({
+        name: theme.name,
+        missingCount: missing.length,
+        sample: missing.slice(0, 12),
+      });
+    }
+  }
+  keyDriftReport.sort((a, b) => b.missingCount - a.missingCount);
+}
+
+const report = { duplicateBackgrounds, nearDuplicates, keyDrift: keyDriftReport };
 
 if (jsonOut) {
   console.log(JSON.stringify(report, null, 2));
@@ -80,6 +106,24 @@ if (duplicateBackgrounds.length === 0) {
   console.log("Themes sharing the same editor.background:\n");
   for (const [bg, names] of duplicateBackgrounds) {
     console.log(`  ${bg}: ${names.join(", ")}`);
+  }
+}
+
+if (keyDrift) {
+  const union = keyUnion(themes);
+  if (keyDriftReport.length === 0) {
+    console.log(
+      `\nAll ${themes.length} themes define the same ${union.size} workbench color keys.`,
+    );
+  } else {
+    console.log(
+      `\nWorkbench color keys (union ${union.size}); themes missing keys vs full set:`,
+    );
+    for (const row of keyDriftReport.slice(0, 15)) {
+      console.log(
+        `  ${row.name}: missing ${row.missingCount} (e.g. ${row.sample.join(", ")})`,
+      );
+    }
   }
 }
 
