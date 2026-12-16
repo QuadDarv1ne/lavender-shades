@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// README banner 1600×660 (cosmic art + palette strip). Usage: node scripts/generate-banner.js
+// README banner 1600×660 (placeholder SVG). Usage: node scripts/generate-banner.js [--force]
+// Does not overwrite preview/lavender-shades-banner.png without --force (author artwork).
 
 const fs = require("node:fs");
 const path = require("node:path");
@@ -7,6 +8,13 @@ const sharp = require("sharp");
 
 const root = path.resolve(__dirname, "..");
 const outPath = path.join(root, "preview", "lavender-shades-banner.png");
+const force = process.argv.includes("--force");
+if (fs.existsSync(outPath) && !force) {
+  console.error(
+    `Refusing to overwrite ${outPath}. Use --force only if you intend to replace author artwork.`,
+  );
+  process.exit(1);
+}
 
 const palette = [
   "#F7A8D7",

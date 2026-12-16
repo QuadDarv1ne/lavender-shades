@@ -258,8 +258,9 @@ and README theme-list synchronization. Failures set a non-zero exit code; the
 and `--json` (`npm run validate:json`) emits a machine-readable result.
 `npm test` checks the contrast calculations and hex parsing, including
 translucent and shorthand colors.
-On Windows, `npm run banner` regenerates the header banner, `npm run icon`
-regenerates the icon, `npm run previews` regenerates the visual mockups, and
+Mockups in `preview/*.png`, the README banner, and `icon.png` are **author-made**.
+By default `npm run banner`, `icon`, and `previews` use PowerShell; Node variants
+(`banner:node`, `previews:node`, …) will not overwrite existing files without `--force`.
 `npm run social` regenerates the repository social card
 (`.github/social-preview.png`, 1280×640).
 
@@ -276,7 +277,7 @@ tokens below 4.5:1 are darkened to 4.5:1, in dark themes tokens brighter than
 13:1 are dimmed (so pure white stops glaring) and anything below 4.5:1 is
 lifted. Hue and saturation are preserved, so each palette stays recognizable;
 `npm run polish:dry` prints the plan without writing files. Regenerate the
-previews afterwards with `npm run previews`.
+your mockups manually or per theme: `npm run previews` / `npm run previews:node -- <slug> --force`.
 
 `npm run polish:ui` does the same for the workbench: panel titles, breadcrumbs,
 side bar headers, menus, inputs, hover widgets, links, git decorations,

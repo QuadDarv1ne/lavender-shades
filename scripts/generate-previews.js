@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Cross-platform theme preview PNGs (1600×900) via SVG + sharp.
-// Usage: node scripts/generate-previews.js [--dry] [theme-slug...]
+// Usage: node scripts/generate-previews.js [--dry] [--force] [theme-slug...]
+// Skips existing preview/*.png unless --force (author mockups) or an explicit slug is new.
 
 const fs = require("node:fs");
 const path = require("node:path");
@@ -11,6 +12,7 @@ const root = path.resolve(__dirname, "..");
 const previewDir = path.join(root, "preview");
 const themeDir = path.join(root, "themes");
 const dry = process.argv.includes("--dry");
+const force = process.argv.includes("--force");
 const only = process.argv
   .slice(2)
   .filter((a) => !a.startsWith("--"));
@@ -141,6 +143,13 @@ async function main() {
 
     if (dry) {
       console.log(`Dry run: would write ${outPath}`);
+      continue;
+    }
+
+    if (fs.existsSync(outPath) && !force) {
+      console.log(
+        `Skip ${outName} (exists; npm run previews:node -- --force <slug> to replace)`,
+      );
       continue;
     }
 

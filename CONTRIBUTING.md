@@ -45,11 +45,12 @@ npm run validate
 | `npm run polish` / `polish:ui` | автоподстройка читаемости токенов и workbench |
 | `npm run polish:semantic-selection` | semantic-токены на selection (светлые / HC light) |
 | `npm run generate:hc` | пересборка HC-тем + `polish:ui` + semantic |
-| `npm run banner` / `icon` | баннер README и `icon.png` (Node; `*:ps` — PowerShell) |
+| `npm run banner` / `icon` | баннер и `icon.png` (PowerShell; `*:node` + `--force` — осторожно) |
 | `npm run build:variants` | оба `.vsix` для Marketplace |
 | `npm run verify:vsix` | проверка имён и содержимого пакетов |
-| `npm run previews` | PNG-макеты 1600×900 (Node + sharp, все платформы) |
-| `npm run previews:ps` | то же через PowerShell (Windows, System.Drawing) |
+| `npm run previews` | PNG-макеты 1600×900 (PowerShell — **авторские** макеты в репо) |
+| `npm run previews:node` | то же через Node + sharp (CI `--dry`; перезапись только с `--force`) |
+| `npm run previews:ps` | alias PowerShell |
 
 ## Pull request
 
