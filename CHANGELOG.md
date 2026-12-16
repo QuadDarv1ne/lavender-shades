@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-12-16
+
+### Added
+
+- Three **high contrast** themes: Midnight Lavender HC, Sapphire Night HC,
+  Azure Dawn HC (`type: hc`, `uiTheme: hc-black` / `hc-light`); `npm run generate:hc`.
+- **Product icon theme** *Lavender Shades Icons* (`icon-themes/`, `docs/product-icon-theme.md`).
+- Node generators for extension **icon** and README **banner** (`npm run icon`, `npm run banner`).
+
+### Changed
+
+- `polish-semantic-selection.js` balances readability on selection and editor
+  background; `polish-ui.js` covers status bar and active list items.
+- Validator accepts `type: hc` and checks manifest `uiTheme` for HC themes.
+- README (ru/en): twenty-eight themes, HC previews, Rutube install notes, product icons.
+- `docs/workbench-customizations.md`, `docs/manual-smoke-test.md`; release checklist
+  and ROADMAP updated for 1.0.3.
+
 ## [1.0.2] - 2026-12-16
 
 ### Added

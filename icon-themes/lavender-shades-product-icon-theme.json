@@ -1,0 +1,22 @@
+{
+  "iconDefinitions": {
+    "explorer-view-icon": {
+      "iconPath": "./icons/explorer.svg"
+    },
+    "search-view-icon": {
+      "iconPath": "./icons/search.svg"
+    },
+    "scm-view-icon": {
+      "iconPath": "./icons/scm.svg"
+    },
+    "debug-view-icon": {
+      "iconPath": "./icons/debug.svg"
+    },
+    "extensions-view-icon": {
+      "iconPath": "./icons/extensions.svg"
+    },
+    "settings-view-bar-icon": {
+      "iconPath": "./icons/settings.svg"
+    }
+  }
+}

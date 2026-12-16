@@ -6,12 +6,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-7C3AED.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/LICENSE)
 [![VS Code Theme](https://img.shields.io/badge/VS%20Code-Theme-2563EB.svg)](https://code.visualstudio.com)
-[![Version](https://img.shields.io/badge/version-1.0.2-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.3-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Documentation EN](https://img.shields.io/badge/docs-English-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
-**Двадцать пять тем оформления для VS Code: три мягкие светлые палитры и двадцать две
-тёмные палитры лаванды, фиолетового, городских огней, синего, оранжевого, розового, зелёного и золотого.**
+**Двадцать восемь цветовых тем для VS Code (включая три high contrast) и набор иконок
+activity bar: три мягкие светлые палитры, двадцать две тёмные и усиленные HC-варианты
+Midnight Lavender, Sapphire Night и Azure Dawn.**
 
 В коллекцию входят Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic Haze,
 Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal, Rainlit Avenue,
@@ -36,12 +37,14 @@ Blue Degree, Aqua Current, Emerald Grove и Golden Hour.
 | ![Royal Blue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/royal-blue.png) | ![Azure Pulse](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-pulse.png) | ![Persian Blue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/persian-blue.png) | ![Blue Degree](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/blue-degree.png) |
 | Aqua Current | Emerald Grove | Golden Hour | |
 | ![Aqua Current](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/aqua-current.png) | ![Emerald Grove](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/emerald-grove.png) | ![Golden Hour](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/golden-hour.png) | |
+| Midnight Lavender High Contrast | Sapphire Night High Contrast | Azure Dawn High Contrast | |
+| ![Midnight Lavender High Contrast](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/midnight-lavender-hc.png) | ![Sapphire Night High Contrast](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-night-hc.png) | ![Azure Dawn High Contrast](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-dawn-hc.png) | | |
 
 **Автор:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)
 
 **Почта:** maksimqwe42@mail.ru
 
-**Версия:** 1.0.2
+**Версия:** 1.0.3
 
 > 🇬🇧 English documentation: [README.en.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.en.md)
 
@@ -76,6 +79,9 @@ Blue Degree, Aqua Current, Emerald Grove и Golden Hour.
 | **Aqua Current** | тёмная | `#0A1D20` | `#008CF0` | Тёмная морская зелень с аква-циановыми акцентами. |
 | **Emerald Grove** | тёмная | `#0D1B19` | `#22B77A` | Спокойные изумрудные акценты на глубоком зелёном фоне. |
 | **Golden Hour** | тёмная | `#20180F` | `#E5A83B` | Тёплая золотистая палитра с янтарным свечением. |
+| **Midnight Lavender High Contrast** | HC тёмная | `#000000` | `#FFFFFF` | Усиленный контраст на базе Midnight Lavender. |
+| **Sapphire Night High Contrast** | HC тёмная | `#000000` | `#FFFFFF` | Усиленный контраст на базе Sapphire Night. |
+| **Azure Dawn High Contrast** | HC светлая | `#FFFFFF` | `#000000` | Усиленный контраст на базе Azure Dawn. |
 
 ## Установка
 
@@ -92,8 +98,15 @@ Blue Degree, Aqua Current, Emerald Grove и Golden Hour.
 3. Палитра команд (`Ctrl/Cmd+Shift+P`) → **Extensions: Install from VSIX...**
 4. Выберите скачанный файл `.vsix`.
 5. Перезапустите VS Code.
-6. Палитра команд → **Preferences: Color Theme** → выберите
-   одну из двадцати пяти доступных тем.
+6. Палитра команд → **Preferences: Color Theme** → выберите тему (28 палитр).
+7. Опционально: **Preferences: Product Icon Theme** → *Lavender Shades Icons*.
+
+### Видео (Rutube)
+
+Канал школы Maestro7IT с уроками и стримами по разработке:
+[https://rutube.ru/channel/83050882/](https://rutube.ru/channel/83050882/).  
+Пошаговая установка `.vsix` и переключение темы — в плейлистах канала; после
+установки расширения достаточно шагов 1–7 выше.
 
 ### Вариант B — сборка из исходников (Node.js и npm)
 
@@ -101,7 +114,7 @@ Blue Degree, Aqua Current, Emerald Grove и Golden Hour.
 git clone https://github.com/QuadDarv1ne/lavender-shades.git
 cd lavender-shades
 npm run validate
-npm run package              # создаст lavender-shades-themes-1.0.2.vsix
+npm run package              # создаст lavender-shades-themes-1.0.3.vsix
 ```
 
 Затем установите полученный `.vsix`, как в варианте A.
@@ -111,9 +124,9 @@ npm run package              # создаст lavender-shades-themes-1.0.2.vsix
 1. Создайте каталог расширения:
    - Windows: `%USERPROFILE%\.vscode\extensions\lavender-shades`
    - Linux/macOS: `~/.vscode/extensions/lavender-shades`
-2. Скопируйте `package.json` и каталог `themes/` в созданный каталог.
+2. Скопируйте `package.json`, каталоги `themes/` и `icon-themes/` в созданный каталог.
 3. Перезапустите VS Code.
-4. Палитра команд → **Preferences: Color Theme** → выберите одну из двадцати пяти тем.
+4. Палитра команд → **Preferences: Color Theme** → одна из 28 палитр (и опционально **Product Icon Theme** → *Lavender Shades Icons*).
 
 ## Структура репозитория
 
@@ -127,7 +140,8 @@ lavender-shades/
 ├── CHANGELOG.md                            # история изменений и таблицы палитры
 ├── LICENSE                                 # лицензия MIT
 ├── icon.png                                # иконка расширения для Marketplace
-├── package.json                            # манифест расширения: регистрация двадцати пяти тем
+├── package.json                            # манифест: 28 color themes + product icon theme
+├── icon-themes/                            # Lavender Shades Icons (product icon theme)
 ├── preview/                                # сгенерированные макеты тем и QR-код
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
@@ -167,8 +181,10 @@ lavender-shades/
 │   ├── hsl.test.js                         # тесты HSL-утилит
 │   ├── polish-contrast.js                  # полировка читаемости синтаксиса
 │   ├── polish-ui.js                        # полировка читаемости интерфейса
-│   ├── generate-banner.ps1                 # генерация верхнего баннера
-│   ├── generate-icon.ps1                   # генерация иконки (Windows)
+│   ├── generate-banner.js / .ps1           # баннер README (Node / Windows)
+│   ├── generate-icon.js / .ps1             # иконка расширения
+│   ├── generate-hc-themes.js               # high contrast варианты
+│   ├── polish-semantic-selection.js        # semantic на selection (светлые / HC light)
 │   ├── generate-previews.js                # генерация макетов (Node + sharp)
 │   ├── generate-previews.ps1               # то же через PowerShell (Windows)
 │   └── validate-themes.js                  # проверка тем и контраста
@@ -231,6 +247,10 @@ lavender-shades/
 }
 ```
 
+Дополнительные точечные настройки интерфейса поверх темы — в
+[`docs/workbench-customizations.md`](docs/workbench-customizations.md). Перед
+релизом — чеклист [`docs/manual-smoke-test.md`](docs/manual-smoke-test.md).
+
 `npm run validate` проверяет регистрацию тем в манифесте, соответствие имён и
 типов, наличие всех файлов и иконки, формат всех hex-цветов, обязательные
 ключи `colors`, контраст синтаксических цветов (не ниже 3:1) и элементов
@@ -268,7 +288,7 @@ lavender-shades/
 > **Статус CI:** на 14.12.2026 запуски GitHub Actions падают сразу, с
 > `runner_id: 0` и пустым списком шагов — это блокировка раннеров на стороне
 > аккаунта, а не ошибка в коде. Все проверки локально зелёные: `npm test`
-> (15/15), `npm run validate` (25 тем), `npm run build:variants` (оба пакета).
+> (15/15), `npm run validate` (28 тем), `npm run build:variants` (оба пакета).
 > Когда доступ к Actions восстановится, воркфлоу заработает без правок —
 > достаточно любого push в `main` или ручного запуска (Actions → CI → Run
 > workflow). Если CI снова красный, проверьте, что упавший шаг не `Set up

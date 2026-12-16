@@ -1,8 +1,8 @@
 {
   "name": "lavender-shades-themes",
   "displayName": "Lavender Shades Themes",
-  "description": "Twenty-five VS Code color themes: three soft light palettes and twenty-two dark lavender, violet, city-night, spectrum, blue, orange, pink, green and gold palettes. Syntax and UI colors tuned for readability, with semantic highlighting support.",
-  "version": "1.0.2",
+  "description": "Twenty-eight VS Code color themes including three high-contrast variants, plus a Lavender Shades product icon theme. Soft light and dark lavender, violet, city-night, blue, orange, pink, green and gold palettes with semantic highlighting and WCAG-oriented validation.",
+  "version": "1.0.3",
   "publisher": "maestro7it",
   "author": {
     "name": "Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7)",
@@ -177,6 +177,28 @@
         "label": "Golden Hour",
         "uiTheme": "vs-dark",
         "path": "./themes/golden-hour-color-theme.json"
+      },
+      {
+        "label": "Midnight Lavender High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/midnight-lavender-hc-color-theme.json"
+      },
+      {
+        "label": "Sapphire Night High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/sapphire-night-hc-color-theme.json"
+      },
+      {
+        "label": "Azure Dawn High Contrast",
+        "uiTheme": "hc-light",
+        "path": "./themes/azure-dawn-hc-color-theme.json"
+      }
+    ],
+    "productIconThemes": [
+      {
+        "id": "lavender-shades-icons",
+        "label": "Lavender Shades Icons",
+        "path": "./icon-themes/lavender-shades-product-icon-theme.json"
       }
     ]
   },
@@ -190,8 +212,13 @@
     "polish:dry": "node scripts/polish-contrast.js --dry",
     "polish:ui": "node scripts/polish-ui.js",
     "polish:ui:dry": "node scripts/polish-ui.js --dry",
-    "banner": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-banner.ps1",
-    "icon": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icon.ps1",
+    "banner": "node scripts/generate-banner.js",
+    "banner:ps": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-banner.ps1",
+    "icon": "node scripts/generate-icon.js",
+    "icon:ps": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icon.ps1",
+    "generate:hc": "node scripts/generate-hc-themes.js && npm run polish:ui && npm run polish:semantic-selection",
+    "polish:semantic-selection": "node scripts/polish-semantic-selection.js",
+    "polish:semantic-selection:dry": "node scripts/polish-semantic-selection.js --dry",
     "previews": "node scripts/generate-previews.js",
     "previews:ps": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-previews.ps1",
     "previews:dry": "node scripts/generate-previews.js --dry",

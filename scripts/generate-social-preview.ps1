@@ -166,7 +166,7 @@ $Graphics.DrawString(
     150
 )
 $Graphics.DrawString(
-    "25 themes  |  light + dark  |  WCAG-checked contrast",
+    "28 themes  |  light + dark + HC  |  WCAG-checked contrast",
     $CountFont,
     $CountBrush,
     98,

@@ -1663,20 +1663,20 @@
     }
   ],
   "semanticTokenColors": {
-    "function": "#2e609a",
-    "method": "#2e609a",
+    "function": "#264f7f",
+    "method": "#264f7f",
     "memberOperatorFunction": "#2e609a",
-    "property": "#7a570f",
-    "variable.other.property": "#7a570f",
-    "variable.other.constant": "#a6355c",
-    "enumMember": "#a6355c",
+    "property": "#66480c",
+    "variable.other.property": "#66480c",
+    "variable.other.constant": "#892c4c",
+    "enumMember": "#892c4c",
     "builtinConstant": "#a6355c",
     "string.escape": "#a6355c",
     "comment.documentation": "#2957be",
     "modifier": "#9c421e",
     "variable": "#304059",
     "parameter": "#304059",
-    "type": "#0d685e",
-    "typeParameter": "#0d685e"
+    "type": "#0b5850",
+    "typeParameter": "#0b5850"
   }
 }

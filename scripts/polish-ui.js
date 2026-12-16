@@ -50,7 +50,9 @@ const TEXT_RULES = {
   "quickInput.foreground": ["quickInput.background"],
   "list.hoverForeground": ["list.hoverBackground"],
   "list.inactiveSelectionForeground": ["list.inactiveSelectionBackground"],
+  "list.activeSelectionForeground": ["list.activeSelectionBackground"],
   "tab.unfocusedActiveForeground": ["tab.activeBackground"],
+  "statusBar.foreground": ["statusBar.background"],
   "statusBarItem.remoteForeground": ["statusBarItem.remoteBackground"],
 };
 

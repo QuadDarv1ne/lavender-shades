@@ -6,20 +6,24 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-7C3AED.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/LICENSE)
 [![VS Code Theme](https://img.shields.io/badge/VS%20Code-Theme-2563EB.svg)](https://code.visualstudio.com)
-[![Version](https://img.shields.io/badge/version-1.0.2-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.3-D4A8FF.svg)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/CHANGELOG.md)
 [![CI](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadDarv1ne/lavender-shades/actions/workflows/ci.yml)
 [![Документация RU](https://img.shields.io/badge/docs-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-blue)](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.md)
 
-**Twenty-five VS Code color themes: three soft light palettes and twenty-two dark
-lavender, violet, city-night, blue, orange, pink, green and gold variations.**
+**Twenty-eight VS Code color themes (including three high contrast variants) and a
+matching product icon theme: three soft light palettes, twenty-two dark lavender,
+violet, city-night, blue, orange, pink, green and gold variations, plus HC takes on
+Midnight Lavender, Sapphire Night and Azure Dawn.**
 
 The collection includes Azure Dawn, Lilac Bloom, Midnight Lavender, Cosmic
 Haze, Deep Nebula, Mauve Night, Nebula Core, Violet Dust, Night Signal,
 Rainlit Avenue, Quiet Dawn, Prism Haze, Sapphire Night, Electric Tide,
 Sapphire Glow, Sapphire Mist, Amber Ember, Rose Bloom, Royal Blue, Azure Pulse,
-Persian Blue, Blue Degree, Aqua Current, Emerald Grove and Golden Hour.
+Persian Blue, Blue Degree, Aqua Current, Emerald Grove, Golden Hour,
+Midnight Lavender High Contrast, Sapphire Night High Contrast and
+Azure Dawn High Contrast.
 
-Generated interface mockups showing all twenty-five themes:
+Generated interface mockups showing all twenty-eight themes:
 
 | Azure Dawn | Lilac Bloom | Midnight Lavender | Cosmic Haze |
 | :---: | :---: | :---: | :---: |
@@ -36,12 +40,14 @@ Generated interface mockups showing all twenty-five themes:
 | ![Royal Blue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/royal-blue.png) | ![Azure Pulse](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-pulse.png) | ![Persian Blue](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/persian-blue.png) | ![Blue Degree](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/blue-degree.png) |
 | Aqua Current | Emerald Grove | Golden Hour | |
 | ![Aqua Current](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/aqua-current.png) | ![Emerald Grove](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/emerald-grove.png) | ![Golden Hour](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/golden-hour.png) | |
+| Midnight Lavender High Contrast | Sapphire Night High Contrast | Azure Dawn High Contrast | |
+| ![Midnight Lavender High Contrast](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/midnight-lavender-hc.png) | ![Sapphire Night High Contrast](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/sapphire-night-hc.png) | ![Azure Dawn High Contrast](https://raw.githubusercontent.com/QuadDarv1ne/lavender-shades/main/preview/azure-dawn-hc.png) | | |
 
 **Author:** Дуплей Максим Игоревич - Dupley Maxim Igorevich (maestro7it, quadd4rv1n7) / Maksim Igorevich Dupley
 
 **Email:** maksimqwe42@mail.ru
 
-**Version:** 1.0.2
+**Version:** 1.0.3
 
 > 🇷🇺 Русская документация: [README.md](https://github.com/QuadDarv1ne/lavender-shades/blob/main/README.md)
 
@@ -76,6 +82,9 @@ Generated interface mockups showing all twenty-five themes:
 | **Aqua Current** | dark | `#0A1D20` | `#008CF0` | Deep sea-green surfaces with aqua-cyan accents. |
 | **Emerald Grove** | dark | `#0D1B19` | `#22B77A` | Calm emerald accents on a deep green background. |
 | **Golden Hour** | dark | `#20180F` | `#E5A83B` | A warm golden palette with amber glow. |
+| **Midnight Lavender High Contrast** | HC dark | `#000000` | `#FFFFFF` | Higher contrast take on Midnight Lavender. |
+| **Sapphire Night High Contrast** | HC dark | `#000000` | `#FFFFFF` | Higher contrast take on Sapphire Night. |
+| **Azure Dawn High Contrast** | HC light | `#FFFFFF` | `#000000` | Higher contrast take on Azure Dawn. |
 
 ## Install
 
@@ -92,8 +101,16 @@ Generated interface mockups showing all twenty-five themes:
 3. Command Palette (`Ctrl/Cmd+Shift+P`) → **Extensions: Install from VSIX...**
 4. Select the downloaded `.vsix` file.
 5. Restart VS Code.
-6. Command Palette → **Preferences: Color Theme** → pick
-   any of the twenty-five available themes.
+6. Command Palette → **Preferences: Color Theme** → pick any of the twenty-eight
+   palettes.
+7. Optional: **Preferences: Product Icon Theme** → *Lavender Shades Icons*.
+
+### Video (Rutube)
+
+Maestro7IT channel with lessons and dev streams:
+[https://rutube.ru/channel/83050882/](https://rutube.ru/channel/83050882/).  
+Step-by-step VSIX install and theme switching are in the channel playlists; after
+installing the extension, steps 1–7 above are enough.
 
 ### Option B — Build from source (Node.js and npm)
 
@@ -101,7 +118,7 @@ Generated interface mockups showing all twenty-five themes:
 git clone https://github.com/QuadDarv1ne/lavender-shades.git
 cd lavender-shades
 npm run validate
-npm run package              # produces lavender-shades-themes-1.0.2.vsix
+npm run package              # produces lavender-shades-themes-1.0.3.vsix
 ```
 
 Then install the generated `.vsix` as in Option A.
@@ -111,9 +128,10 @@ Then install the generated `.vsix` as in Option A.
 1. Create the extension directory:
    - Windows: `%USERPROFILE%\.vscode\extensions\lavender-shades`
    - Linux/macOS: `~/.vscode/extensions/lavender-shades`
-2. Copy `package.json` and the `themes/` directory into it.
+2. Copy `package.json`, the `themes/` and `icon-themes/` directories into it.
 3. Restart VS Code.
-4. Command Palette → **Preferences: Color Theme** → pick one of the twenty-five.
+4. Command Palette → **Preferences: Color Theme** → pick one of the twenty-eight
+   palettes (optional: **Product Icon Theme** → *Lavender Shades Icons*).
 
 ## Repository structure
 
@@ -127,7 +145,8 @@ lavender-shades/
 ├── CHANGELOG.md                            # release history and palette tables
 ├── LICENSE                                 # MIT license
 ├── icon.png                                # extension icon for the Marketplace
-├── package.json                            # extension manifest: registers all twenty-five themes
+├── package.json                            # manifest: 28 color themes + product icons
+├── icon-themes/                            # Lavender Shades Icons
 ├── preview/                                # generated theme mockups and support QR codes
 │   ├── azure-dawn.png
 │   ├── lilac-bloom.png
@@ -226,6 +245,10 @@ this folder to launch an **Extension Development Host** (`.vscode/launch.json`).
 }
 ```
 
+Optional workbench tweaks on top of a theme:
+[`docs/workbench-customizations.md`](docs/workbench-customizations.md). Pre-release
+manual checklist: [`docs/manual-smoke-test.md`](docs/manual-smoke-test.md).
+
 `npm run validate` checks manifest registration, matching theme names and
 types, presence of all theme files and the icon, every hex color format,
 required `colors` keys, syntax-color contrast (at least 3:1) and UI color
@@ -264,7 +287,7 @@ active tab indicator to 3:1, and UI text brighter than 13:1 is dimmed.
 > **CI status:** as of 2026-12-14 GitHub Actions runs fail immediately with
 > `runner_id: 0` and an empty step list — this is a runner block on the account
 > side, not a code error. All checks pass locally: `npm test` (15/15),
-> `npm run validate` (25 themes), `npm run build:variants` (both packages).
+> `npm run validate` (28 themes), `npm run build:variants` (both packages).
 > Once Actions access is restored the workflow will run unchanged — any push to
 > `main` or a manual run (Actions → CI → Run workflow) is enough. If CI is red
 > again, make sure the failing step is not `Set up job` (a block symptom) but

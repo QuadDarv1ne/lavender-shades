@@ -280,8 +280,14 @@ for (const theme of themes) {
     );
   }
 
-  if (!["light", "dark"].includes(data.type)) {
+  if (!["light", "dark", "hc"].includes(data.type)) {
     fail(`Invalid theme type: ${theme.path}`);
+  } else if (data.type === "hc") {
+    if (theme.uiTheme !== "hc-black" && theme.uiTheme !== "hc-light") {
+      fail(
+        `${theme.label}: hc theme needs uiTheme "hc-black" or "hc-light", got "${theme.uiTheme}"`,
+      );
+    }
   } else {
     const expectedUiTheme = data.type === "light" ? "vs" : "vs-dark";
     if (theme.uiTheme !== expectedUiTheme) {
@@ -309,7 +315,9 @@ for (const theme of themes) {
   registeredFiles.add(themeFile);
 
   const colors = data.colors && typeof data.colors === "object" ? data.colors : {};
-  const isDark = data.type === "dark";
+  const isDark =
+    data.type === "dark" ||
+    (data.type === "hc" && theme.uiTheme === "hc-black");
 
   for (const key of REQUIRED_COLORS) {
     if (!(key in colors)) {

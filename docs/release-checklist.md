@@ -13,7 +13,7 @@
 - [ ] `npm test`
 - [ ] `npm run validate` (0 errors; warnings разобраны)
 - [ ] `npm run build:variants`
-- [ ] `npm run verify:vsix` (оба файла, ~1.6 MB, без `todo.md` / `.tilda_tmp`)
+- [ ] `npm run verify:vsix` (оба файла, ~1.8 MB, 28 color themes + product icons, без `todo.md` / `.tilda_tmp`)
 
 ## Превью (если менялись цвета)
 
@@ -39,5 +39,8 @@
 
 ## Smoke test
 
-- [ ] Установить VSIX → **Preferences: Color Theme** → 2–3 темы
+См. [docs/manual-smoke-test.md](manual-smoke-test.md).
+
+- [ ] Установить VSIX → **Preferences: Color Theme** → 2–3 темы + одна HC
+- [ ] **Preferences: Product Icon Theme** → *Lavender Shades Icons*
 - [ ] Редактор, терминал (ANSI), git decorations, чат / Copilot UI

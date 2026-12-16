@@ -40,6 +40,9 @@ npm run validate
 | `npm run apply:testing` | цвета Test Explorer и unicode-highlight |
 | `npm run report:similarity` | темы с одинаковым `editor.background` |
 | `npm run polish` / `polish:ui` | автоподстройка читаемости токенов и workbench |
+| `npm run polish:semantic-selection` | semantic-токены на selection (светлые / HC light) |
+| `npm run generate:hc` | пересборка HC-тем + `polish:ui` + semantic |
+| `npm run banner` / `icon` | баннер README и `icon.png` (Node; `*:ps` — PowerShell) |
 | `npm run build:variants` | оба `.vsix` для Marketplace |
 | `npm run verify:vsix` | проверка имён и содержимого пакетов |
 | `npm run previews` | PNG-макеты 1600×900 (Node + sharp, все платформы) |
@@ -49,7 +52,7 @@ npm run validate
 
 - Одна логическая цель на PR (одна тема, полировка UI, инфраструктура).
 - Не коммитьте `.vsix` и `node_modules/` (`npm run clean:artifacts` удалит локальные VSIX).
-- Опишите, какую тему проверяли глазами (редактор, терминал, git, diff).
+- Опишите, какую тему проверяли глазами — см. [docs/manual-smoke-test.md](docs/manual-smoke-test.md).
 - Обновите **`CHANGELOG.md`** (секция `[Unreleased]`) и оба README, если меняется список тем или публичное API скриптов.
 
 ### Внешняя палитра (PR)

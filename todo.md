@@ -34,9 +34,9 @@
 - [x] **P1** Курсор терминала: `npm run harmonize:terminal-cursor` (13 тем с шаблонным `#FFD477` → `terminal.ansiYellow`); полный аудит `terminal.ansi*` — отдельно.
 - [x] **P2** `editorBracketPairGuide.*` — `npm run apply:brackets`; `editorUnicodeHighlight.*` + `testing.*` — `npm run apply:testing`.
 - [x] **P2** Diff / merge: валидатор проверяет эффективный контраст текста на `diffEditor.*TextBackground` (≥3:1).
-- [ ] **P2** Опциональные **high contrast** варианты (2–3 флагманских тёмных) — отдельные JSON с `uiTheme: hc-black` / усиленными парами.
+- [x] **P2** Опциональные **high contrast** варианты (2–3 флагманских тёмных) — отдельные JSON с `uiTheme: hc-black` / усиленными парами.
 - [ ] **P3** Четвёртая светлая тема или «Amethyst Noon» в том же семействе, если есть спрос.
-- [ ] **P3** Тема только для терминала не нужна (это color theme), но можно документировать рекомендуемые `workbench.colorCustomizations` для любимых сочетаний.
+- [x] **P3** Тема только для терминала не нужна (это color theme), но можно документировать рекомендуемые `workbench.colorCustomizations` для любимых сочетаний — `docs/workbench-customizations.md`.
 
 ---
 
@@ -47,7 +47,7 @@
 - [x] **P2** Скрипт сравнения тем: `npm run report:similarity` (дубликаты `editor.background`; расширенный diff ключей — позже).
 - [ ] **P2** Вынести общий каркас темы (базовый `tokenColors` + общие UI-ключи) в `themes/_base.json` или JS-генератор; 25×~1600 строк сложно синхронизировать вручную. Миграция поэтапно: сначала shared scopes, потом colors.
 - [x] **P2** Портировать `generate-previews.ps1` на Node + `sharp` — `generate-previews.js`, CI smoke `--dry`.
-- [ ] **P2** Аналогично: `generate-banner.ps1`, `generate-icon.ps1`, `generate-social-preview.ps1` — кроссплатформенный вариант или CI-only job на `windows-latest`.
+- [x] **P2** Аналогично: `generate-banner.ps1`, `generate-icon.ps1`, `generate-social-preview.ps1` — кроссплатформенный вариант или CI-only job на `windows-latest` (banner/icon на Node; social preview — PS).
 - [ ] **P3** Визуальный regression: эталонные PNG + pixel diff с допуском (опционально, тяжёлый maintenance).
 
 ---
@@ -57,9 +57,9 @@
 - [x] **P1** В README: короткий раздел «Рекомендуемые настройки» — semantic highlighting, bracket colorization (ligatures — по желанию в FAQ).
 - [x] **P1** Marketplace: рекомендации для 5 скриншотов — `docs/theme-picker.md` (заливка в Marketplace вручную).
 - [x] **P2** Страница «выбор темы» — `docs/theme-picker.md`.
-- [x] **P2** CHANGELOG + релиз **1.0.2** (2026-12-16); политика в CONTRIBUTING.
-- [ ] **P2** README.en.md — синхронизация с ru при каждом изменении списка тем (уже проверяется валидатором — не забывать про английский текст в таблицах).
-- [ ] **P3** Видео / Rutube-коротыш: как установить VSIX и переключить тему — ссылка из README.
+- [x] **P2** CHANGELOG + релиз **1.0.2** (2026-12-16); **1.0.3** готов локально (HC, icons, Node assets); политика в CONTRIBUTING.
+- [x] **P2** README.en.md — синхронизация с ru при каждом изменении списка тем (валидатор: имена + preview; тексты таблиц — вручную).
+- [x] **P3** Видео / Rutube-коротыш: как установить VSIX и переключить тему — ссылка из README.
 
 ---
 
@@ -68,11 +68,13 @@
 - [x] **P1** Единый чеклист публикации для **двух** Marketplace-листингов (`maestro7it` / `QuadDarv1ne`): `docs/release-checklist.md`.
 - [x] **P2** Roadmap — `.github/ROADMAP.md` (+ `todo.md`).
 - [x] **P2** Внешние палитры — раздел в CONTRIBUTING (PR checklist).
-- [ ] **P3** Отдельное расширение **Product Icon Theme** в стиле Lavender Shades (другая категория Marketplace) — только если есть дизайн-ресурс.
+- [x] **P3** Отдельное расширение **Product Icon Theme** в стиле Lavender Shades (другая категория Marketplace) — только если есть дизайн-ресурс (в составе основного VSIX).
 
 ---
 
 ## Тестирование вручную (чеклист перед релизом)
+
+См. [docs/manual-smoke-test.md](docs/manual-smoke-test.md) — отмечать при релизе.
 
 - [ ] TypeScript / TSX с semantic highlighting
 - [ ] Python, JSON, Markdown, YAML
