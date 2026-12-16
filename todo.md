@@ -1,100 +1,141 @@
 # Lavender Shades — план улучшений
 
-Идеи для развития проекта после аудита репозитория (декабрь 2026).  
+Идеи для развития проекта (декабрь 2026).  
 Приоритет: **P0** — срочно / блокеры, **P1** — высокая ценность, **P2** — желательно, **P3** — исследование.
+
+**Текущее состояние (main):**
+
+- Версия в манифесте: **1.0.1** (вся доработка декабря 2026 — один номер; тег **`v1.0.1`** на GitHub).
+- **28** color themes + **3** high contrast (Midnight Lavender / Sapphire Night / Azure Dawn HC).
+- Product icon theme *Lavender Shades Icons* в VSIX (`icon-themes/`).
+- Валидатор: `type: hc`, shared `tokenColors` (143 scope), **334** workbench-ключей, `npm run verify:vsix`.
+- Макеты `preview/*.png`, `icon.png`, баннер — **авторские**; по умолчанию `npm run banner` / `icon` / `previews` → **PowerShell**; Node-генераторы только с **`--force`** (см. CONTRIBUTING).
+
+**Следующий фокус:**
+
+1. Ручной smoke-тест + публикация **1.0.1** (GitHub Release, Marketplace).
+2. HC: semantic на selection (hc-light), тесты для тёмных HC, авторские превью `*-hc.png`.
+3. Генератор тем (P2b) и опционально Open VSX / новая светлая палитра.
 
 ---
 
 ## Инфраструктура и CI
 
-- [x] **P0** Разобраться с GitHub Actions: раннеры с `runner_id: 0` — см. `docs/ci-troubleshooting.md`, `workflow_dispatch` в CI; после восстановления раннеров — прогнать workflow вручную.
-- [x] **P1** В шаге «Verify packaged variants» проверять не только количество `.vsix`, но и ожидаемые имена файлов (`lavender-shades-themes-*`, `lavender-shades-pro-*`) и версию из `package.json`.
-- [x] **P1** Добавить в CI распаковку VSIX (`vsce ls` или `unzip -l`) и smoke-check: внутри есть `package.json`, все 25 путей из `contributes.themes`, нет лишних `scripts/`.
-- [x] **P2** `package-lock.json` + закрепление версии `@vscode/vsce` в `devDependencies` для воспроизводимых сборок (сейчас `npx --yes` тянет последний vsce).
-- [x] **P2** Dependabot / Renovate для `actions/checkout`, `setup-node`, `softprops/action-gh-release` — `.github/dependabot.yml`.
-- [x] **P2** Workflow «Release»: `generate_release_notes: true` (доп. ссылка на CHANGELOG вручную в описании релиза при желании).
-- [x] **P3** Публикация Open VSX — `docs/open-vsx.md` + workflow `open-vsx-publish.yml` (ручной запуск, `OVSX_PAT`).
+- [x] **P0** Разобраться с GitHub Actions: раннеры с `runner_id: 0` — см. `docs/ci-troubleshooting.md`, `workflow_dispatch` в CI.
+- [ ] **P0** После восстановления раннеров — прогнать CI/Release workflow вручную и убедиться, что артефакты **1.0.1** собираются.
+- [x] **P1** В шаге «Verify packaged variants» проверять имена VSIX (`lavender-shades-themes-*`, `lavender-shades-pro-*`) и версию из `package.json` — `npm run verify:vsix`.
+- [x] **P1** Smoke-check VSIX: `package.json`, все пути из `contributes.themes` (**28**), без `scripts/` в пакете.
+- [x] **P2** `package-lock.json` + закрепление `@vscode/vsce` в `devDependencies`.
+- [x] **P2** Dependabot — `.github/dependabot.yml`.
+- [x] **P2** Workflow «Release»: `generate_release_notes: true`.
+- [x] **P3** Open VSX — `docs/open-vsx.md` + `open-vsx-publish.yml` (ручной запуск).
+- [ ] **P3** Фактическая загрузка на Open VSX — настроить `OVSX_PAT` и прогнать workflow.
 
 ---
 
 ## Репозиторий и гигиена
 
-- [x] **P1** Убрать или оформить «сиротские» артефакты: `preview/lavender-shades-poster.png` (allowlist в валидаторе); папка `.tilda_tmp/` — исключена из VSIX (из git-истории ещё можно вычистить отдельно).
-- [x] **P1** Не коммитить `.vsix` — `.gitignore` + `npm run clean:artifacts` (CONTRIBUTING).
-- [x] **P2** Добавить `CONTRIBUTING.md` (уже упомянут в `.vscodeignore`, файла нет): как править тему, `validate` / `polish`, как генерировать превью на Windows.
-- [x] **P2** Шаблоны GitHub Issues (баг темы / запрос палитры / контраст) и `CODE_OF_CONDUCT.md`.
-- [x] **P2** Закоммитить рекомендуемый `.vscode/extensions.json` + `launch.json` для F5 «Extension Development Host» (сейчас `.vscode/` в `.gitignore` — вынести только безличные шаблоны в репо или документировать в CONTRIBUTING).
-- [x] **P3** Pre-commit hook — `.githooks/pre-commit` (опционально через `core.hooksPath`).
+- [x] **P1** «Сиротские» превью: `preview/lavender-shades-poster.png` в allowlist валидатора; `.tilda_tmp/` не в VSIX.
+- [ ] **P3** Вычистить `.tilda_tmp/` из git-истории (опционально, отдельный PR).
+- [x] **P1** Не коммитить `.vsix` — `.gitignore` + `npm run clean:artifacts`.
+- [x] **P2** `CONTRIBUTING.md`, issue templates, `CODE_OF_CONDUCT.md`.
+- [x] **P2** `.vscode/extensions.json` + `launch.json` для F5 Extension Development Host.
+- [x] **P3** Pre-commit hook — `.githooks/pre-commit`.
+- [x] **P2** Политика авторских ассетов: восстановлены превью/баннер/иконка; Node не затирает PNG без `--force`; CHANGELOG/Unreleased.
 
 ---
 
 ## Темы и UX в редакторе
 
-- [x] **P1** Актуализировать цвета под chat / inline chat / ghost text (`npm run apply:extras`); остаётся: `testing.*`, расширенные ключи Copilot — свериться с [Theme Color reference](https://code.visualstudio.com/api/references/theme-color).
-- [x] **P1** Курсор терминала: `npm run harmonize:terminal-cursor` (13 тем с шаблонным `#FFD477` → `terminal.ansiYellow`); полный аудит `terminal.ansi*` — отдельно.
-- [x] **P2** `editorBracketPairGuide.*` — `npm run apply:brackets`; `editorUnicodeHighlight.*` + `testing.*` — `npm run apply:testing`.
-- [x] **P2** Diff / merge: валидатор проверяет эффективный контраст текста на `diffEditor.*TextBackground` (≥3:1).
-- [x] **P2** Опциональные **high contrast** варианты (2–3 флагманских тёмных) — отдельные JSON с `uiTheme: hc-black` / усиленными парами.
-- [ ] **P3** Четвёртая светлая тема или «Amethyst Noon» в том же семействе, если есть спрос.
-- [x] **P3** Тема только для терминала не нужна (это color theme), но можно документировать рекомендуемые `workbench.colorCustomizations` для любимых сочетаний — `docs/workbench-customizations.md`.
+- [x] **P1** Chat / inline chat / ghost text — `npm run apply:extras` (все темы).
+- [ ] **P2** Сверка с [Theme Color reference](https://code.visualstudio.com/api/references/theme-color): новые ключи Copilot / chat (по мере появления в VS Code).
+- [x] **P1** Курсор терминала — `npm run harmonize:terminal-cursor`.
+- [ ] **P2** Полный аудит **16× `terminal.ansi*`** по темам (не только курсор).
+- [x] **P2** Bracket guides — `npm run apply:brackets`; testing / unicode — `npm run apply:testing`.
+- [x] **P2** Diff / merge: контраст на `diffEditor.*TextBackground` (≥3:1) в validate.
+- [x] **P2** **High contrast**: Midnight Lavender / Sapphire Night / Azure Dawn HC (`type: hc`, `hc-black` / `hc-light`); `npm run generate:hc` (+ polish UI + semantic).
+- [x] **P2** Исправление **Azure Dawn HC**: белый текст на белом (boost HC по правильным surface, `editor.inactiveSelectionForeground`, тесты `azure-dawn-hc-contrast.test.js`).
+- [ ] **P2** **Azure Dawn HC**: semantic-токены на синем `editor.selectionBackground` (~1.3–1.7:1) — polish под HC-light или правило validate.
+- [ ] **P2** Регрессионные тесты контраста для **Midnight Lavender HC** и **Sapphire Night HC** (по аналогии с Azure Dawn).
+- [ ] **P3** Четвёртая светлая тема **Amethyst Noon** — по спросу в Issues.
+- [x] **P3** `docs/workbench-customizations.md` — точечные `workbench.colorCustomizations`.
+- [x] **P3** Product icon theme в составе VSIX — `docs/product-icon-theme.md`.
 
 ---
 
 ## Качество, валидация и автоматизация
 
-- [x] **P1** Semantic на `editor.selectionBackground` — предупреждения в validate (светлые Lilac/Quiet — доработать polish при необходимости).
-- [x] **P1** Верхняя граница контраста (как в `polish`): в `validate` предупреждение, если токен или UI-текст > 13:1 на тёмных темах — ловить регрессии до релиза.
-- [x] **P2** Скрипт сравнения тем: `npm run report:similarity` (дубликаты `editor.background`; расширенный diff ключей — позже).
-- [x] **P2** Общий каркас `tokenColors` — фаза 1: `themes/_shared/token-colors.structure.json`, drift + validate (см. `themes/_shared/README.md`).
-- [x] **P2** Фаза 2a: единый набор workbench `colors` (334 ключа), `apply:workbench-keys`, `workbench-color-keys.json`.
-- [ ] **P2** Фаза 2b: генератор/merge палитр вместо 28× полных JSON.
-- [x] **P2** Портировать `generate-previews.ps1` на Node + `sharp` — `generate-previews.js`, CI smoke `--dry`.
-- [x] **P2** Аналогично: `generate-banner.ps1`, `generate-icon.ps1`, `generate-social-preview.ps1` — кроссплатформенный вариант или CI-only job на `windows-latest` (banner/icon на Node; social preview — PS).
-- [ ] **P3** Визуальный regression: эталонные PNG + pixel diff с допуском (опционально, тяжёлый maintenance).
+- [x] **P1** Semantic на selection — предупреждения validate + `npm run polish:semantic-selection` (светлые / HC light).
+- [x] **P1** Потолок яркости на тёмных темах (>13:1) в validate.
+- [x] **P2** `npm run report:similarity` (+ `--key-drift`, `npm run apply:workbench-keys`).
+- [x] **P2** Shared **tokenColors**: `themes/_shared/token-colors.structure.json`, `extract:token-structure`, `report:token-drift`, проверка в validate.
+- [x] **P2** Shared workbench keys: `workbench-color-keys.json` (**334** ключа).
+- [ ] **P2** **Фаза 2b**: генератор/merge палитр вместо 28× полных JSON (~1600+ строк).
+- [x] **P2** `polish-ui`: status bar, active list selection; validate `type: hc`.
+- [x] **P2** Node: `generate-previews.js` (CI `--dry`), `generate-banner.js`, `generate-icon.js`, `generate-hc-themes.js`.
+- [x] **P2** По умолчанию **PS** для banner/icon/previews; Node — `*:node` и `--force`.
+- [ ] **P2** Портировать `generate-social-preview.ps1` на Node (низкий приоритет).
+- [ ] **P3** Visual regression: эталонные PNG + pixel diff (дорого в поддержке).
 
 ---
 
 ## Документация и продукт
 
-- [x] **P1** В README: короткий раздел «Рекомендуемые настройки» — semantic highlighting, bracket colorization (ligatures — по желанию в FAQ).
-- [x] **P1** Marketplace: рекомендации для 5 скриншотов — `docs/theme-picker.md` (заливка в Marketplace вручную).
-- [x] **P2** Страница «выбор темы» — `docs/theme-picker.md`.
-- [x] **P2** CHANGELOG + релиз **1.0.1** (единый номер для всей доработки декабря 2026); политика в CONTRIBUTING.
-- [x] **P2** README.en.md — синхронизация с ru при каждом изменении списка тем (валидатор: имена + preview; тексты таблиц — вручную).
-- [x] **P3** Видео / Rutube-коротыш: как установить VSIX и переключить тему — ссылка из README.
+- [x] **P1** README: рекомендуемые настройки редактора (semantic, brackets).
+- [x] **P1** `docs/theme-picker.md`, `docs/manual-smoke-test.md`, `docs/release-checklist.md`.
+- [x] **P2** README ru/en: **28** тем, HC, Rutube, product icons, версия **1.0.1**.
+- [x] **P2** CHANGELOG **[1.0.1]** — единая секция релиза.
+- [x] **P3** Rutube / установка VSIX — в README.
 
 ---
 
-## Распространение и сообщество
+## Распространение и релиз 1.0.1
 
-- [x] **P1** Единый чеклист публикации для **двух** Marketplace-листингов (`maestro7it` / `QuadDarv1ne`): `docs/release-checklist.md`.
-- [x] **P2** Roadmap — `.github/ROADMAP.md` (+ `todo.md`).
-- [x] **P2** Внешние палитры — раздел в CONTRIBUTING (PR checklist).
-- [x] **P3** Отдельное расширение **Product Icon Theme** в стиле Lavender Shades (другая категория Marketplace) — только если есть дизайн-ресурс (в составе основного VSIX).
+- [x] **P1** Чеклист двух листингов Marketplace — `docs/release-checklist.md`.
+- [ ] **P1** **GitHub Release `v1.0.1`**: оба VSIX актуальные; убрать/не использовать страницы релизов **v1.0.2** / **v1.0.3** (теги удалены).
+- [ ] **P1** **Visual Studio Marketplace**: залить **1.0.1** на `maestro7it` / `QuadDarv1ne`, changelog, скриншоты при необходимости.
+- [ ] **P2** Авторские превью для HC: `preview/midnight-lavender-hc.png`, `sapphire-night-hc.png`, `azure-dawn-hc.png` (сейчас автоген, в отличие от 25 основных макетов).
+- [x] **P2** `.github/ROADMAP.md`.
+- [x] **P2** Внешние палитры — CONTRIBUTING (PR checklist).
 
 ---
 
-## Тестирование вручную (чеклист перед релизом)
+## Тестирование вручную (перед Marketplace)
 
-См. [docs/manual-smoke-test.md](docs/manual-smoke-test.md) — отмечать при релизе.
+См. [docs/manual-smoke-test.md](docs/manual-smoke-test.md).
 
-- [ ] TypeScript / TSX с semantic highlighting
+- [ ] TypeScript / TSX + semantic highlighting
 - [ ] Python, JSON, Markdown, YAML
 - [ ] Git decorations (modified / deleted / untracked / ignored)
-- [ ] Search highlights и selection в sidebar list
+- [ ] Search highlights и selection в sidebar (**Azure Dawn HC** отдельно)
 - [ ] Integrated terminal (16 ANSI colors)
 - [ ] Diff editor и merge conflict
-- [ ] Light themes при ярком освещении (длительное чтение)
+- [ ] Light themes + **Azure Dawn HC** при длительном чтении
+- [ ] Product Icon Theme → *Lavender Shades Icons*
 
 ---
 
-## Быстрые победы (можно сделать за один вечер)
+## Быстрые победы
 
-1. ~~Исправить предупреждение валидатора про `lavender-shades-poster.png`~~ — сделано.
-2. ~~Ужесточить CI-проверку имён VSIX~~ — `npm run verify:vsix`.
-3. ~~Добавить `CONTRIBUTING.md`~~ — сделано.
-4. ~~Chat / inline chat ключи~~ — `apply-workbench-extras.js`, применено ко всем темам.
+1. ~~`verify:vsix`, CONTRIBUTING, chat keys~~ — сделано.
+2. ~~HC темы + иконки + shared structure в **1.0.1**~~ — сделано.
+3. ~~Защита авторских PNG от Node без `--force`~~ — сделано.
+4. **Открыто:** пройти smoke-тест → Release → Marketplace **1.0.1**.
+5. **Открыто:** HC semantic / тесты для двух тёмных HC / авторские `*-hc.png`.
 
 ---
 
-*Файл создан для внутреннего планирования; пункты можно переносить в GitHub Issues и отмечать по мере выполнения.*
+## Справка: ключевые npm-команды
+
+| Команда | Назначение |
+| --- | --- |
+| `npm test` | контраст, HSL, token structure, Azure Dawn HC |
+| `npm run validate` | манифест, WCAG, drift, 334 keys |
+| `npm run build:variants` | оба VSIX **1.0.1** |
+| `npm run generate:hc` | пересборка HC + polish |
+| `npm run previews` | авторские макеты (PS) |
+| `npm run previews:node -- --force <slug>` | только осознанная перезапись |
+
+---
+
+*Пункты можно переносить в GitHub Issues и отмечать по мере выполнения.*
