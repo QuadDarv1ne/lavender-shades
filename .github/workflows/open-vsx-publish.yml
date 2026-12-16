@@ -1,0 +1,50 @@
+name: Publish Open VSX
+
+# Manual upload to open-vsx.org. Requires repository secret OVSX_PAT.
+# See docs/open-vsx.md
+
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Which VSIX to publish
+        required: true
+        type: choice
+        options:
+          - lavender-shades-themes
+          - lavender-shades-pro
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    name: Publish to Open VSX
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies and build
+        run: |
+          npm ci
+          npm run validate
+          npm run build:variants
+          npm run verify:vsix
+
+      - name: Publish package
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        run: |
+          if [ -z "$OVSX_PAT" ]; then
+            echo "Missing OVSX_PAT repository secret"
+            exit 1
+          fi
+          VERSION=$(node -p "require('./package.json').version")
+          FILE="${{ inputs.package }}-${VERSION}.vsix"
+          test -f "$FILE"
+          npx --yes ovsx publish "$FILE" -p "$OVSX_PAT"

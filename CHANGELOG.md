@@ -7,44 +7,36 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-16
+
 ### Added
 
 - Chat, inline chat and ghost-text workbench colors in all 25 themes; helpers
   `npm run apply:extras` / `apply:extras:dry`.
 - `scripts/verify-vsix.js` (`npm run verify:vsix`) and stricter CI packaging
   checks; pinned `@vscode/vsce` with `package-lock.json`.
-- `CONTRIBUTING.md`, GitHub issue template for theme feedback, and
-  `.vscode/launch.json` for Extension Development Host.
-- Bracket pair colorization keys in all themes (`npm run apply:brackets`).
-- `harmonize-terminal-cursor.js` — theme-local terminal cursor instead of
-  copied `#FFD477` in 13 palettes.
-- Dependabot (npm + GitHub Actions), `docs/release-checklist.md`,
-  `docs/theme-picker.md`, palette request issue template, and
+- `CONTRIBUTING.md`, GitHub issue templates, `.vscode/launch.json`, and
   `CODE_OF_CONDUCT.md`.
-- Testing / unicode UI colors (`npm run apply:testing`) and theme similarity
-  report (`npm run report:similarity`).
-- Diff overlay readability checks via `contrastOnOverlay` in the validator.
+- Bracket pair colorization (`npm run apply:brackets`), terminal cursor
+  harmonization, testing / unicode UI colors (`npm run apply:testing`).
+- Theme similarity reports (`report:similarity`, `report:similarity:deep`).
+- Cross-platform previews (`generate-previews.js`, `sharp`), all PNGs regenerated.
+- `docs/theme-picker.md`, `docs/open-vsx.md`, `docs/ci-troubleshooting.md`,
+  `.github/ROADMAP.md`, optional `.githooks/pre-commit`, `npm run clean:artifacts`.
+- Open VSX manual workflow; CI `workflow_dispatch`.
 
 ### Changed
 
-- `.vscodeignore`: exclude `todo.md`, `docs/` and temporary `.tilda_tmp*`
-  assets so VSIX size stays ~1.6 MB instead of bundling draft files.
-- README (ru/en): contributor notes, recommended editor settings for semantic
-  highlighting.
-- Validator: allowlist for README-only preview `lavender-shades-poster.png`;
-  warnings for missing recommended chat/inline UI keys; dark-theme brightness
-  cap (13:1) on syntax and main editor text.
-- `withAlpha` replaces an existing alpha channel instead of producing invalid
-  10-digit hex.
+- `.vscodeignore` excludes draft files so VSIX stays ~1.6 MB.
+- README (ru/en): recommended editor settings, theme picker link.
+- Validator: diff/merge overlay readability, semantic tokens on selection
+  (warnings), dark-theme brightness cap (13:1).
+- `npm run previews` uses Node; PowerShell kept as `previews:ps`.
 - GitHub Release workflow enables auto-generated release notes.
-- Cross-platform preview generator `scripts/generate-previews.js` (`npm run
-  previews`); Windows PowerShell script kept as `previews:ps`.
-- Deep theme similarity report (`npm run report:similarity:deep`).
-- Open VSX publishing notes in `docs/open-vsx.md`.
 
 ### Fixed
 
-- Duplicate `withAlpha` definition in `scripts/hsl.js`.
+- Duplicate `withAlpha` in `scripts/hsl.js`; alpha replacement for `#RRGGBBAA`.
 
 ## [1.0.1] - 2026-12-14
 

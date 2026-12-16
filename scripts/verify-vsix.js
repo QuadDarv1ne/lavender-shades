@@ -20,6 +20,7 @@ const FORBIDDEN_ENTRIES = [
   /^todo\.md$/i,
   /^\.github\//,
   /^\.tilda_tmp_/,
+  /^\.githooks\//,
 ];
 
 function normalizeEntry(entry) {

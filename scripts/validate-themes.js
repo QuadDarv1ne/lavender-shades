@@ -1,6 +1,11 @@
 const fs = require("fs");
 const path = require("path");
-const { contrast, contrastOnOverlay, isValidHex } = require("./color-contrast");
+const {
+  contrast,
+  contrastOnOverlay,
+  isValidHex,
+  parseHex,
+} = require("./color-contrast");
 
 const root = path.resolve(__dirname, "..");
 
@@ -159,6 +164,15 @@ const DIFF_OVERLAY_KEYS = [
   ["diff inserted text", "diffEditor.insertedTextBackground"],
   ["diff removed text", "diffEditor.removedTextBackground"],
 ];
+
+const MERGE_OVERLAY_KEYS = [
+  ["merge current content", "merge.currentContentBackground"],
+  ["merge incoming content", "merge.incomingContentBackground"],
+];
+
+// Semantic scopes often drawn on top of the selection highlight.
+const SEMANTIC_SELECTION_RE =
+  /(method|function|variable|parameter|property|class|interface|enum|type)/;
 
 // Secondary UI surfaces: quiet by design, so a lower floor is allowed.
 const RELAXED_PAIRS = [
@@ -389,6 +403,33 @@ for (const theme of themes) {
       );
     }
 
+    const selectionBg = colors["editor.selectionBackground"];
+    if (selectionBg && isValidHex(selectionBg)) {
+      for (const [scope, settings] of Object.entries(
+        data.semanticTokenColors || {},
+      )) {
+        if (!SEMANTIC_SELECTION_RE.test(scope)) continue;
+        const foreground =
+          typeof settings === "string" ? settings : settings?.foreground;
+        if (!foreground || !isValidHex(foreground)) continue;
+        let ratio;
+        try {
+          ratio =
+            parseHex(selectionBg).alpha === 1
+              ? contrast(foreground, selectionBg)
+              : contrastOnOverlay(foreground, selectionBg, editorBackground);
+        } catch {
+          continue;
+        }
+        if (ratio < MIN_TOKEN_CONTRAST) {
+          warn(
+            `${theme.label}: semantic "${scope}" on selection is ${ratio.toFixed(2)}:1 ` +
+              `(${foreground} over ${selectionBg})`,
+          );
+        }
+      }
+    }
+
     const mainText = colors["editor.foreground"];
     if (mainText) {
       warnIfTooBright(
@@ -401,6 +442,24 @@ for (const theme of themes) {
     }
 
     for (const [label, overlayKey] of DIFF_OVERLAY_KEYS) {
+      const overlay = colors[overlayKey];
+      if (!overlay || !mainText || !isValidHex(overlay) || !isValidHex(mainText)) {
+        continue;
+      }
+      try {
+        const ratio = contrastOnOverlay(mainText, overlay, editorBackground);
+        if (ratio < MIN_DIFF_OVERLAY_CONTRAST) {
+          warn(
+            `${theme.label}: ${label} effective contrast is ${ratio.toFixed(2)}:1 ` +
+              `(${mainText} on ${overlayKey} over ${editorBackground})`,
+          );
+        }
+      } catch (error) {
+        warn(`${theme.label}: ${label} contrast check skipped: ${error.message}`);
+      }
+    }
+
+    for (const [label, overlayKey] of MERGE_OVERLAY_KEYS) {
       const overlay = colors[overlayKey];
       if (!overlay || !mainText || !isValidHex(overlay) || !isValidHex(mainText)) {
         continue;

@@ -13,15 +13,14 @@
 
 Повторите для второго namespace, если нужен и `lavender-shades-pro`.
 
-## Автоматизация (будущее)
+## GitHub Actions
 
-CI-job с [eclipse/openvsx](https://github.com/EclipseFdn/open-vsx.org) CLI и
-секретами:
+Workflow **Publish Open VSX** (`.github/workflows/open-vsx-publish.yml`):
 
-- `OVSX_PAT` — personal access token Open VSX
-- `OVSX_NAMESPACE` — `maestro7it` или `QuadDarv1ne`
+1. Repository secret **`OVSX_PAT`** — [personal access token](https://open-vsx.org) с правом publish.
+2. Actions → **Publish Open VSX** → Run workflow → выбрать пакет.
 
-Публиковать только после успешного `npm run verify:vsix` на релизном артефакте.
+Сборка проходит `validate`, `build:variants` и `verify:vsix` перед `ovsx publish`.
 
 ## Cursor
 

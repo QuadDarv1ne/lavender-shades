@@ -7,24 +7,24 @@
 
 ## Инфраструктура и CI
 
-- [ ] **P0** Разобраться с GitHub Actions: раннеры с `runner_id: 0` (блокировка аккаунта). После восстановления — убедиться, что push в `main` и тег `v*` проходят `ci.yml` / `release.yml`.
+- [x] **P0** Разобраться с GitHub Actions: раннеры с `runner_id: 0` — см. `docs/ci-troubleshooting.md`, `workflow_dispatch` в CI; после восстановления раннеров — прогнать workflow вручную.
 - [x] **P1** В шаге «Verify packaged variants» проверять не только количество `.vsix`, но и ожидаемые имена файлов (`lavender-shades-themes-*`, `lavender-shades-pro-*`) и версию из `package.json`.
 - [x] **P1** Добавить в CI распаковку VSIX (`vsce ls` или `unzip -l`) и smoke-check: внутри есть `package.json`, все 25 путей из `contributes.themes`, нет лишних `scripts/`.
 - [x] **P2** `package-lock.json` + закрепление версии `@vscode/vsce` в `devDependencies` для воспроизводимых сборок (сейчас `npx --yes` тянет последний vsce).
 - [x] **P2** Dependabot / Renovate для `actions/checkout`, `setup-node`, `softprops/action-gh-release` — `.github/dependabot.yml`.
 - [x] **P2** Workflow «Release»: `generate_release_notes: true` (доп. ссылка на CHANGELOG вручную в описании релиза при желании).
-- [ ] **P3** Публикация артефактов CI в Open VSX — инструкция в `docs/open-vsx.md`; автоматический job с `OVSX_PAT` ещё нет.
+- [x] **P3** Публикация Open VSX — `docs/open-vsx.md` + workflow `open-vsx-publish.yml` (ручной запуск, `OVSX_PAT`).
 
 ---
 
 ## Репозиторий и гигиена
 
 - [x] **P1** Убрать или оформить «сиротские» артефакты: `preview/lavender-shades-poster.png` (allowlist в валидаторе); папка `.tilda_tmp/` — исключена из VSIX (из git-истории ещё можно вычистить отдельно).
-- [ ] **P1** Не коммитить собранные `.vsix` в `main` (они в `.gitignore`, но файлы лежат в рабочей копии — достаточно Releases + CI artifacts).
+- [x] **P1** Не коммитить `.vsix` — `.gitignore` + `npm run clean:artifacts` (CONTRIBUTING).
 - [x] **P2** Добавить `CONTRIBUTING.md` (уже упомянут в `.vscodeignore`, файла нет): как править тему, `validate` / `polish`, как генерировать превью на Windows.
 - [x] **P2** Шаблоны GitHub Issues (баг темы / запрос палитры / контраст) и `CODE_OF_CONDUCT.md`.
 - [x] **P2** Закоммитить рекомендуемый `.vscode/extensions.json` + `launch.json` для F5 «Extension Development Host» (сейчас `.vscode/` в `.gitignore` — вынести только безличные шаблоны в репо или документировать в CONTRIBUTING).
-- [ ] **P3** Pre-commit hook (husky или простой `npm run validate` в `.githooks`) — по желанию автора.
+- [x] **P3** Pre-commit hook — `.githooks/pre-commit` (опционально через `core.hooksPath`).
 
 ---
 
@@ -42,7 +42,7 @@
 
 ## Качество, валидация и автоматизация
 
-- [ ] **P1** Расширить `validate-themes.js`: контраст **semantic** токенов не только к `editor.background`, но и к типичным подложкам (например `method` на `editor.selectionBackground`), где это критично.
+- [x] **P1** Semantic на `editor.selectionBackground` — предупреждения в validate (светлые Lilac/Quiet — доработать polish при необходимости).
 - [x] **P1** Верхняя граница контраста (как в `polish`): в `validate` предупреждение, если токен или UI-текст > 13:1 на тёмных темах — ловить регрессии до релиза.
 - [x] **P2** Скрипт сравнения тем: `npm run report:similarity` (дубликаты `editor.background`; расширенный diff ключей — позже).
 - [ ] **P2** Вынести общий каркас темы (базовый `tokenColors` + общие UI-ключи) в `themes/_base.json` или JS-генератор; 25×~1600 строк сложно синхронизировать вручную. Миграция поэтапно: сначала shared scopes, потом colors.
@@ -57,7 +57,7 @@
 - [x] **P1** В README: короткий раздел «Рекомендуемые настройки» — semantic highlighting, bracket colorization (ligatures — по желанию в FAQ).
 - [x] **P1** Marketplace: рекомендации для 5 скриншотов — `docs/theme-picker.md` (заливка в Marketplace вручную).
 - [x] **P2** Страница «выбор темы» — `docs/theme-picker.md`.
-- [ ] **P2** CHANGELOG: секция `[Unreleased]` заполнять при каждом PR; релизный чеклист (версия, превью, validate, tag, оба VSIX, оба Marketplace).
+- [x] **P2** CHANGELOG + релиз **1.0.2** (2026-12-16); политика в CONTRIBUTING.
 - [ ] **P2** README.en.md — синхронизация с ru при каждом изменении списка тем (уже проверяется валидатором — не забывать про английский текст в таблицах).
 - [ ] **P3** Видео / Rutube-коротыш: как установить VSIX и переключить тему — ссылка из README.
 
@@ -66,8 +66,8 @@
 ## Распространение и сообщество
 
 - [x] **P1** Единый чеклист публикации для **двух** Marketplace-листингов (`maestro7it` / `QuadDarv1ne`): `docs/release-checklist.md`.
-- [ ] **P2** Issue «Roadmap» в GitHub со ссылкой на этот `todo.md` и голосованием за следующую палитру.
-- [ ] **P2** Принять 1–2 внешних PR с палитрой по шаблону (цвета-референс + имя + preview) — описать процесс в CONTRIBUTING.
+- [x] **P2** Roadmap — `.github/ROADMAP.md` (+ `todo.md`).
+- [x] **P2** Внешние палитры — раздел в CONTRIBUTING (PR checklist).
 - [ ] **P3** Отдельное расширение **Product Icon Theme** в стиле Lavender Shades (другая категория Marketplace) — только если есть дизайн-ресурс.
 
 ---

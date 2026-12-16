@@ -20,6 +20,7 @@ CONTRIBUTING.md
 CODE_OF_CONDUCT.md
 todo.md
 docs/**
+.githooks/**
 
 # Misc
 *.log

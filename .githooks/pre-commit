@@ -1,0 +1,5 @@
+#!/bin/sh
+# Optional: git config core.hooksPath .githooks
+set -e
+npm test
+npm run validate

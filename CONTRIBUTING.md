@@ -48,17 +48,37 @@ npm run validate
 ## Pull request
 
 - Одна логическая цель на PR (одна тема, полировка UI, инфраструктура).
-- Не коммитьте `.vsix` и `node_modules/`.
+- Не коммитьте `.vsix` и `node_modules/` (`npm run clean:artifacts` удалит локальные VSIX).
 - Опишите, какую тему проверяли глазами (редактор, терминал, git, diff).
+- Обновите **`CHANGELOG.md`** (секция `[Unreleased]`) и оба README, если меняется список тем или публичное API скриптов.
+
+### Внешняя палитра (PR)
+
+1. Issue или согласование имени и типа (light/dark).
+2. `themes/<slug>-color-theme.json` + регистрация в `package.json`.
+3. `npm run previews` → `preview/<slug>.png`, строки в README ru/en.
+4. `npm test && npm run validate` в описании PR.
 
 ## Предложить палитру
 
 Issue с референсом (hex или скрин), желаемым именем и типом (light/dark).
 Автор решит, входит ли палитра в коллекцию Lavender Shades.
 
+Дорожная карта: [.github/ROADMAP.md](.github/ROADMAP.md) и [`todo.md`](todo.md).
+
+## Git hooks (опционально)
+
+```bash
+git config core.hooksPath .githooks
+```
+
+Перед коммитом запустятся `npm test` и `npm run validate`.
+
 ## Релиз
 
 Чеклист перед тегом `v*`: [docs/release-checklist.md](docs/release-checklist.md).
+
+CI не проходит: [docs/ci-troubleshooting.md](docs/ci-troubleshooting.md).
 
 Поведение в сообществе: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
