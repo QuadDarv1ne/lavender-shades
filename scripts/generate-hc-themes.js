@@ -32,16 +32,16 @@ const VARIANTS = [
   },
 ];
 
-const UI_BOOST_KEYS = [
-  "editor.foreground",
-  "sideBar.foreground",
-  "activityBar.foreground",
-  "statusBar.foreground",
-  "titleBar.activeForeground",
-  "tab.activeForeground",
-  "list.activeSelectionForeground",
-  "input.foreground",
-];
+const UI_BOOST_SURFACES = {
+  "editor.foreground": ["editor.background"],
+  "sideBar.foreground": ["sideBar.background", "editor.background"],
+  "activityBar.foreground": ["activityBar.background"],
+  "statusBar.foreground": ["statusBar.background"],
+  "titleBar.activeForeground": ["titleBar.activeBackground"],
+  "tab.activeForeground": ["tab.activeBackground"],
+  "list.activeSelectionForeground": ["list.activeSelectionBackground"],
+  "input.foreground": ["input.background"],
+};
 
 function boostHcColors(colors, kind) {
   const bg = colors["editor.background"];
@@ -61,10 +61,11 @@ function boostHcColors(colors, kind) {
       ? "#FFFFFF"
       : undefined;
   }
-  const surface = colors["editor.background"];
-  for (const key of UI_BOOST_KEYS) {
+  for (const [key, bgKeys] of Object.entries(UI_BOOST_SURFACES)) {
     if (!colors[key]) continue;
-    const fixed = fit(colors[key], [surface], targetMin);
+    const surfaces = bgKeys.map((k) => colors[k]).filter(Boolean);
+    if (!surfaces.length) continue;
+    const fixed = fit(colors[key], surfaces, targetMin);
     if (fixed) colors[key] = fixed.after;
   }
   const accent = colors["focusBorder"] || colors["button.background"];
@@ -78,6 +79,15 @@ function boostHcColors(colors, kind) {
   } else {
     colors["editor.selectionBackground"] = "#0060C0";
     colors["editor.selectionForeground"] = "#FFFFFF";
+    colors["editor.inactiveSelectionForeground"] = "#000000";
+    colors["editor.foreground"] = "#000000";
+    colors["foreground"] = "#000000";
+    colors["list.highlightForeground"] = "#000000";
+    colors["list.activeSelectionForeground"] = "#FFFFFF";
+    colors["statusBar.foreground"] = "#FFFFFF";
+    if (colors["editorSuggestWidget.selectedBackground"]) {
+      colors["editorSuggestWidget.selectedForeground"] = "#FFFFFF";
+    }
   }
 }
 

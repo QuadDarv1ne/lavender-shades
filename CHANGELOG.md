@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Azure Dawn High Contrast: readable body text on white (`editor.foreground`,
+  inactive selection, list search highlight); HC generator no longer lightens
+  list/status foreground against the editor background.
 - Restored author `icon.png`, `preview/lavender-shades-banner.png`, and the 25
   hand-made theme mockups overwritten by Node generators; `npm run banner` /
   `icon` / `previews` default to PowerShell again; Node scripts require `--force`
